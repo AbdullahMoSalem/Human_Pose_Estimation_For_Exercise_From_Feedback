@@ -1,0 +1,9 @@
+scope,tune_on_test_on,chosen_X,test_acc,test_bal_acc,any_rep_rule_acc_same_people,test_clips
+All,odd→even,0.2,62.0,62.2,57.7,71
+All,even→odd,0.34,64.8,64.8,59.2,71
+Squat,odd→even,0.2,61.5,61.5,61.5,26
+Squat,even→odd,0.0,50.0,50.0,50.0,24
+Push-up,odd→even,0.67,75.0,77.1,50.0,20
+Push-up,even→odd,0.75,73.9,73.5,60.9,23
+Bicep curl,odd→even,0.2,68.0,67.9,60.0,25
+Bicep curl,even→odd,0.25,75.0,75.0,66.7,24

@@ -1,0 +1,92 @@
+{
+ "exercise": "curl",
+ "clip": "subject_005_bicep_curl_good_front",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "front",
+ "view_ratio": 0.7448773820246883,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 18,
+   "bottom": 19,
+   "end": 31,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 2,
+   "start": 96,
+   "bottom": 107,
+   "end": 109,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 3,
+   "start": 173,
+   "bottom": 185,
+   "end": 189,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 4,
+   "start": 251,
+   "bottom": 254,
+   "end": 264,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 5,
+   "start": 330,
+   "bottom": 339,
+   "end": 343,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 6,
+   "start": 405,
+   "bottom": 411,
+   "end": 418,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  }
+ ],
+ "summary": {
+  "good_reps": 0,
+  "total_reps": 6,
+  "issue_counts": {}
+ },
+ "mean_conf": 0.8017733118269179,
+ "label": "good",
+ "view_label": "front",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/bicep_curl/good/front/subject_005_bicep_curl_good_front.mp4"
+}

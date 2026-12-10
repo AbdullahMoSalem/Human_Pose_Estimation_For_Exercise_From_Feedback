@@ -1,0 +1,105 @@
+{
+ "exercise": "curl",
+ "clip": "subject_001_bicep_curl_good_diagonal",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "diagonal",
+ "view_ratio": 0.536547063116364,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 134,
+   "bottom": 146,
+   "end": 161,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 42.57803033726615,
+    "elbow_max": 157.1341671978626,
+    "upper_arm_max": 37.04283746724275,
+    "torso_swing": 8.105979539101542
+   }
+  },
+  {
+   "n": 2,
+   "start": 192,
+   "bottom": 204,
+   "end": 217,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 48.64467740958759,
+    "elbow_max": 160.33101083521825,
+    "upper_arm_max": 35.30220655809305,
+    "torso_swing": 8.562500835035584
+   }
+  },
+  {
+   "n": 3,
+   "start": 252,
+   "bottom": 264,
+   "end": 277,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 47.46124938991573,
+    "elbow_max": 162.92140271905205,
+    "upper_arm_max": 34.26729837035701,
+    "torso_swing": 10.444358830902763
+   }
+  },
+  {
+   "n": 4,
+   "start": 313,
+   "bottom": 325,
+   "end": 340,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 51.145851156420576,
+    "elbow_max": 163.63760751891573,
+    "upper_arm_max": 34.87996708613259,
+    "torso_swing": 9.392098842512514
+   }
+  },
+  {
+   "n": 5,
+   "start": 374,
+   "bottom": 386,
+   "end": 399,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 44.07278729165846,
+    "elbow_max": 164.67032785356596,
+    "upper_arm_max": 35.378112577102016,
+    "torso_swing": 10.31860780246066
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 5,
+  "total_reps": 5,
+  "issue_counts": {}
+ },
+ "mean_conf": 0.8382635724875662,
+ "label": "good",
+ "view_label": "diagonal",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/bicep_curl/good/diagonal/subject_001_bicep_curl_good_diagonal.mp4"
+}

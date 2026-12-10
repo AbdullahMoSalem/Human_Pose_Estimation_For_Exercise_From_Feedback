@@ -1,0 +1,309 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_002_push_up_good_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.15690157728283205,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 22,
+   "bottom": 42,
+   "end": 62,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_sag",
+     "measured": "shoulder-hip-ankle angle 104.6\u00b0 (keep \u2265 160\u00b0), hips below the line",
+     "wrong": "Your hips are sagging.",
+     "fix": "Squeeze your glutes and brace your abs so your body forms one straight line.",
+     "why": "A sagging lower back arches the spine and strains the lower back.",
+     "severity": "fix"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 154.8\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 84.59723560300442,
+    "elbow_top": 166.6925271844357,
+    "body_line_min": 104.56528972902665,
+    "knee_min": 154.8334269403608
+   }
+  },
+  {
+   "n": 2,
+   "start": 68,
+   "bottom": 83,
+   "end": 97,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 79.516198219603,
+    "elbow_top": 170.49210562519434,
+    "body_line_min": 169.0965614634311,
+    "knee_min": 164.0818246918374
+   }
+  },
+  {
+   "n": 3,
+   "start": 102,
+   "bottom": 120,
+   "end": 130,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 83.72051341731415,
+    "elbow_top": 172.18432896248743,
+    "body_line_min": 166.93686318848884,
+    "knee_min": 165.16234766993384
+   }
+  },
+  {
+   "n": 4,
+   "start": 139,
+   "bottom": 149,
+   "end": 164,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_sag",
+     "measured": "shoulder-hip-ankle angle 104.4\u00b0 (keep \u2265 160\u00b0), hips below the line",
+     "wrong": "Your hips are sagging.",
+     "fix": "Squeeze your glutes and brace your abs so your body forms one straight line.",
+     "why": "A sagging lower back arches the spine and strains the lower back.",
+     "severity": "fix"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 154.9\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 81.33726248705352,
+    "elbow_top": 177.1214143435835,
+    "body_line_min": 104.3851346719422,
+    "knee_min": 154.94641429850392
+   }
+  },
+  {
+   "n": 5,
+   "start": 175,
+   "bottom": 188,
+   "end": 211,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_sag",
+     "measured": "shoulder-hip-ankle angle 111.7\u00b0 (keep \u2265 160\u00b0), hips below the line",
+     "wrong": "Your hips are sagging.",
+     "fix": "Squeeze your glutes and brace your abs so your body forms one straight line.",
+     "why": "A sagging lower back arches the spine and strains the lower back.",
+     "severity": "fix"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 147.5\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 81.28389503788183,
+    "elbow_top": 175.08385299556713,
+    "body_line_min": 111.677030188607,
+    "knee_min": 147.50852948563013
+   }
+  },
+  {
+   "n": 6,
+   "start": 213,
+   "bottom": 221,
+   "end": 238,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_sag",
+     "measured": "shoulder-hip-ankle angle 118.7\u00b0 (keep \u2265 160\u00b0), hips below the line",
+     "wrong": "Your hips are sagging.",
+     "fix": "Squeeze your glutes and brace your abs so your body forms one straight line.",
+     "why": "A sagging lower back arches the spine and strains the lower back.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 81.93598738354433,
+    "elbow_top": 179.41675057692336,
+    "body_line_min": 118.74954647854285,
+    "knee_min": 165.50963743934443
+   }
+  },
+  {
+   "n": 7,
+   "start": 289,
+   "bottom": 291,
+   "end": 314,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_sag",
+     "measured": "shoulder-hip-ankle angle 111.1\u00b0 (keep \u2265 160\u00b0), hips below the line",
+     "wrong": "Your hips are sagging.",
+     "fix": "Squeeze your glutes and brace your abs so your body forms one straight line.",
+     "why": "A sagging lower back arches the spine and strains the lower back.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 85.49324730046112,
+    "elbow_top": 177.61413582402847,
+    "body_line_min": 111.11019846010738,
+    "knee_min": 156.33221165306566
+   }
+  },
+  {
+   "n": 8,
+   "start": 319,
+   "bottom": 333,
+   "end": 348,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight body line",
+    "straight legs"
+   ],
+   "features": {
+    "elbow_min": 78.530105973125,
+    "elbow_top": 170.02310508433789,
+    "body_line_min": NaN,
+    "knee_min": NaN
+   }
+  },
+  {
+   "n": 9,
+   "start": 358,
+   "bottom": 369,
+   "end": 386,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 76.29957853014304,
+    "elbow_top": 165.36839150796652,
+    "body_line_min": 169.06302812214528,
+    "knee_min": 166.78317681738392
+   }
+  },
+  {
+   "n": 10,
+   "start": 395,
+   "bottom": 397,
+   "end": 399,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 131.8\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    },
+    {
+     "key": "hips_sag",
+     "measured": "shoulder-hip-ankle angle 121.8\u00b0 (keep \u2265 160\u00b0), hips below the line",
+     "wrong": "Your hips are sagging.",
+     "fix": "Squeeze your glutes and brace your abs so your body forms one straight line.",
+     "why": "A sagging lower back arches the spine and strains the lower back.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 131.75302789197505,
+    "elbow_top": 173.00777969479526,
+    "body_line_min": 121.84593688257564,
+    "knee_min": 166.50260375316728
+   }
+  },
+  {
+   "n": 11,
+   "start": 400,
+   "bottom": 407,
+   "end": 422,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_sag",
+     "measured": "shoulder-hip-ankle angle 94.0\u00b0 (keep \u2265 160\u00b0), hips below the line",
+     "wrong": "Your hips are sagging.",
+     "fix": "Squeeze your glutes and brace your abs so your body forms one straight line.",
+     "why": "A sagging lower back arches the spine and strains the lower back.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 75.96178489807765,
+    "elbow_top": 177.58763256234968,
+    "body_line_min": 93.96333200346525,
+    "knee_min": 166.20395829572936
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 4,
+  "total_reps": 11,
+  "issue_counts": {
+   "hips_sag": 7,
+   "pushup_knees": 3,
+   "pushup_depth": 1
+  }
+ },
+ "mean_conf": 0.6545623114498125,
+ "label": "good",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/good/side/subject_002_push_up_good_side.mp4"
+}

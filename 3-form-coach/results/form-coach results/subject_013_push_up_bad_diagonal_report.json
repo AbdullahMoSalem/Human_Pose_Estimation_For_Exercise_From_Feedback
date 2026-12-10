@@ -1,0 +1,285 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_013_push_up_bad_diagonal",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "diagonal",
+ "view_ratio": 0.516992590361547,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 3,
+   "bottom": 18,
+   "end": 32,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 147.6\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 58.925490195794616,
+    "elbow_top": 164.42699831517433,
+    "body_line_min": 174.51755209723714,
+    "knee_min": 147.6149572561678
+   }
+  },
+  {
+   "n": 2,
+   "start": 43,
+   "bottom": 55,
+   "end": 71,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 3,
+   "start": 81,
+   "bottom": 96,
+   "end": 110,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 149.6\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 68.57110764193615,
+    "elbow_top": 166.49700390602567,
+    "body_line_min": 172.38908026060858,
+    "knee_min": 149.63614710463145
+   }
+  },
+  {
+   "n": 4,
+   "start": 119,
+   "bottom": 135,
+   "end": 147,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 152.9\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 65.21736471351973,
+    "elbow_top": 162.35430341055968,
+    "body_line_min": 171.1951088820831,
+    "knee_min": 152.89334133896512
+   }
+  },
+  {
+   "n": 5,
+   "start": 160,
+   "bottom": 174,
+   "end": 186,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 151.9\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 68.7748543920104,
+    "elbow_top": 163.60112850470807,
+    "body_line_min": 173.03325950318168,
+    "knee_min": 151.94304300850408
+   }
+  },
+  {
+   "n": 6,
+   "start": 196,
+   "bottom": 212,
+   "end": 226,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 153.7\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 69.30709142591915,
+    "elbow_top": 162.68054064687283,
+    "body_line_min": 172.43275528832558,
+    "knee_min": 153.6612789859142
+   }
+  },
+  {
+   "n": 7,
+   "start": 235,
+   "bottom": 252,
+   "end": 264,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 153.3\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 71.78423896056512,
+    "elbow_top": 160.8336220121546,
+    "body_line_min": 172.7130235765645,
+    "knee_min": 153.2574425702586
+   }
+  },
+  {
+   "n": 8,
+   "start": 276,
+   "bottom": 292,
+   "end": 303,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 153.4\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 68.32360937263137,
+    "elbow_top": 162.34707692073025,
+    "body_line_min": 172.29476340669683,
+    "knee_min": 153.36050095616315
+   }
+  },
+  {
+   "n": 9,
+   "start": 315,
+   "bottom": 328,
+   "end": 341,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 149.4\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 70.59572580096923,
+    "elbow_top": 161.33755389507272,
+    "body_line_min": 172.89038017140933,
+    "knee_min": 149.44123853434223
+   }
+  },
+  {
+   "n": 10,
+   "start": 352,
+   "bottom": 363,
+   "end": 379,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 154.3\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 75.45886848455334,
+    "elbow_top": 163.38652206342735,
+    "body_line_min": 174.51844782938772,
+    "knee_min": 154.2594855145858
+   }
+  },
+  {
+   "n": 11,
+   "start": 390,
+   "bottom": 402,
+   "end": 420,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 67.66887310194778,
+    "elbow_top": 168.51800566637039,
+    "body_line_min": 173.53912457845806,
+    "knee_min": 155.40438184172027
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 1,
+  "total_reps": 11,
+  "issue_counts": {
+   "pushup_knees": 9
+  }
+ },
+ "mean_conf": 0.7082910755746353,
+ "label": "bad",
+ "view_label": "diagonal",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/bad/diagonal/subject_013_push_up_bad_diagonal.mp4"
+}

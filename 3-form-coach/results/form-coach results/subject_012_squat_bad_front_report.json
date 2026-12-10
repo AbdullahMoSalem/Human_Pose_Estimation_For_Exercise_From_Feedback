@@ -1,0 +1,92 @@
+{
+ "exercise": "squat",
+ "clip": "subject_012_squat_bad_front",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "r",
+ "view": "front",
+ "view_ratio": 0.7391103266607271,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 8,
+   "bottom": 14,
+   "end": 23,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 2,
+   "start": 38,
+   "bottom": 45,
+   "end": 55,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 3,
+   "start": 70,
+   "bottom": 75,
+   "end": 82,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 4,
+   "start": 97,
+   "bottom": 108,
+   "end": 118,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 5,
+   "start": 193,
+   "bottom": 199,
+   "end": 205,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 6,
+   "start": 220,
+   "bottom": 230,
+   "end": 242,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  }
+ ],
+ "summary": {
+  "good_reps": 0,
+  "total_reps": 6,
+  "issue_counts": {}
+ },
+ "mean_conf": 0.8012736746006541,
+ "label": "bad",
+ "view_label": "front",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/squat/bad/front/subject_012_squat_bad_front.mp4"
+}

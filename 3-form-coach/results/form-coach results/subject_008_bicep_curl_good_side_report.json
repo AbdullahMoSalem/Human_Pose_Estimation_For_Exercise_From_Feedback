@@ -1,0 +1,32 @@
+{
+ "exercise": "curl",
+ "clip": "subject_008_bicep_curl_good_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "r",
+ "view": "front",
+ "view_ratio": 0.5964446157551968,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 0,
+   "bottom": 34,
+   "end": 449,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": true,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  }
+ ],
+ "summary": {
+  "good_reps": 0,
+  "total_reps": 1,
+  "issue_counts": {}
+ },
+ "mean_conf": 0.15110768660902976,
+ "label": "good",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/bicep_curl/good/side/subject_008_bicep_curl_good_side.mp4"
+}

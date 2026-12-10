@@ -1,0 +1,44 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_015_push_up_bad_front",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "front",
+ "view_ratio": 1.8770246584192953,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 28,
+   "bottom": 51,
+   "end": 60,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 2,
+   "start": 150,
+   "bottom": 173,
+   "end": 181,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  }
+ ],
+ "summary": {
+  "good_reps": 0,
+  "total_reps": 2,
+  "issue_counts": {}
+ },
+ "mean_conf": 0.32223759933679114,
+ "label": "bad",
+ "view_label": "front",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/bad/front/subject_015_push_up_bad_front.mp4"
+}

@@ -1,0 +1,171 @@
+{
+ "exercise": "squat",
+ "clip": "subject_002_squat_bad_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.19455259507928108,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 25,
+   "bottom": 35,
+   "end": 37,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "forward lean"
+   ],
+   "features": {
+    "knee_min": 60.263518421210385,
+    "lean_bottom": NaN,
+    "knee_top": 161.6229667643381
+   }
+  },
+  {
+   "n": 2,
+   "start": 50,
+   "bottom": 55,
+   "end": 60,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_depth",
+     "measured": "knee bent to 127.4\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Squat is too shallow.",
+     "fix": "Sit lower until your thighs are at least parallel to the floor.",
+     "why": "Partial reps train less of your legs and glutes.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 127.39864463595221,
+    "lean_bottom": 5.41053680133544,
+    "knee_top": 173.15908453412524
+   }
+  },
+  {
+   "n": 3,
+   "start": 75,
+   "bottom": 91,
+   "end": 107,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 56.8\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 48.72406209644713,
+    "lean_bottom": 56.84329395305086,
+    "knee_top": 171.8590972481443
+   }
+  },
+  {
+   "n": 4,
+   "start": 118,
+   "bottom": 135,
+   "end": 158,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 30.260472801258818,
+    "lean_bottom": 38.98571104191764,
+    "knee_top": 168.24092794702435
+   }
+  },
+  {
+   "n": 5,
+   "start": 170,
+   "bottom": 187,
+   "end": 209,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 36.72123472468032,
+    "lean_bottom": 44.053234167073434,
+    "knee_top": 165.26911310808086
+   }
+  },
+  {
+   "n": 6,
+   "start": 225,
+   "bottom": 247,
+   "end": 268,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 33.17569197825536,
+    "lean_bottom": 32.234632686843696,
+    "knee_top": 165.22438543547534
+   }
+  },
+  {
+   "n": 7,
+   "start": 337,
+   "bottom": 360,
+   "end": 375,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 37.81198649013111,
+    "lean_bottom": 40.77634173290085,
+    "knee_top": 167.8128543702363
+   }
+  },
+  {
+   "n": 8,
+   "start": 389,
+   "bottom": 410,
+   "end": 431,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 32.54402603047515,
+    "lean_bottom": 29.246715317253376,
+    "knee_top": 162.02776315136245
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 6,
+  "total_reps": 8,
+  "issue_counts": {
+   "squat_depth": 1,
+   "squat_lean": 1
+  }
+ },
+ "mean_conf": 0.6080518792072932,
+ "label": "bad",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/squat/bad/side/subject_002_squat_bad_side.mp4"
+}

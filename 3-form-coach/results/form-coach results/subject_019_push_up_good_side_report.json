@@ -1,0 +1,94 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_019_push_up_good_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.20057709781630426,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 2,
+   "bottom": 9,
+   "end": 18,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 103.4\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 103.42076411074818,
+    "elbow_top": 170.87967540942955,
+    "body_line_min": 164.92904790886746,
+    "knee_min": 163.42594251799125
+   }
+  },
+  {
+   "n": 2,
+   "start": 28,
+   "bottom": 38,
+   "end": 50,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight body line",
+    "straight legs"
+   ],
+   "features": {
+    "elbow_min": 95.63584158075271,
+    "elbow_top": 170.22104508809812,
+    "body_line_min": NaN,
+    "knee_min": NaN
+   }
+  },
+  {
+   "n": 3,
+   "start": 58,
+   "bottom": 71,
+   "end": 80,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 101.2\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 101.2387546623527,
+    "elbow_top": 168.7712569628645,
+    "body_line_min": 166.51855097110302,
+    "knee_min": 166.46799811101286
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 1,
+  "total_reps": 3,
+  "issue_counts": {
+   "pushup_depth": 2
+  }
+ },
+ "mean_conf": 0.6943026408553123,
+ "label": "good",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/good/side/subject_019_push_up_good_side.mp4"
+}

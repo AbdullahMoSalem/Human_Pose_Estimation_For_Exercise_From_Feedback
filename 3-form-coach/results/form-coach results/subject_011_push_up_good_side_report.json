@@ -1,0 +1,173 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_011_push_up_good_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.04905756746747926,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 1,
+   "bottom": 5,
+   "end": 13,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 70.65975391869682,
+    "elbow_top": 157.2938484650765,
+    "body_line_min": 166.419252571213,
+    "knee_min": 155.6282215692278
+   }
+  },
+  {
+   "n": 2,
+   "start": 17,
+   "bottom": 24,
+   "end": 33,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 80.20144457904344,
+    "elbow_top": 162.98571923826333,
+    "body_line_min": 164.2583516649878,
+    "knee_min": 157.06513755862846
+   }
+  },
+  {
+   "n": 3,
+   "start": 35,
+   "bottom": 43,
+   "end": 51,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 57.13437126178794,
+    "elbow_top": 164.95616115413802,
+    "body_line_min": 167.2704460554462,
+    "knee_min": 157.47107521771946
+   }
+  },
+  {
+   "n": 4,
+   "start": 54,
+   "bottom": 62,
+   "end": 71,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 73.00932091000506,
+    "elbow_top": 175.27199084228016,
+    "body_line_min": 163.10048668702635,
+    "knee_min": 159.05945982977084
+   }
+  },
+  {
+   "n": 5,
+   "start": 74,
+   "bottom": 81,
+   "end": 89,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 88.40675133023298,
+    "elbow_top": 170.13969070979377,
+    "body_line_min": 165.50537939254096,
+    "knee_min": 159.72669290381143
+   }
+  },
+  {
+   "n": 6,
+   "start": 93,
+   "bottom": 99,
+   "end": 110,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 81.08868559385405,
+    "elbow_top": 167.70548064962165,
+    "body_line_min": 163.94977078040333,
+    "knee_min": 158.6785805087145
+   }
+  },
+  {
+   "n": 7,
+   "start": 112,
+   "bottom": 119,
+   "end": 131,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 82.28697610570774,
+    "elbow_top": 167.17718270784462,
+    "body_line_min": 165.47224147569642,
+    "knee_min": 159.02754965829016
+   }
+  },
+  {
+   "n": 8,
+   "start": 134,
+   "bottom": 141,
+   "end": 156,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 75.53300442300227,
+    "elbow_top": 170.40507422484015,
+    "body_line_min": 163.41418810615954,
+    "knee_min": 161.37564431228665
+   }
+  },
+  {
+   "n": 9,
+   "start": 162,
+   "bottom": 169,
+   "end": 180,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 42.208055761838864,
+    "elbow_top": 166.86501238411043,
+    "body_line_min": 165.95798707502038,
+    "knee_min": 164.64427737130129
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 9,
+  "total_reps": 9,
+  "issue_counts": {}
+ },
+ "mean_conf": 0.7254989204179172,
+ "label": "good",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/good/side/subject_011_push_up_good_side.mp4"
+}

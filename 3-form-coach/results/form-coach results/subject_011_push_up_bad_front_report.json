@@ -1,0 +1,116 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_011_push_up_bad_front",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "front",
+ "view_ratio": 2.2392392180067686,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 3,
+   "bottom": 18,
+   "end": 31,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 2,
+   "start": 69,
+   "bottom": 70,
+   "end": 86,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 3,
+   "start": 100,
+   "bottom": 110,
+   "end": 128,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 4,
+   "start": 140,
+   "bottom": 146,
+   "end": 147,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 5,
+   "start": 147,
+   "bottom": 159,
+   "end": 185,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 6,
+   "start": 213,
+   "bottom": 215,
+   "end": 230,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 7,
+   "start": 264,
+   "bottom": 280,
+   "end": 306,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 8,
+   "start": 310,
+   "bottom": 313,
+   "end": 318,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  }
+ ],
+ "summary": {
+  "good_reps": 0,
+  "total_reps": 8,
+  "issue_counts": {}
+ },
+ "mean_conf": 0.3937331804884569,
+ "label": "bad",
+ "view_label": "front",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/bad/front/subject_011_push_up_bad_front.mp4"
+}

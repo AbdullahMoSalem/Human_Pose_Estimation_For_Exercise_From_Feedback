@@ -1,0 +1,221 @@
+exercise,clip,view,reps,judged,good,out_of_frame,whole_clip
+Bicep curl,subject_001_bicep_curl_bad_side,side,8,6,2,2,False
+Bicep curl,subject_002_bicep_curl_bad_side,side,5,5,0,0,False
+Bicep curl,subject_003_bicep_curl_bad_side,side,14,12,1,2,False
+Bicep curl,subject_004_bicep_curl_bad_side,side,2,2,1,0,False
+Bicep curl,subject_005_bicep_curl_bad_side,side,7,7,0,0,False
+Bicep curl,subject_006_bicep_curl_bad_side,side,8,8,5,0,False
+Bicep curl,subject_007_bicep_curl_bad_side,side,21,21,2,0,False
+Bicep curl,subject_008_bicep_curl_bad_side,side,15,10,0,5,False
+Bicep curl,subject_009_bicep_curl_bad_side,side,17,14,3,3,False
+Bicep curl,subject_010_bicep_curl_bad_side,side,7,7,7,0,False
+Bicep curl,subject_011_bicep_curl_bad_side,side,10,10,5,0,False
+Bicep curl,subject_012_bicep_curl_bad_side,side,7,7,1,0,False
+Bicep curl,subject_013_bicep_curl_bad_side,side,7,7,2,0,False
+Bicep curl,subject_014_bicep_curl_bad_side,side,11,11,0,0,False
+Bicep curl,subject_015_bicep_curl_bad_side,side,8,7,0,1,False
+Bicep curl,subject_016_bicep_curl_bad_side,side,10,10,10,0,False
+Bicep curl,subject_017_bicep_curl_bad_side,side,9,9,2,0,False
+Bicep curl,subject_018_bicep_curl_bad_side,side,6,6,5,0,False
+Bicep curl,subject_019_bicep_curl_bad_side,side,10,10,5,0,False
+Bicep curl,subject_020_bicep_curl_bad_side,side,10,10,0,0,False
+Bicep curl,subject_021_bicep_curl_bad_side,side,6,5,4,1,False
+Bicep curl,subject_022_bicep_curl_bad_side,side,18,18,0,0,False
+Bicep curl,subject_023_bicep_curl_bad_side,side,8,8,8,0,False
+Bicep curl,subject_024_bicep_curl_bad_side,side,11,11,10,0,False
+Bicep curl,subject_026_bicep_curl_bad_side,side,8,7,0,1,False
+Bicep curl,subject_001_bicep_curl_good_side,side,8,7,2,1,False
+Bicep curl,subject_002_bicep_curl_good_side,side,4,4,0,0,False
+Bicep curl,subject_003_bicep_good_side,side,9,8,3,1,False
+Bicep curl,subject_004_bicep_curl_good_side,side,4,4,4,0,False
+Bicep curl,subject_005_bicep_curl_good_side,side,6,6,0,0,False
+Bicep curl,subject_006_bicep_curl_good_side,side,9,9,7,0,False
+Bicep curl,subject_007_bicep_curl_good_side,side,7,5,1,2,False
+Bicep curl,subject_008_bicep_curl_good_side,front,1,0,0,0,True
+Bicep curl,subject_009_bicep_curl_good_side,side,11,11,11,0,False
+Bicep curl,subject_010_bicep_curl_good_side,side,7,6,6,1,False
+Bicep curl,subject_011_bicep_curl_good_side,side,8,8,7,0,False
+Bicep curl,subject_012_bicep_curl_good_side,side,6,6,5,0,False
+Bicep curl,subject_013_bicep_curl_good_side,side,8,7,7,1,False
+Bicep curl,subject_014_bicep_curl_good_side,side,11,7,3,4,False
+Bicep curl,subject_015_bicep_curl_good_side,side,6,6,5,0,False
+Bicep curl,subject_016_bicep_curl_good_side,side,8,8,8,0,False
+Bicep curl,subject_017_bicep_curl_good_side,side,7,7,7,0,False
+Bicep curl,subject_018_bicep_curl_good_side,side,8,8,8,0,False
+Bicep curl,subject_019_bicep_curl_good_side,side,8,8,8,0,False
+Bicep curl,subject_020_bicep_curl_good_side,side,9,9,0,0,False
+Bicep curl,subject_021_bicep_curl_good_side,side,6,5,4,1,False
+Bicep curl,subject_022_bicep_curl_good_side,side,6,6,5,0,False
+Bicep curl,subject_023_bicep_curl_good_side,side,8,8,8,0,False
+Bicep curl,subject_024_bicep_curl_good_side,side,11,11,10,0,False
+Bicep curl,subject_026_bicep_curl_good_side,side,6,6,5,0,False
+Push-up,subject_001_push_up_bad_side,side,11,7,0,4,False
+Push-up,subject_002_push_up_bad_side,side,28,8,1,20,False
+Push-up,subject_003_push_up_bad_side,side,15,6,0,9,False
+Push-up,subject_004_push_up_bad_side,side,5,5,0,0,False
+Push-up,subject_005_push_up_bad_side,side,3,1,0,2,False
+Push-up,subject_006_push_up_bad_side,side,8,8,0,0,False
+Push-up,subject_007_push_up_bad_side,side,8,1,0,7,False
+Push-up,subject_008_push_up_bad_side,side,13,3,0,10,False
+Push-up,subject_009_push_up_bad_side,side,5,5,0,0,False
+Push-up,subject_010_push_up_bad_side,side,9,8,5,1,False
+Push-up,subject_011_push_up_bad_side,side,10,1,0,9,False
+Push-up,subject_012_push_up_bad_side,side,16,0,0,16,False
+Push-up,subject_013_push_up_bad_side,side,11,8,0,3,False
+Push-up,subject_014_push_up_bad_side,side,10,0,0,10,False
+Push-up,subject_015_push_up_bad_side,side,4,4,0,0,False
+Push-up,subject_016_push_up_bad_side,side,0,0,0,0,False
+Push-up,subject_017_push_up_bad_side,side,10,10,9,0,False
+Push-up,subject_018_push_up_bad_side,side,8,8,0,0,False
+Push-up,subject_019_push_up_bad_side,side,3,3,1,0,False
+Push-up,subject_020_push_up_bad_side,side,10,0,0,10,False
+Push-up,subject_021_push_up_bad_side,side,1,1,0,0,True
+Push-up,subject_022_push_up_bad_side,side,12,11,0,1,False
+Push-up,subject_023_push_up_bad_side,side,7,7,0,0,False
+Push-up,subject_024_push_up_bad_side,side,15,1,0,14,False
+Push-up,subject_001_push_up_good_side,side,13,11,2,2,False
+Push-up,subject_002_push_up_good_side,side,11,11,4,0,False
+Push-up,subject_003_push_up_good_side,side,18,16,15,2,False
+Push-up,subject_004_push_up_good_side,side,7,7,0,0,False
+Push-up,subject_005_push_up_good_side,side,8,8,0,0,False
+Push-up,subject_006_push_up_good_side,side,16,16,5,0,False
+Push-up,subject_007_push_up_good_side,side,13,0,0,13,False
+Push-up,subject_008_push_up_good_side,side,9,9,6,0,False
+Push-up,subject_009_push_up_good_side,side,9,2,0,7,False
+Push-up,subject_010_push_up_good_side,side,19,19,16,0,False
+Push-up,subject_011_push_up_good_side,side,9,9,9,0,False
+Push-up,subject_012_push_up_good_side,side,23,8,6,15,False
+Push-up,subject_013_push_up_good_side,side,19,19,16,0,False
+Push-up,subject_014_push_up_good_side,side,16,10,10,6,False
+Push-up,subject_015_push_up_good_side,side,13,13,13,0,False
+Push-up,subject_016_push_up_good_side,side,14,14,0,0,False
+Push-up,subject_017_push_up_good_side,side,3,2,1,1,False
+Push-up,subject_018_push_up_good_side,side,9,9,5,0,False
+Push-up,subject_019_push_up_good_side,side,3,3,1,0,False
+Push-up,subject_020_push_up_good_side,side,3,3,2,0,False
+Push-up,subject_021_push_up_good_side,side,16,16,15,0,False
+Push-up,subject_022_push_up_good_side,side,18,17,0,1,False
+Push-up,subject_023_push_up_good_side,side,11,11,1,0,False
+Push-up,subject_024_push_up_good_side,side,17,3,3,14,False
+Squat,subject_001_squat_bad_side,side,14,5,5,9,False
+Squat,subject_002_squat_bad_side,side,8,8,6,0,False
+Squat,subject_003_squat_bad_side,side,20,18,17,2,False
+Squat,subject_004_squat_bad_side,side,11,11,9,0,False
+Squat,subject_005_squat_bad_side,side,17,17,17,0,False
+Squat,subject_006_squat_bad_side,side,17,17,17,0,False
+Squat,subject_007_squat_bad_side,side,15,9,7,6,False
+Squat,subject_008_squat_bad_side,side,20,20,2,0,False
+Squat,subject_009_squat_bad_side,side,19,19,0,0,False
+Squat,subject_010_squat_bad_side,side,14,14,10,0,False
+Squat,subject_011_squat_bad_side,side,8,8,8,0,False
+Squat,subject_012_squat_bad_side,side,15,15,4,0,False
+Squat,subject_013_squat_bad_side,side,14,14,14,0,False
+Squat,subject_014_squat_bad_side,side,15,15,15,0,False
+Squat,subject_015_squat_bad_side,side,7,6,6,1,False
+Squat,subject_016_squat_bad_side,side,13,13,13,0,False
+Squat,subject_017_squat_bad_side,side,12,10,10,2,False
+Squat,subject_018_squat_bad_side,side,12,12,12,0,False
+Squat,subject_019_squat_bad_side,side,8,8,6,0,False
+Squat,subject_020_squat_bad_side,side,11,11,11,0,False
+Squat,subject_021_squat_bad_side,side,15,14,14,1,False
+Squat,subject_022_squat_bad_side,side,8,5,4,3,False
+Squat,subject_023_squat_bad_side,side,16,16,9,0,False
+Squat,subject_024_squat_bad_side,side,13,12,4,1,False
+Squat,subject_026_squat_bad_side,side,11,11,11,0,False
+Squat,subject_001_squat_good_side,side,17,3,3,14,False
+Squat,subject_002_squat_good_side,side,14,12,2,2,False
+Squat,subject_003_squat_good_side,side,12,1,0,11,False
+Squat,subject_004_squat_good_side,side,10,10,10,0,False
+Squat,subject_005_squat_good_side,side,17,16,16,1,False
+Squat,subject_006_squat_good_side,side,17,16,16,1,False
+Squat,subject_007_squat_good_side,side,14,14,14,0,False
+Squat,subject_008_squat_good_side,side,13,13,2,0,False
+Squat,subject_009_squat_good_side,side,11,11,10,0,False
+Squat,subject_010_squat_good_side,side,16,16,16,0,False
+Squat,subject_011_squat_good_side,side,13,13,13,0,False
+Squat,subject_012_squat_good_side,side,12,12,12,0,False
+Squat,subject_013_squat_good_side,side,12,12,12,0,False
+Squat,subject_014_squat_good_side,side,15,15,15,0,False
+Squat,subject_015_squat_good_side,side,11,11,11,0,False
+Squat,subject_016_squat_good_side,side,10,9,4,1,False
+Squat,subject_017_squat_good_side,side,13,13,12,0,False
+Squat,subject_018_squat_good_side,side,15,15,15,0,False
+Squat,subject_019_squat_good_side,side,10,10,9,0,False
+Squat,subject_020_squat_good_side,side,15,14,14,1,False
+Squat,subject_021_squat_good_side,side,1,1,1,0,True
+Squat,subject_022_squat_good_side,side,14,14,14,0,False
+Squat,subject_023_squat_good_side,side,16,16,9,0,False
+Squat,subject_024_squat_good_side,side,9,9,9,0,False
+Squat,subject_026_squat_good_side,side,12,6,5,6,False
+Squat,subject_019_squat_bad_front,front,10,0,0,0,False
+Squat,subject_024_squat_bad_front,front,8,0,0,0,False
+Squat,subject_012_squat_good_front,front,13,0,0,0,False
+Squat,subject_005_squat_bad_front,front,1,0,0,0,False
+Squat,subject_003_squat_bad_front,front,8,0,0,0,False
+Squat,subject_004_squat_bad_front,front,3,0,0,0,False
+Squat,subject_010_squat_good_front,front,16,0,0,0,False
+Squat,subject_026_squat_bad_front,front,14,0,0,0,False
+Squat,subject_021_squat_bad_front,front,15,0,0,0,False
+Squat,subject_002_squat_good_front,front,15,0,0,0,False
+Squat,subject_002_squat_bad_front,front,9,0,0,0,False
+Squat,subject_012_squat_bad_front,front,6,0,0,0,False
+Squat,subject_005_squat_good_diagonal,front,13,0,0,0,False
+Squat,subject_002_squat_bad_diagonal,front,6,0,0,0,False
+Squat,subject_015_squat_good_diagonal,front,11,0,0,0,False
+Squat,subject_006_squat_bad_diagonal,front,17,0,0,0,False
+Squat,subject_017_squat_bad_diagonal,diagonal,13,13,12,0,False
+Squat,subject_004_squat_good_diagonal,front,9,0,0,0,False
+Squat,subject_003_squat_good_diagonal,front,23,0,0,0,False
+Squat,subject_014_squat_bad_diagonal,diagonal,15,15,0,0,False
+Squat,subject_021_squat_bad_diagonal,diagonal,13,13,0,0,False
+Squat,subject_008_squat_bad_diagonal,front,19,0,0,0,False
+Squat,subject_010_squat_good_diagonal,front,16,0,0,0,False
+Squat,subject_014_squat_good_diagonal,diagonal,15,15,15,0,False
+Push-up,subject_011_push_up_bad_front,front,8,0,0,0,False
+Push-up,subject_015_push_up_bad_front,front,2,0,0,0,False
+Push-up,subject_012_push_up_good_front,front,20,0,0,0,False
+Push-up,subject_013_push_up_good_front,front,21,0,0,0,False
+Push-up,subject_005_push_up_good_front,front,14,0,0,0,False
+Push-up,subject_010_push_up_good_front,front,23,0,0,0,False
+Push-up,subject_023_push_up_good_front,front,12,0,0,0,False
+Push-up,subject_008_push_up_good_front,front,10,0,0,0,False
+Push-up,subject_002_push_up_good_front,front,23,0,0,0,False
+Push-up,subject_007_push_up_bad_front,front,18,0,0,0,False
+Push-up,subject_024_push_up_bad_front,front,20,0,0,0,False
+Push-up,subject_005_push_up_bad_front,front,13,0,0,0,False
+Push-up,subject_002_push_up_bad_diagonal,front,14,0,0,0,False
+Push-up,subject_008_push_up_bad_diagonal,front,14,0,0,0,False
+Push-up,subject_021_push_up_bad_diagonal,diagonal,1,1,0,0,True
+Push-up,subject_020_push_up_bad_diagonal,side,1,1,0,0,True
+Push-up,subject_023_push_up_good_diagonal,front,12,0,0,0,False
+Push-up,subject_001_push_up_bad_diagonal,front,15,0,0,0,False
+Push-up,subject_013_push_up_bad_diagonal,diagonal,11,10,1,1,False
+Push-up,subject_007_push_up_good_diagonal,front,18,0,0,0,False
+Push-up,subject_010_push_up_good_diagonal,diagonal,19,19,4,0,False
+Push-up,subject_016_push_up_good_diagonal,side,11,1,1,10,False
+Push-up,subject_010_push_up_bad_diagonal,front,8,0,0,0,False
+Push-up,subject_003_push_up_good_diagonal,side,10,1,0,9,False
+Bicep curl,subject_024_bicep_curl_bad_front,front,7,0,0,0,False
+Bicep curl,subject_019_bicep_curl_bad_front,front,8,0,0,0,False
+Bicep curl,subject_018_bicep_curl_good_front,front,15,0,0,0,False
+Bicep curl,subject_004_bicep_curl_good_front,front,4,0,0,0,False
+Bicep curl,subject_005_bicep_curl_good_front,front,6,0,0,0,False
+Bicep curl,subject_012_bicep_curl_good_front,front,7,0,0,0,False
+Bicep curl,subject_011_bicep_curl_good_front,front,8,0,0,0,False
+Bicep curl,subject_001_bicep_curl_good_front,front,8,0,0,0,False
+Bicep curl,subject_009_bicep_curl_bad_front,front,17,0,0,0,False
+Bicep curl,subject_010_bicep_curl_bad_front,front,8,0,0,0,False
+Bicep curl,subject_015_bicep_curl_bad_front,front,8,0,0,0,False
+Bicep curl,subject_020_bicep_curl_good_front,front,10,0,0,0,False
+Bicep curl,subject_010_bicep_curl_good_diagonal,front,7,0,0,0,False
+Bicep curl,subject_012_bicep_curl_bad_diagonal,diagonal,6,6,6,0,False
+Bicep curl,subject_007_bicep_curl_bad_diagonal,front,22,0,0,0,False
+Bicep curl,subject_015_bicep_curl_bad_diagonal,front,7,0,0,0,False
+Bicep curl,subject_021_bicep_curl_bad_diagonal,diagonal,14,14,14,0,False
+Bicep curl,subject_026_bicep_curl_bad_diagonal,front,7,0,0,0,False
+Bicep curl,subject_014_bicep_curl_bad_diagonal,side,10,10,0,0,False
+Bicep curl,subject_001_bicep_curl_good_diagonal,diagonal,5,5,5,0,False
+Bicep curl,subject_024_bicep_curl_bad_diagonal,diagonal,7,7,3,0,False
+Bicep curl,subject_007_bicep_curl_good_diagonal,front,6,0,0,0,False
+Bicep curl,subject_024_bicep_curl_good_diagonal,diagonal,8,8,7,0,False
+Bicep curl,subject_004_bicep_curl_bad_diagonal,diagonal,4,4,1,0,False

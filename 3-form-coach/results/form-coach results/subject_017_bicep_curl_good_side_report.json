@@ -1,0 +1,150 @@
+{
+ "exercise": "curl",
+ "clip": "subject_017_bicep_curl_good_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.27503333908346433,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 61,
+   "bottom": 139,
+   "end": 149,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 55.18448173594209,
+    "elbow_max": 171.65648645882632,
+    "upper_arm_max": 26.20715494435466,
+    "torso_swing": 10.96667373411031
+   }
+  },
+  {
+   "n": 2,
+   "start": 176,
+   "bottom": 184,
+   "end": 195,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 50.99590412361658,
+    "elbow_max": 151.32286560719402,
+    "upper_arm_max": 19.014232086236944,
+    "torso_swing": 5.16440910885345
+   }
+  },
+  {
+   "n": 3,
+   "start": 221,
+   "bottom": 231,
+   "end": 242,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 148.4\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 47.88450417915444,
+    "elbow_max": 148.41944939744016,
+    "upper_arm_max": 15.33746357787796,
+    "torso_swing": 5.254645218163933
+   }
+  },
+  {
+   "n": 4,
+   "start": 268,
+   "bottom": 279,
+   "end": 290,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 49.83949712244952,
+    "elbow_max": 150.02536101588282,
+    "upper_arm_max": 15.359020723527761,
+    "torso_swing": 6.229603628885404
+   }
+  },
+  {
+   "n": 5,
+   "start": 315,
+   "bottom": 326,
+   "end": 337,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 49.81545728293705,
+    "elbow_max": 151.53852457305325,
+    "upper_arm_max": 17.937917492421185,
+    "torso_swing": 4.25252832453687
+   }
+  },
+  {
+   "n": 6,
+   "start": 365,
+   "bottom": 375,
+   "end": 388,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 49.05721359799338,
+    "elbow_max": 151.7926156484675,
+    "upper_arm_max": 16.572351623257447,
+    "torso_swing": 4.841076671621156
+   }
+  },
+  {
+   "n": 7,
+   "start": 417,
+   "bottom": 427,
+   "end": 439,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 50.98401546657599,
+    "elbow_max": 154.61121118512972,
+    "upper_arm_max": 18.607446087017536,
+    "torso_swing": 4.86635699384086
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 7,
+  "total_reps": 7,
+  "issue_counts": {
+   "curl_bottom": 1
+  }
+ },
+ "mean_conf": 0.7847155853692028,
+ "label": "good",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/bicep_curl/good/side/subject_017_bicep_curl_good_side.mp4"
+}

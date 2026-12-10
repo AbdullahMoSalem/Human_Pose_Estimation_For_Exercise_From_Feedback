@@ -1,0 +1,226 @@
+{
+ "exercise": "squat",
+ "clip": "subject_016_squat_good_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.2254324197357089,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 16,
+   "bottom": 30,
+   "end": 42,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 51.3\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 61.84728166248997,
+    "lean_bottom": 51.335428391439855,
+    "knee_top": 174.69119159309764
+   }
+  },
+  {
+   "n": 2,
+   "start": 53,
+   "bottom": 66,
+   "end": 79,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 51.0\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 57.98983131127815,
+    "lean_bottom": 50.9588327559837,
+    "knee_top": 170.5080336856791
+   }
+  },
+  {
+   "n": 3,
+   "start": 91,
+   "bottom": 105,
+   "end": 118,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 50.4\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 62.90545611604053,
+    "lean_bottom": 50.43916457279075,
+    "knee_top": 175.23410126751412
+   }
+  },
+  {
+   "n": 4,
+   "start": 131,
+   "bottom": 144,
+   "end": 157,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 59.749585609402,
+    "lean_bottom": 49.15193409629272,
+    "knee_top": 176.37259911443167
+   }
+  },
+  {
+   "n": 5,
+   "start": 169,
+   "bottom": 183,
+   "end": 196,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 59.118513388804956,
+    "lean_bottom": 48.69358564370348,
+    "knee_top": 177.4808251127585
+   }
+  },
+  {
+   "n": 6,
+   "start": 210,
+   "bottom": 223,
+   "end": 236,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 57.50090029098234,
+    "lean_bottom": 49.57216487752572,
+    "knee_top": 175.82395805413546
+   }
+  },
+  {
+   "n": 7,
+   "start": 251,
+   "bottom": 255,
+   "end": 258,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 8,
+   "start": 269,
+   "bottom": 272,
+   "end": 276,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_depth",
+     "measured": "knee bent to 124.1\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Squat is too shallow.",
+     "fix": "Sit lower until your thighs are at least parallel to the floor.",
+     "why": "Partial reps train less of your legs and glutes.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "forward lean"
+   ],
+   "features": {
+    "knee_min": 124.08177980971342,
+    "lean_bottom": NaN,
+    "knee_top": 171.35891485301062
+   }
+  },
+  {
+   "n": 9,
+   "start": 291,
+   "bottom": 303,
+   "end": 316,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 60.41080579780299,
+    "lean_bottom": 48.60985523800279,
+    "knee_top": 175.44549564266723
+   }
+  },
+  {
+   "n": 10,
+   "start": 331,
+   "bottom": 336,
+   "end": 339,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_depth",
+     "measured": "knee bent to 115.3\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Squat is too shallow.",
+     "fix": "Sit lower until your thighs are at least parallel to the floor.",
+     "why": "Partial reps train less of your legs and glutes.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 115.28825966736925,
+    "lean_bottom": 29.70147929493986,
+    "knee_top": 176.7176571379912
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 4,
+  "total_reps": 10,
+  "issue_counts": {
+   "squat_lean": 3,
+   "squat_depth": 2
+  }
+ },
+ "mean_conf": 0.703497805537449,
+ "label": "good",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/squat/good/side/subject_016_squat_good_side.mp4"
+}

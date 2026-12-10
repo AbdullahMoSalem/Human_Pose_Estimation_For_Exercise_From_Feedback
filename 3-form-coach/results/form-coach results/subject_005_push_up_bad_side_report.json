@@ -1,0 +1,81 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_005_push_up_bad_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.2681056262361147,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 7,
+   "bottom": 14,
+   "end": 49,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 120.8\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    },
+    {
+     "key": "hips_pike",
+     "measured": "shoulder-hip-ankle angle 153.8\u00b0 (keep \u2265 160\u00b0), hips above the line",
+     "wrong": "Your hips are piked up.",
+     "fix": "Lower your hips into a straight line from shoulders to ankles.",
+     "why": "Piking takes the work off your chest and core.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 120.8341831728812,
+    "elbow_top": 170.18141980128732,
+    "body_line_min": 153.77270855282399,
+    "knee_min": 170.29204448627044
+   }
+  },
+  {
+   "n": 2,
+   "start": 264,
+   "bottom": 273,
+   "end": 287,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 3,
+   "start": 290,
+   "bottom": 295,
+   "end": 296,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  }
+ ],
+ "summary": {
+  "good_reps": 0,
+  "total_reps": 3,
+  "issue_counts": {
+   "pushup_depth": 1,
+   "hips_pike": 1
+  }
+ },
+ "mean_conf": 0.6894575340305782,
+ "label": "bad",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/bad/side/subject_005_push_up_bad_side.mp4"
+}

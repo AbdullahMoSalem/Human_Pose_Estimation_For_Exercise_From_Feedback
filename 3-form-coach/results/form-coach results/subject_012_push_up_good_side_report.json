@@ -1,0 +1,378 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_012_push_up_good_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.1364016458752318,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 0,
+   "bottom": 2,
+   "end": 10,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 2,
+   "start": 12,
+   "bottom": 14,
+   "end": 19,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 3,
+   "start": 24,
+   "bottom": 29,
+   "end": 38,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 4,
+   "start": 41,
+   "bottom": 46,
+   "end": 57,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 5,
+   "start": 60,
+   "bottom": 67,
+   "end": 75,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight body line",
+    "straight legs"
+   ],
+   "features": {
+    "elbow_min": 69.25434164057424,
+    "elbow_top": 167.86460551204954,
+    "body_line_min": NaN,
+    "knee_min": NaN
+   }
+  },
+  {
+   "n": 6,
+   "start": 78,
+   "bottom": 85,
+   "end": 93,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 7,
+   "start": 97,
+   "bottom": 103,
+   "end": 112,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight body line",
+    "straight legs"
+   ],
+   "features": {
+    "elbow_min": 86.06743722878834,
+    "elbow_top": 170.77595714561758,
+    "body_line_min": NaN,
+    "knee_min": NaN
+   }
+  },
+  {
+   "n": 8,
+   "start": 115,
+   "bottom": 124,
+   "end": 131,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight body line",
+    "straight legs"
+   ],
+   "features": {
+    "elbow_min": 73.3851566501254,
+    "elbow_top": 173.1462215910811,
+    "body_line_min": NaN,
+    "knee_min": NaN
+   }
+  },
+  {
+   "n": 9,
+   "start": 137,
+   "bottom": 142,
+   "end": 155,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 10,
+   "start": 156,
+   "bottom": 163,
+   "end": 170,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight body line",
+    "straight legs"
+   ],
+   "features": {
+    "elbow_min": 73.3837875101555,
+    "elbow_top": 170.68538846862893,
+    "body_line_min": NaN,
+    "knee_min": NaN
+   }
+  },
+  {
+   "n": 11,
+   "start": 172,
+   "bottom": 180,
+   "end": 190,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 12,
+   "start": 193,
+   "bottom": 197,
+   "end": 199,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 13,
+   "start": 202,
+   "bottom": 204,
+   "end": 208,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 14,
+   "start": 211,
+   "bottom": 214,
+   "end": 217,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 15,
+   "start": 220,
+   "bottom": 222,
+   "end": 225,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 16,
+   "start": 230,
+   "bottom": 232,
+   "end": 235,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 17,
+   "start": 238,
+   "bottom": 241,
+   "end": 247,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 18,
+   "start": 254,
+   "bottom": 255,
+   "end": 263,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 19,
+   "start": 267,
+   "bottom": 274,
+   "end": 280,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight body line",
+    "straight legs"
+   ],
+   "features": {
+    "elbow_min": 76.77445804718458,
+    "elbow_top": 167.7284696553251,
+    "body_line_min": NaN,
+    "knee_min": NaN
+   }
+  },
+  {
+   "n": 20,
+   "start": 286,
+   "bottom": 288,
+   "end": 290,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 139.2\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight body line",
+    "straight legs"
+   ],
+   "features": {
+    "elbow_min": 139.23690954311576,
+    "elbow_top": 162.79306062931838,
+    "body_line_min": NaN,
+    "knee_min": NaN
+   }
+  },
+  {
+   "n": 21,
+   "start": 295,
+   "bottom": 296,
+   "end": 300,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 22,
+   "start": 305,
+   "bottom": 311,
+   "end": 319,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 151.4\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 85.06362383618945,
+    "elbow_top": 169.71053597769827,
+    "body_line_min": 167.46772381874635,
+    "knee_min": 151.39912124006358
+   }
+  },
+  {
+   "n": 23,
+   "start": 323,
+   "bottom": 331,
+   "end": 338,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight body line",
+    "straight legs"
+   ],
+   "features": {
+    "elbow_min": 83.9113105205062,
+    "elbow_top": 170.22311616055043,
+    "body_line_min": NaN,
+    "knee_min": NaN
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 6,
+  "total_reps": 23,
+  "issue_counts": {
+   "pushup_depth": 1,
+   "pushup_knees": 1
+  }
+ },
+ "mean_conf": 0.5001128883556124,
+ "label": "good",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/good/side/subject_012_push_up_good_side.mp4"
+}

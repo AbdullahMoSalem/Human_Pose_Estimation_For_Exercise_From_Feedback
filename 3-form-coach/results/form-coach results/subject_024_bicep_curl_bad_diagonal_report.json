@@ -1,0 +1,177 @@
+{
+ "exercise": "curl",
+ "clip": "subject_024_bicep_curl_bad_diagonal",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "r",
+ "view": "diagonal",
+ "view_ratio": 0.45587096901573065,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 40,
+   "bottom": 55,
+   "end": 69,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 39.06789491841885,
+    "elbow_max": 168.20136061600326,
+    "upper_arm_max": 35.503401721119985,
+    "torso_swing": 2.501149524959887
+   }
+  },
+  {
+   "n": 2,
+   "start": 96,
+   "bottom": 110,
+   "end": 122,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "elbow_drift",
+     "measured": "upper arm swings 43.9\u00b0 from your side (max 40\u00b0)",
+     "wrong": "Your elbows drift forward.",
+     "fix": "Pin your elbows to your sides; only your forearms should move.",
+     "why": "It turns the curl into a front-shoulder raise and strains the shoulder.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 40.017389053611055,
+    "elbow_max": 168.95189766118156,
+    "upper_arm_max": 43.912797032329344,
+    "torso_swing": 4.566740156075056
+   }
+  },
+  {
+   "n": 3,
+   "start": 153,
+   "bottom": 167,
+   "end": 179,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "elbow_drift",
+     "measured": "upper arm swings 42.3\u00b0 from your side (max 40\u00b0)",
+     "wrong": "Your elbows drift forward.",
+     "fix": "Pin your elbows to your sides; only your forearms should move.",
+     "why": "It turns the curl into a front-shoulder raise and strains the shoulder.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 32.98283606545055,
+    "elbow_max": 170.71136531312783,
+    "upper_arm_max": 42.26854477543113,
+    "torso_swing": 2.3015318784179346
+   }
+  },
+  {
+   "n": 4,
+   "start": 212,
+   "bottom": 227,
+   "end": 242,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 31.832705769997187,
+    "elbow_max": 170.7208806562395,
+    "upper_arm_max": 32.061140589701246,
+    "torso_swing": 3.958789556466968
+   }
+  },
+  {
+   "n": 5,
+   "start": 272,
+   "bottom": 286,
+   "end": 300,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 32.221275750538595,
+    "elbow_max": 168.13250338419715,
+    "upper_arm_max": 33.02283223585046,
+    "torso_swing": 5.497862398899025
+   }
+  },
+  {
+   "n": 6,
+   "start": 329,
+   "bottom": 343,
+   "end": 354,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "elbow_drift",
+     "measured": "upper arm swings 47.6\u00b0 from your side (max 40\u00b0)",
+     "wrong": "Your elbows drift forward.",
+     "fix": "Pin your elbows to your sides; only your forearms should move.",
+     "why": "It turns the curl into a front-shoulder raise and strains the shoulder.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 37.22346589506925,
+    "elbow_max": 170.3541006420668,
+    "upper_arm_max": 47.577175941534556,
+    "torso_swing": 4.221685488218497
+   }
+  },
+  {
+   "n": 7,
+   "start": 387,
+   "bottom": 399,
+   "end": 410,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "elbow_drift",
+     "measured": "upper arm swings 52.8\u00b0 from your side (max 40\u00b0)",
+     "wrong": "Your elbows drift forward.",
+     "fix": "Pin your elbows to your sides; only your forearms should move.",
+     "why": "It turns the curl into a front-shoulder raise and strains the shoulder.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 39.70111228538093,
+    "elbow_max": 173.2004129660132,
+    "upper_arm_max": 52.823933071833196,
+    "torso_swing": 4.383479105357159
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 3,
+  "total_reps": 7,
+  "issue_counts": {
+   "elbow_drift": 4
+  }
+ },
+ "mean_conf": 0.7389424574954642,
+ "label": "bad",
+ "view_label": "diagonal",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/bicep_curl/bad/diagonal/subject_024_bicep_curl_bad_diagonal.mp4"
+}

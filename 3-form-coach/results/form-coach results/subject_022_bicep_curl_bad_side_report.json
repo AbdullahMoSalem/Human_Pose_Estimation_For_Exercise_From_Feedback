@@ -1,0 +1,611 @@
+{
+ "exercise": "curl",
+ "clip": "subject_022_bicep_curl_bad_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.056761066286993844,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 16,
+   "bottom": 24,
+   "end": 32,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 83.8\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    },
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 144.0\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 83.83716998058236,
+    "elbow_max": 143.98744171283317,
+    "upper_arm_max": 8.155941913583476,
+    "torso_swing": 3.532132711780272
+   }
+  },
+  {
+   "n": 2,
+   "start": 38,
+   "bottom": 45,
+   "end": 53,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 75.2\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    },
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 138.0\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 75.18565650626292,
+    "elbow_max": 138.0166768851283,
+    "upper_arm_max": 6.082789071126302,
+    "torso_swing": 4.267792573559575
+   }
+  },
+  {
+   "n": 3,
+   "start": 58,
+   "bottom": 67,
+   "end": 75,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 78.9\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    },
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 137.5\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 78.85165971179022,
+    "elbow_max": 137.5209228787791,
+    "upper_arm_max": 5.999160938111332,
+    "torso_swing": 3.6396604832280586
+   }
+  },
+  {
+   "n": 4,
+   "start": 81,
+   "bottom": 88,
+   "end": 96,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 79.3\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    },
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 135.2\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 79.3155192468504,
+    "elbow_max": 135.2460614746329,
+    "upper_arm_max": 4.2640152047358475,
+    "torso_swing": 2.6920044611770697
+   }
+  },
+  {
+   "n": 5,
+   "start": 103,
+   "bottom": 111,
+   "end": 119,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 76.5\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    },
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 134.7\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 76.46904198626369,
+    "elbow_max": 134.67297261292325,
+    "upper_arm_max": 6.688084103309822,
+    "torso_swing": 3.580453530866794
+   }
+  },
+  {
+   "n": 6,
+   "start": 126,
+   "bottom": 134,
+   "end": 142,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 72.8\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    },
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 134.1\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 72.76351443451586,
+    "elbow_max": 134.05360223271705,
+    "upper_arm_max": 5.93520083932319,
+    "torso_swing": 3.1705675453477924
+   }
+  },
+  {
+   "n": 7,
+   "start": 149,
+   "bottom": 158,
+   "end": 165,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 79.6\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    },
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 138.1\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 79.56186258848162,
+    "elbow_max": 138.1056955574107,
+    "upper_arm_max": 7.4928375519323085,
+    "torso_swing": 2.500043431785756
+   }
+  },
+  {
+   "n": 8,
+   "start": 171,
+   "bottom": 178,
+   "end": 187,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 69.3\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    },
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 135.4\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 69.30041540433835,
+    "elbow_max": 135.38579608385587,
+    "upper_arm_max": 5.8399278017396945,
+    "torso_swing": 2.676947616676145
+   }
+  },
+  {
+   "n": 9,
+   "start": 194,
+   "bottom": 201,
+   "end": 211,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 68.4\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    },
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 136.6\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 68.36039131024376,
+    "elbow_max": 136.55730884382538,
+    "upper_arm_max": 5.073162800109334,
+    "torso_swing": 2.3879975378006515
+   }
+  },
+  {
+   "n": 10,
+   "start": 216,
+   "bottom": 224,
+   "end": 232,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 73.1\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    },
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 135.6\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 73.05085489389985,
+    "elbow_max": 135.57565723941627,
+    "upper_arm_max": 6.096904464484933,
+    "torso_swing": 3.4050741900605708
+   }
+  },
+  {
+   "n": 11,
+   "start": 238,
+   "bottom": 247,
+   "end": 254,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 77.4\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    },
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 134.1\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 77.35180506287304,
+    "elbow_max": 134.08487562111517,
+    "upper_arm_max": 4.131227635805127,
+    "torso_swing": 4.120774122800425
+   }
+  },
+  {
+   "n": 12,
+   "start": 261,
+   "bottom": 269,
+   "end": 276,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 72.8\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    },
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 133.3\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 72.80880681115939,
+    "elbow_max": 133.28265981823523,
+    "upper_arm_max": 3.9058716784901955,
+    "torso_swing": 3.3054293301713855
+   }
+  },
+  {
+   "n": 13,
+   "start": 282,
+   "bottom": 289,
+   "end": 297,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 76.3\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    },
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 134.3\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 76.29956235638755,
+    "elbow_max": 134.3228094635884,
+    "upper_arm_max": 4.861146692621415,
+    "torso_swing": 3.3258489014111365
+   }
+  },
+  {
+   "n": 14,
+   "start": 304,
+   "bottom": 311,
+   "end": 319,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 67.4\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    },
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 132.7\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 67.43982189501051,
+    "elbow_max": 132.71873138485984,
+    "upper_arm_max": 5.0600267375407615,
+    "torso_swing": 1.899786698755857
+   }
+  },
+  {
+   "n": 15,
+   "start": 326,
+   "bottom": 333,
+   "end": 342,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 76.8\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 76.80568391538347,
+    "elbow_max": 151.55327286510948,
+    "upper_arm_max": 4.731834819053022,
+    "torso_swing": 3.432077931484681
+   }
+  },
+  {
+   "n": 16,
+   "start": 346,
+   "bottom": 354,
+   "end": 364,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 71.5\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 71.54265340851623,
+    "elbow_max": 154.50614524902625,
+    "upper_arm_max": 6.480375284613287,
+    "torso_swing": 3.237176159734246
+   }
+  },
+  {
+   "n": 17,
+   "start": 367,
+   "bottom": 376,
+   "end": 385,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 75.5\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 75.5083286553268,
+    "elbow_max": 153.31998295961307,
+    "upper_arm_max": 8.566782407796447,
+    "torso_swing": 3.3694673688009624
+   }
+  },
+  {
+   "n": 18,
+   "start": 391,
+   "bottom": 399,
+   "end": 408,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 70.1\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    },
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 147.7\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 70.07968553868997,
+    "elbow_max": 147.71501302459578,
+    "upper_arm_max": 8.04279541926174,
+    "torso_swing": 1.7671876241316835
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 0,
+  "total_reps": 18,
+  "issue_counts": {
+   "curl_top": 18,
+   "curl_bottom": 15
+  }
+ },
+ "mean_conf": 0.8140951165570899,
+ "label": "bad",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/bicep_curl/bad/side/subject_022_bicep_curl_bad_side.mp4"
+}

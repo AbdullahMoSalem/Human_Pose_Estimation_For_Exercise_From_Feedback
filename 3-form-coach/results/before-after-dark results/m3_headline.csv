@@ -1,0 +1,5 @@
+metric,flip test,Milestone 2 (before),Milestone 3 (after),gain,95% CI,joints fixed,joints broken
+PCKh@0.5,True,91.42,91.74,0.32,"[+0.22, +0.42]",260,140
+PCKh@0.5,False,90.87,91.22,0.35,"[+0.24, +0.46]",291,160
+PCKh@0.1,True,37.1,39.32,2.22,"[+1.90, +2.56]",2484,1655
+PCKh@0.1,False,35.88,38.34,2.46,"[+2.13, +2.82]",2636,1717

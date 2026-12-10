@@ -1,0 +1,185 @@
+{
+ "exercise": "curl",
+ "clip": "subject_007_bicep_curl_good_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.20117102063814044,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 2,
+   "bottom": 11,
+   "end": 34,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "elbow_drift",
+     "measured": "upper arm swings 51.7\u00b0 from your side (max 40\u00b0)",
+     "wrong": "Your elbows drift forward.",
+     "fix": "Pin your elbows to your sides; only your forearms should move.",
+     "why": "It turns the curl into a front-shoulder raise and strains the shoulder.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 28.85897650171849,
+    "elbow_max": 158.1687956117264,
+    "upper_arm_max": 51.74657018275704,
+    "torso_swing": 11.094417777475556
+   }
+  },
+  {
+   "n": 2,
+   "start": 40,
+   "bottom": 56,
+   "end": 59,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 3,
+   "start": 60,
+   "bottom": 63,
+   "end": 83,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "elbow_drift",
+     "measured": "upper arm swings 83.6\u00b0 from your side (max 40\u00b0)",
+     "wrong": "Your elbows drift forward.",
+     "fix": "Pin your elbows to your sides; only your forearms should move.",
+     "why": "It turns the curl into a front-shoulder raise and strains the shoulder.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 12.298274803731331,
+    "elbow_max": 168.8433427208093,
+    "upper_arm_max": 83.62696459308368,
+    "torso_swing": 6.801706116486185
+   }
+  },
+  {
+   "n": 4,
+   "start": 88,
+   "bottom": 110,
+   "end": 130,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 5,
+   "start": 178,
+   "bottom": 195,
+   "end": 218,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 58.62956458614313,
+    "elbow_max": 166.21775992089192,
+    "upper_arm_max": 15.181791087826204,
+    "torso_swing": 13.096494605338217
+   }
+  },
+  {
+   "n": 6,
+   "start": 265,
+   "bottom": 281,
+   "end": 304,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 60.4\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    },
+    {
+     "key": "body_swing",
+     "measured": "torso swings 15.9\u00b0 during the rep (max 15\u00b0)",
+     "wrong": "You are swinging your body.",
+     "fix": "Stand still with a braced core; use a lighter weight if you need momentum.",
+     "why": "Using momentum strains the lower back and takes work off the biceps.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 60.357065781443666,
+    "elbow_max": 165.2745634035782,
+    "upper_arm_max": 15.349277201590477,
+    "torso_swing": 15.919949650555155
+   }
+  },
+  {
+   "n": 7,
+   "start": 356,
+   "bottom": 370,
+   "end": 390,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 65.1\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    },
+    {
+     "key": "body_swing",
+     "measured": "torso swings 19.1\u00b0 during the rep (max 15\u00b0)",
+     "wrong": "You are swinging your body.",
+     "fix": "Stand still with a braced core; use a lighter weight if you need momentum.",
+     "why": "Using momentum strains the lower back and takes work off the biceps.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 65.08074522542813,
+    "elbow_max": 167.39719259318088,
+    "upper_arm_max": 10.594710037447962,
+    "torso_swing": 19.108552834240793
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 1,
+  "total_reps": 7,
+  "issue_counts": {
+   "elbow_drift": 2,
+   "curl_top": 2,
+   "body_swing": 2
+  }
+ },
+ "mean_conf": 0.7688788375465406,
+ "label": "good",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/bicep_curl/good/side/subject_007_bicep_curl_good_side.mp4"
+}

@@ -1,0 +1,162 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_009_push_up_bad_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.19008152325892058,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 52,
+   "bottom": 64,
+   "end": 66,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 135.3\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight body line",
+    "straight legs"
+   ],
+   "features": {
+    "elbow_min": 135.2901864302214,
+    "elbow_top": 176.29845319895688,
+    "body_line_min": NaN,
+    "knee_min": NaN
+   }
+  },
+  {
+   "n": 2,
+   "start": 77,
+   "bottom": 81,
+   "end": 93,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_sag",
+     "measured": "shoulder-hip-ankle angle 83.7\u00b0 (keep \u2265 160\u00b0), hips below the line",
+     "wrong": "Your hips are sagging.",
+     "fix": "Squeeze your glutes and brace your abs so your body forms one straight line.",
+     "why": "A sagging lower back arches the spine and strains the lower back.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 23.128906437400953,
+    "elbow_top": 170.70449693407764,
+    "body_line_min": 83.67281692149878,
+    "knee_min": 165.6477696439028
+   }
+  },
+  {
+   "n": 3,
+   "start": 118,
+   "bottom": 128,
+   "end": 132,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 129.6\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight body line",
+    "straight legs"
+   ],
+   "features": {
+    "elbow_min": 129.60446850111808,
+    "elbow_top": 172.79800599014942,
+    "body_line_min": NaN,
+    "knee_min": NaN
+   }
+  },
+  {
+   "n": 4,
+   "start": 163,
+   "bottom": 166,
+   "end": 174,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 151.3\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight body line",
+    "straight legs"
+   ],
+   "features": {
+    "elbow_min": 151.3138990943917,
+    "elbow_top": 171.44605389865887,
+    "body_line_min": NaN,
+    "knee_min": NaN
+   }
+  },
+  {
+   "n": 5,
+   "start": 190,
+   "bottom": 198,
+   "end": 207,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 139.7\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 139.70051192216857,
+    "elbow_top": 174.06163161873516,
+    "body_line_min": 166.45058367339513,
+    "knee_min": 158.80528544766273
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 0,
+  "total_reps": 5,
+  "issue_counts": {
+   "pushup_depth": 4,
+   "hips_sag": 1
+  }
+ },
+ "mean_conf": 0.6166432536042789,
+ "label": "bad",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/bad/side/subject_009_push_up_bad_side.mp4"
+}

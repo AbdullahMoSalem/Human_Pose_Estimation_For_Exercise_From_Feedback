@@ -1,0 +1,116 @@
+{
+ "exercise": "squat",
+ "clip": "subject_003_squat_bad_front",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "front",
+ "view_ratio": 0.9869440996944113,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 7,
+   "bottom": 14,
+   "end": 24,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 2,
+   "start": 115,
+   "bottom": 123,
+   "end": 129,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 3,
+   "start": 141,
+   "bottom": 145,
+   "end": 150,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 4,
+   "start": 182,
+   "bottom": 186,
+   "end": 192,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 5,
+   "start": 203,
+   "bottom": 207,
+   "end": 213,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 6,
+   "start": 225,
+   "bottom": 231,
+   "end": 237,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 7,
+   "start": 265,
+   "bottom": 271,
+   "end": 276,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 8,
+   "start": 367,
+   "bottom": 374,
+   "end": 381,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  }
+ ],
+ "summary": {
+  "good_reps": 0,
+  "total_reps": 8,
+  "issue_counts": {}
+ },
+ "mean_conf": 0.7940474419958061,
+ "label": "bad",
+ "view_label": "front",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/squat/bad/front/subject_003_squat_bad_front.mp4"
+}

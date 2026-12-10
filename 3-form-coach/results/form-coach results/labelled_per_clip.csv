@@ -1,0 +1,221 @@
+exercise,clip,label,view_label,view_pred,view_ratio,reps,pred,mean_conf,issues
+Bicep curl,subject_001_bicep_curl_bad_side,bad,side,side,0.06335252508254591,8,bad,0.7390202454436157,Not curling all the way up.; You are swinging your body.
+Bicep curl,subject_002_bicep_curl_bad_side,bad,side,side,0.2441225608214529,5,bad,0.7366743716183636,Not curling all the way up.; You are swinging your body.; Your elbows drift forward.
+Bicep curl,subject_003_bicep_curl_bad_side,bad,side,side,0.17311905545818812,14,bad,0.6665470755721132,Not curling all the way up.; You are swinging your body.; Your elbows drift forward.
+Bicep curl,subject_004_bicep_curl_bad_side,bad,side,side,0.0765139364838101,2,bad,0.7995053657392661,You are swinging your body.
+Bicep curl,subject_005_bicep_curl_bad_side,bad,side,side,0.18579436259165483,7,bad,0.7815631151944399,Not curling all the way up.; You are swinging your body.; Your elbows drift forward.
+Bicep curl,subject_006_bicep_curl_bad_side,bad,side,side,0.16634357294476215,8,bad,0.7807049200269911,Not curling all the way up.
+Bicep curl,subject_007_bicep_curl_bad_side,bad,side,side,0.1635517271166429,21,bad,0.7592363187505139,Not curling all the way up.; You are swinging your body.
+Bicep curl,subject_008_bicep_curl_bad_side,bad,side,side,0.102024644361208,15,bad,0.5705372842111521,Not curling all the way up.; You are swinging your body.; Your elbows drift forward.
+Bicep curl,subject_009_bicep_curl_bad_side,bad,side,side,0.10899429454372975,17,bad,0.6434135296526883,Not curling all the way up.; You are swinging your body.; Your elbows drift forward.
+Bicep curl,subject_010_bicep_curl_bad_side,bad,side,side,0.11014571233292578,7,good,0.8147693521943358,
+Bicep curl,subject_011_bicep_curl_bad_side,bad,side,side,0.18895353088023692,10,bad,0.7783876749003927,Not curling all the way up.; You are swinging your body.; Your elbows drift forward.
+Bicep curl,subject_012_bicep_curl_bad_side,bad,side,side,0.10459936127691678,7,bad,0.7821085133155187,Not curling all the way up.
+Bicep curl,subject_013_bicep_curl_bad_side,bad,side,side,0.18842859067035722,7,bad,0.7059417396121554,Not curling all the way up.
+Bicep curl,subject_014_bicep_curl_bad_side,bad,side,side,0.15840932835208138,11,bad,0.7959174121957686,Not curling all the way up.; You are swinging your body.
+Bicep curl,subject_015_bicep_curl_bad_side,bad,side,side,0.11621745990935343,8,bad,0.7347721965627724,Not curling all the way up.; You are swinging your body.
+Bicep curl,subject_016_bicep_curl_bad_side,bad,side,side,0.1420113285631629,10,good,0.8286901304456923,
+Bicep curl,subject_017_bicep_curl_bad_side,bad,side,side,0.12969232871993086,9,bad,0.8089384905497233,Not curling all the way up.
+Bicep curl,subject_018_bicep_curl_bad_side,bad,side,side,0.10837174493907521,6,bad,0.7385632571139011,You are swinging your body.
+Bicep curl,subject_019_bicep_curl_bad_side,bad,side,side,0.1434817117598533,10,bad,0.823554941813151,Not curling all the way up.
+Bicep curl,subject_020_bicep_curl_bad_side,bad,side,side,0.05272471813119454,10,bad,0.7317047899547551,Not curling all the way up.
+Bicep curl,subject_021_bicep_curl_bad_side,bad,side,side,0.10336777416504168,6,bad,0.7326015692742335,You are swinging your body.
+Bicep curl,subject_022_bicep_curl_bad_side,bad,side,side,0.056761066286993844,18,bad,0.8140951165570899,Not curling all the way up.
+Bicep curl,subject_023_bicep_curl_bad_side,bad,side,side,0.07047156173485876,8,good,0.6520396792276076,
+Bicep curl,subject_024_bicep_curl_bad_side,bad,side,side,0.0730923705567538,11,bad,0.6454628511394064,You are swinging your body.; Your elbows drift forward.
+Bicep curl,subject_026_bicep_curl_bad_side,bad,side,side,0.11621745990935343,8,bad,0.7347721965627724,Not curling all the way up.; You are swinging your body.
+Bicep curl,subject_001_bicep_curl_good_side,good,side,side,0.06132343978252669,8,bad,0.7410664236793916,Not curling all the way up.
+Bicep curl,subject_002_bicep_curl_good_side,good,side,side,0.2722369105011848,4,bad,0.7522472504112455,Not curling all the way up.; You are swinging your body.; Your elbows drift forward.
+Bicep curl,subject_003_bicep_good_side,good,side,side,0.13349016144470383,9,bad,0.647594378006955,Not curling all the way up.; You are swinging your body.; Your elbows drift forward.
+Bicep curl,subject_004_bicep_curl_good_side,good,side,side,0.05636529127232413,4,good,0.8257181104024252,
+Bicep curl,subject_005_bicep_curl_good_side,good,side,side,0.08092198872537057,6,bad,0.7642164492648509,Not curling all the way up.
+Bicep curl,subject_006_bicep_curl_good_side,good,side,side,0.1567793426894864,9,bad,0.8079612488216824,Not curling all the way up.
+Bicep curl,subject_007_bicep_curl_good_side,good,side,side,0.20117102063814044,7,bad,0.7688788375465406,Not curling all the way up.; You are swinging your body.; Your elbows drift forward.
+Bicep curl,subject_008_bicep_curl_good_side,good,side,front,0.5964446157551968,1,not judged,0.15110768660902976,
+Bicep curl,subject_009_bicep_curl_good_side,good,side,side,0.0625605912435111,11,good,0.7805998749203152,
+Bicep curl,subject_010_bicep_curl_good_side,good,side,side,0.0652918634320113,7,good,0.8291329126142793,
+Bicep curl,subject_011_bicep_curl_good_side,good,side,side,0.14507967420276707,8,bad,0.7854261758592394,You are swinging your body.; Your elbows drift forward.
+Bicep curl,subject_012_bicep_curl_good_side,good,side,side,0.050137800432038956,6,bad,0.7854013624290626,Not curling all the way up.
+Bicep curl,subject_013_bicep_curl_good_side,good,side,side,0.23641834149157842,8,good,0.7317754456732009,
+Bicep curl,subject_014_bicep_curl_good_side,good,side,side,0.17030114270469768,11,bad,0.7300606208211846,Not curling all the way up.; You are swinging your body.
+Bicep curl,subject_015_bicep_curl_good_side,good,side,side,0.09163219028854697,6,bad,0.7915151829189725,Not curling all the way up.
+Bicep curl,subject_016_bicep_curl_good_side,good,side,side,0.09124334052919017,8,good,0.7937056252939834,
+Bicep curl,subject_017_bicep_curl_good_side,good,side,side,0.27503333908346433,7,good,0.7847155853692028,
+Bicep curl,subject_018_bicep_curl_good_side,good,side,side,0.1751365679981407,8,good,0.7895602162679036,
+Bicep curl,subject_019_bicep_curl_good_side,good,side,side,0.12740264134645596,8,good,0.8122555472634055,
+Bicep curl,subject_020_bicep_curl_good_side,good,side,side,0.059711552541096356,9,bad,0.7204998782939381,Not curling all the way up.
+Bicep curl,subject_021_bicep_curl_good_side,good,side,side,0.10336777416504168,6,bad,0.7326015692742335,You are swinging your body.
+Bicep curl,subject_022_bicep_curl_good_side,good,side,side,0.07130060937963428,6,bad,0.8125120689129007,Not curling all the way up.
+Bicep curl,subject_023_bicep_curl_good_side,good,side,side,0.07047156173485876,8,good,0.6520396792276076,
+Bicep curl,subject_024_bicep_curl_good_side,good,side,side,0.0730923705567538,11,bad,0.6454628511394064,You are swinging your body.; Your elbows drift forward.
+Bicep curl,subject_026_bicep_curl_good_side,good,side,side,0.09163219028854697,6,bad,0.7915151829189725,Not curling all the way up.
+Push-up,subject_001_push_up_bad_side,bad,side,side,0.16181620811389327,11,bad,0.7285518521768233,Not going low enough.; You are bending your legs.
+Push-up,subject_002_push_up_bad_side,bad,side,side,0.2496562792386665,28,bad,0.5317349673559268,Not going low enough.; You are bending your legs.; Your hips are sagging.
+Push-up,subject_003_push_up_bad_side,bad,side,side,0.2065110516411286,15,bad,0.6148225082705419,Not going low enough.; You are bending your legs.; Your hips are piked up.; Your hips are sagging.
+Push-up,subject_004_push_up_bad_side,bad,side,side,0.21920094425776748,5,bad,0.6965111508983576,Not going low enough.; You are bending your legs.
+Push-up,subject_005_push_up_bad_side,bad,side,side,0.2681056262361147,3,bad,0.6894575340305782,Not going low enough.; Your hips are piked up.
+Push-up,subject_006_push_up_bad_side,bad,side,side,0.17163821560603787,8,bad,0.7817046747488134,Your hips are piked up.
+Push-up,subject_007_push_up_bad_side,bad,side,side,0.12235589219859182,8,bad,0.3706919493823183,Not going low enough.
+Push-up,subject_008_push_up_bad_side,bad,side,side,0.16308752793525888,13,bad,0.5240128320001531,Not going low enough.
+Push-up,subject_009_push_up_bad_side,bad,side,side,0.19008152325892058,5,bad,0.6166432536042789,Not going low enough.; Your hips are sagging.
+Push-up,subject_010_push_up_bad_side,bad,side,side,0.19443483969263958,9,bad,0.7925595657622314,You are bending your legs.; Your hips are sagging.
+Push-up,subject_011_push_up_bad_side,bad,side,side,0.10509503509854122,10,bad,0.6619536929754509,Not going low enough.
+Push-up,subject_012_push_up_bad_side,bad,side,side,0.20335165692935953,16,not judged,0.5225485388966487,
+Push-up,subject_013_push_up_bad_side,bad,side,side,0.24182804373286576,11,bad,0.6603521025263601,Not going low enough.; You are bending your legs.
+Push-up,subject_014_push_up_bad_side,bad,side,side,0.14827413927541455,10,not judged,0.67475038793365,
+Push-up,subject_015_push_up_bad_side,bad,side,side,0.24297810507497403,4,bad,0.794603273345203,Not going low enough.; You are bending your legs.
+Push-up,subject_016_push_up_bad_side,bad,side,side,0.27687202995090715,0,not judged,0.7111202510786645,
+Push-up,subject_017_push_up_bad_side,bad,side,side,0.22248487710796258,10,bad,0.7907104702247922,Not going low enough.
+Push-up,subject_018_push_up_bad_side,bad,side,side,0.07344146680231832,8,bad,0.7722151774913073,Your hips are piked up.
+Push-up,subject_019_push_up_bad_side,bad,side,side,0.20057709781630426,3,bad,0.6943026408553123,Not going low enough.
+Push-up,subject_020_push_up_bad_side,bad,side,side,0.14827413927541455,10,not judged,0.67475038793365,
+Push-up,subject_021_push_up_bad_side,bad,side,side,0.12834852743520594,1,bad,0.7597882775710775,Not going low enough.; Your hips are piked up.
+Push-up,subject_022_push_up_bad_side,bad,side,side,0.07527717958779591,12,bad,0.7321867397745173,Not going low enough.
+Push-up,subject_023_push_up_bad_side,bad,side,side,0.15708853624212354,7,bad,0.6911698688577482,Not going low enough.; You are bending your legs.; Your hips are piked up.
+Push-up,subject_024_push_up_bad_side,bad,side,side,0.09722637135537979,15,bad,0.5314482124026012,Not going low enough.; You are bending your legs.
+Push-up,subject_001_push_up_good_side,good,side,side,0.17812780447333526,13,bad,0.6923980301349051,Not going low enough.; You are bending your legs.
+Push-up,subject_002_push_up_good_side,good,side,side,0.15690157728283205,11,bad,0.6545623114498125,Not going low enough.; You are bending your legs.; Your hips are sagging.
+Push-up,subject_003_push_up_good_side,good,side,side,0.17482998202274608,18,bad,0.6645108288981848,You are bending your legs.; Your hips are sagging.
+Push-up,subject_004_push_up_good_side,good,side,side,0.2255194225820263,7,bad,0.7300828762437686,Not going low enough.; You are bending your legs.
+Push-up,subject_005_push_up_good_side,good,side,side,0.3195690160048199,8,bad,0.7341023758691672,Not going low enough.; You are bending your legs.; Your hips are piked up.
+Push-up,subject_006_push_up_good_side,good,side,side,0.21402181341312904,16,bad,0.7597147000374318,Not going low enough.
+Push-up,subject_007_push_up_good_side,good,side,side,0.36023003311046264,13,not judged,0.3036687382090678,
+Push-up,subject_008_push_up_good_side,good,side,side,0.09195050146781562,9,bad,0.702557383256696,Not going low enough.
+Push-up,subject_009_push_up_good_side,good,side,side,0.16899103698508905,9,bad,0.4875749594762794,Not going low enough.
+Push-up,subject_010_push_up_good_side,good,side,side,0.16294769221075522,19,bad,0.8130805672539605,Not going low enough.
+Push-up,subject_011_push_up_good_side,good,side,side,0.04905756746747926,9,good,0.7254989204179172,
+Push-up,subject_012_push_up_good_side,good,side,side,0.1364016458752318,23,bad,0.5001128883556124,Not going low enough.; You are bending your legs.
+Push-up,subject_013_push_up_good_side,good,side,side,0.16294769221075522,19,bad,0.8130805672539605,Not going low enough.
+Push-up,subject_014_push_up_good_side,good,side,side,0.16210677243184216,16,good,0.6673431223879258,
+Push-up,subject_015_push_up_good_side,good,side,side,0.21960249259716375,13,good,0.7718980909014742,
+Push-up,subject_016_push_up_good_side,good,side,side,0.2202939726539873,14,bad,0.5989445363078754,Not going low enough.
+Push-up,subject_017_push_up_good_side,good,side,side,0.2824799638436718,3,bad,0.653526523445226,Not going low enough.
+Push-up,subject_018_push_up_good_side,good,side,side,0.08515493469434893,9,bad,0.7354866287495238,You are bending your legs.
+Push-up,subject_019_push_up_good_side,good,side,side,0.20057709781630426,3,bad,0.6943026408553123,Not going low enough.
+Push-up,subject_020_push_up_good_side,good,side,side,0.1878275087185485,3,bad,0.6978140647726175,Not going low enough.
+Push-up,subject_021_push_up_good_side,good,side,side,0.07176452845569252,16,bad,0.7724539021683203,Not going low enough.
+Push-up,subject_022_push_up_good_side,good,side,side,0.07244387821542489,18,bad,0.7380135357855772,Not going low enough.; You are bending your legs.
+Push-up,subject_023_push_up_good_side,good,side,side,0.11277862749938333,11,bad,0.79830783317829,Not going low enough.
+Push-up,subject_024_push_up_good_side,good,side,side,0.10550176853175086,17,good,0.5008857861225461,
+Squat,subject_001_squat_bad_side,bad,side,side,0.1664035063403137,14,good,0.5533539023291734,
+Squat,subject_002_squat_bad_side,bad,side,side,0.19455259507928108,8,bad,0.6080518792072932,Leaning too far forward.; Squat is too shallow.
+Squat,subject_003_squat_bad_side,bad,side,side,0.10965044370609367,20,bad,0.662523886743519,Squat is too shallow.
+Squat,subject_004_squat_bad_side,bad,side,side,0.08634747004038042,11,bad,0.7733658436727193,Leaning too far forward.
+Squat,subject_005_squat_bad_side,bad,side,side,0.11167375416391317,17,good,0.7244437099993228,
+Squat,subject_006_squat_bad_side,bad,side,side,0.11167375416391317,17,good,0.7244437099993228,
+Squat,subject_007_squat_bad_side,bad,side,side,0.11181403258732905,15,bad,0.4833602527404825,Leaning too far forward.; Squat is too shallow.
+Squat,subject_008_squat_bad_side,bad,side,side,0.1056751821839779,20,bad,0.6898480924798382,Leaning too far forward.; Squat is too shallow.
+Squat,subject_009_squat_bad_side,bad,side,side,0.1008183796568323,19,bad,0.7320602650210362,Squat is too shallow.
+Squat,subject_010_squat_bad_side,bad,side,side,0.14603375844271949,14,bad,0.6785841475675504,Leaning too far forward.
+Squat,subject_011_squat_bad_side,bad,side,side,0.07335602817967651,8,good,0.7135675367267652,
+Squat,subject_012_squat_bad_side,bad,side,side,0.057706543989141934,15,bad,0.7117022966138191,Squat is too shallow.
+Squat,subject_013_squat_bad_side,bad,side,side,0.13342973443269357,14,good,0.7773991054958768,
+Squat,subject_014_squat_bad_side,bad,side,side,0.06754718081397901,15,good,0.7697868125637373,
+Squat,subject_015_squat_bad_side,bad,side,side,0.11978438090418016,7,good,0.7578330103759513,
+Squat,subject_016_squat_bad_side,bad,side,side,0.06499761148869546,13,good,0.7860314899138725,
+Squat,subject_017_squat_bad_side,bad,side,side,0.1083082625317229,12,good,0.5581227944542965,
+Squat,subject_018_squat_bad_side,bad,side,side,0.108967015820189,12,good,0.7633340375737176,
+Squat,subject_019_squat_bad_side,bad,side,side,0.11292124941340116,8,bad,0.8121116256713867,Leaning too far forward.
+Squat,subject_020_squat_bad_side,bad,side,side,0.08804914620725153,11,good,0.6673811888056141,
+Squat,subject_021_squat_bad_side,bad,side,side,0.07509370557821107,15,good,0.7890260705682967,
+Squat,subject_022_squat_bad_side,bad,side,side,0.14549152402353466,8,bad,0.5860674124430207,Squat is too shallow.
+Squat,subject_023_squat_bad_side,bad,side,side,0.10112236043963797,16,bad,0.7559922105736203,Leaning too far forward.
+Squat,subject_024_squat_bad_side,bad,side,side,0.12033484843966755,13,bad,0.7114818323996257,Leaning too far forward.; Squat is too shallow.
+Squat,subject_026_squat_bad_side,bad,side,side,0.09527232586573134,11,good,0.7563425746063391,
+Squat,subject_001_squat_good_side,good,side,side,0.17488724240774842,17,good,0.5257127386124598,
+Squat,subject_002_squat_good_side,good,side,side,0.12034893808263257,14,bad,0.6751875902919305,Leaning too far forward.
+Squat,subject_003_squat_good_side,good,side,side,0.19531379974208402,12,bad,0.44472902001606096,Squat is too shallow.
+Squat,subject_004_squat_good_side,good,side,side,0.1211456775711783,10,good,0.7209334765705797,
+Squat,subject_005_squat_good_side,good,side,side,0.11440147605495013,17,good,0.6693588631351789,
+Squat,subject_006_squat_good_side,good,side,side,0.11440147605495013,17,good,0.6693588631351789,
+Squat,subject_007_squat_good_side,good,side,side,0.12023678006450775,14,good,0.4835286568891671,
+Squat,subject_008_squat_good_side,good,side,side,0.12871348895883705,13,bad,0.6788518938587772,Leaning too far forward.
+Squat,subject_009_squat_good_side,good,side,side,0.11673283900527325,11,bad,0.7210412493969003,Squat is too shallow.
+Squat,subject_010_squat_good_side,good,side,side,0.12413834880350741,16,good,0.7750771974501588,
+Squat,subject_011_squat_good_side,good,side,side,0.092314177587527,13,good,0.6870312010000149,
+Squat,subject_012_squat_good_side,good,side,side,0.061064147442683195,12,good,0.7171910623047086,
+Squat,subject_013_squat_good_side,good,side,side,0.16331633186127176,12,good,0.7101263275038865,
+Squat,subject_014_squat_good_side,good,side,side,0.08749710809543512,15,good,0.6833023922228151,
+Squat,subject_015_squat_good_side,good,side,side,0.09527232586573134,11,good,0.7563425746063391,
+Squat,subject_016_squat_good_side,good,side,side,0.2254324197357089,10,bad,0.703497805537449,Leaning too far forward.; Squat is too shallow.
+Squat,subject_017_squat_good_side,good,side,side,0.10864932379110152,13,bad,0.678634004112747,Squat is too shallow.
+Squat,subject_018_squat_good_side,good,side,side,0.053689584878417664,15,good,0.8091386116875543,
+Squat,subject_019_squat_good_side,good,side,side,0.13876796653087195,10,bad,0.7736905431764434,Leaning too far forward.
+Squat,subject_020_squat_good_side,good,side,side,0.2272832188653362,15,good,0.6832237306568357,
+Squat,subject_021_squat_good_side,good,side,side,0.07901650034910067,1,good,0.8070432863182785,
+Squat,subject_022_squat_good_side,good,side,side,0.09222955168813524,14,good,0.7770834589117244,
+Squat,subject_023_squat_good_side,good,side,side,0.10112236043963797,16,bad,0.7559922105736203,Leaning too far forward.
+Squat,subject_024_squat_good_side,good,side,side,0.05795601091124944,9,good,0.7547724383738306,
+Squat,subject_026_squat_good_side,good,side,side,0.11806802935464066,12,bad,0.5105842446866963,Squat is too shallow.
+Squat,subject_019_squat_bad_front,bad,front,front,0.8337873924268118,10,not judged,0.8415652245514152,
+Squat,subject_024_squat_bad_front,bad,front,front,0.7072059180621324,8,not judged,0.7163712810393836,
+Squat,subject_012_squat_good_front,good,front,front,0.7907398904197608,13,not judged,0.784845185671458,
+Squat,subject_005_squat_bad_front,bad,front,front,0.9153235566498927,1,not judged,0.06807404259840648,
+Squat,subject_003_squat_bad_front,bad,front,front,0.9869440996944113,8,not judged,0.7940474419958061,
+Squat,subject_004_squat_bad_front,bad,front,front,0.7543943588621215,3,not judged,0.867721881866455,
+Squat,subject_010_squat_good_front,good,front,front,1.1250734181769926,16,not judged,0.877425554063585,
+Squat,subject_026_squat_bad_front,bad,front,front,0.9713725661377959,14,not judged,0.8305827982756975,
+Squat,subject_021_squat_bad_front,bad,front,front,0.687859557998109,15,not judged,0.8402429721090529,
+Squat,subject_002_squat_good_front,good,front,front,1.421320582824531,15,not judged,0.7333553047809336,
+Squat,subject_002_squat_bad_front,bad,front,front,1.0726655955393256,9,not judged,0.7430453609840737,
+Squat,subject_012_squat_bad_front,bad,front,front,0.7391103266607271,6,not judged,0.8012736746006541,
+Squat,subject_005_squat_good_diagonal,good,diagonal,front,0.6277290923488031,13,not judged,0.7902367358737522,
+Squat,subject_002_squat_bad_diagonal,bad,diagonal,front,0.751502136734244,6,not judged,0.7576819044599931,
+Squat,subject_015_squat_good_diagonal,good,diagonal,front,0.6799397843655353,11,not judged,0.8004682232439518,
+Squat,subject_006_squat_bad_diagonal,bad,diagonal,front,0.6022703740716501,17,not judged,0.7251218536040849,
+Squat,subject_017_squat_bad_diagonal,bad,diagonal,diagonal,0.5277821974410929,13,bad,0.8829902490347142,Squat is too shallow.
+Squat,subject_004_squat_good_diagonal,good,diagonal,front,0.6657048449400352,9,not judged,0.8188734075758193,
+Squat,subject_003_squat_good_diagonal,good,diagonal,front,0.6102771416708936,23,not judged,0.6825122800179654,
+Squat,subject_014_squat_bad_diagonal,bad,diagonal,diagonal,0.40309821864414963,15,bad,0.8152343951331245,Squat is too shallow.
+Squat,subject_021_squat_bad_diagonal,bad,diagonal,diagonal,0.4650942460478509,13,bad,0.824876864124441,Squat is too shallow.
+Squat,subject_008_squat_bad_diagonal,bad,diagonal,front,0.7434862479178975,19,not judged,0.8530085270189577,
+Squat,subject_010_squat_good_diagonal,good,diagonal,front,0.6779998351980887,16,not judged,0.8241821769211027,
+Squat,subject_014_squat_good_diagonal,good,diagonal,diagonal,0.42437273991585234,15,good,0.8415110206604004,
+Push-up,subject_011_push_up_bad_front,bad,front,front,2.2392392180067686,8,not judged,0.3937331804884569,
+Push-up,subject_015_push_up_bad_front,bad,front,front,1.8770246584192953,2,not judged,0.32223759933679114,
+Push-up,subject_012_push_up_good_front,good,front,front,1.6197787552739458,20,not judged,0.3532960877901108,
+Push-up,subject_013_push_up_good_front,good,front,front,0.8224443507279562,21,not judged,0.291589040116214,
+Push-up,subject_005_push_up_good_front,good,front,front,1.7568380129142862,14,not judged,0.31550068770729595,
+Push-up,subject_010_push_up_good_front,good,front,front,3.727898983640687,23,not judged,0.3992316390325626,
+Push-up,subject_023_push_up_good_front,good,front,front,1.8365317498553013,12,not judged,0.34312980269640686,
+Push-up,subject_008_push_up_good_front,good,front,front,2.262766403931981,10,not judged,0.4016190388479806,
+Push-up,subject_002_push_up_good_front,good,front,front,0.9412254931802758,23,not judged,0.32474048250665266,
+Push-up,subject_007_push_up_bad_front,bad,front,front,2.30052994985284,18,not judged,0.29818843548879925,
+Push-up,subject_024_push_up_bad_front,bad,front,front,1.0571220041970686,20,not judged,0.35390656629511397,
+Push-up,subject_005_push_up_bad_front,bad,front,front,1.3807675187706774,13,not judged,0.329896396786814,
+Push-up,subject_002_push_up_bad_diagonal,bad,diagonal,front,0.7991970324691317,14,not judged,0.5225522358591358,
+Push-up,subject_008_push_up_bad_diagonal,bad,diagonal,front,0.7412096121133473,14,not judged,0.4847752271034386,
+Push-up,subject_021_push_up_bad_diagonal,bad,diagonal,diagonal,0.5262925895668511,1,bad,0.5796229539833633,You are bending your legs.
+Push-up,subject_020_push_up_bad_diagonal,bad,diagonal,side,0.29912478064695713,1,bad,0.5920593205297218,Your hips are sagging.
+Push-up,subject_023_push_up_good_diagonal,good,diagonal,front,0.5812080320042221,12,not judged,0.7029334318110418,
+Push-up,subject_001_push_up_bad_diagonal,bad,diagonal,front,0.8425192372496816,15,not judged,0.5212777044470294,
+Push-up,subject_013_push_up_bad_diagonal,bad,diagonal,diagonal,0.516992590361547,11,bad,0.7082910755746353,You are bending your legs.
+Push-up,subject_007_push_up_good_diagonal,good,diagonal,front,0.6301514529440818,18,not judged,0.4873318354683844,
+Push-up,subject_010_push_up_good_diagonal,good,diagonal,diagonal,0.49151576853939044,19,bad,0.6725250134782659,You are bending your legs.; Your hips are piked up.
+Push-up,subject_016_push_up_good_diagonal,good,diagonal,side,0.3967906634226077,11,good,0.42422271281736723,
+Push-up,subject_010_push_up_bad_diagonal,bad,diagonal,front,0.5842840835038481,8,not judged,0.5689428682069457,
+Push-up,subject_003_push_up_good_diagonal,good,diagonal,side,0.11139163044622909,10,bad,0.3462778169910113,Not going low enough.; You are bending your legs.
+Bicep curl,subject_024_bicep_curl_bad_front,bad,front,front,0.633213485463478,7,not judged,0.7269504039817386,
+Bicep curl,subject_019_bicep_curl_bad_front,bad,front,front,0.6886831465672062,8,not judged,0.8509999264431538,
+Bicep curl,subject_018_bicep_curl_good_front,good,front,front,0.7179848012390729,15,not judged,0.7709126961231232,
+Bicep curl,subject_004_bicep_curl_good_front,good,front,front,0.6886392127825436,4,not judged,0.889420420328776,
+Bicep curl,subject_005_bicep_curl_good_front,good,front,front,0.7448773820246883,6,not judged,0.8017733118269179,
+Bicep curl,subject_012_bicep_curl_good_front,good,front,front,0.7404903327147934,7,not judged,0.8607801649305555,
+Bicep curl,subject_011_bicep_curl_good_front,good,front,front,0.688084916069472,8,not judged,0.8616821090380351,
+Bicep curl,subject_001_bicep_curl_good_front,good,front,front,0.718005763532705,8,not judged,0.8862703408135308,
+Bicep curl,subject_009_bicep_curl_bad_front,bad,front,front,0.6905212765181115,17,not judged,0.869536222881741,
+Bicep curl,subject_010_bicep_curl_bad_front,bad,front,front,0.7178525928849013,8,not judged,0.8962310791015625,
+Bicep curl,subject_015_bicep_curl_bad_front,bad,front,front,0.758633482655799,8,not judged,0.8545817353121109,
+Bicep curl,subject_020_bicep_curl_good_front,good,front,front,0.7125917650968849,10,not judged,0.8153368418237993,
+Bicep curl,subject_010_bicep_curl_good_diagonal,good,diagonal,front,0.5953898290090731,7,not judged,0.8250978720229533,
+Bicep curl,subject_012_bicep_curl_bad_diagonal,bad,diagonal,diagonal,0.4669297515607048,6,good,0.8631024932861329,
+Bicep curl,subject_007_bicep_curl_bad_diagonal,bad,diagonal,front,0.5509714586148824,22,not judged,0.8253553009033203,
+Bicep curl,subject_015_bicep_curl_bad_diagonal,bad,diagonal,front,0.6481210285304465,7,not judged,0.8170170553525289,
+Bicep curl,subject_021_bicep_curl_bad_diagonal,bad,diagonal,diagonal,0.5396557438557598,14,good,0.8438597062054802,
+Bicep curl,subject_026_bicep_curl_bad_diagonal,bad,diagonal,front,0.6280159363523502,7,not judged,0.8114782295969755,
+Bicep curl,subject_014_bicep_curl_bad_diagonal,bad,diagonal,side,0.39722047906386565,10,bad,0.8593810590108236,Not curling all the way up.
+Bicep curl,subject_001_bicep_curl_good_diagonal,good,diagonal,diagonal,0.536547063116364,5,good,0.8382635724875662,
+Bicep curl,subject_024_bicep_curl_bad_diagonal,bad,diagonal,diagonal,0.45587096901573065,7,bad,0.7389424574954642,Your elbows drift forward.
+Bicep curl,subject_007_bicep_curl_good_diagonal,good,diagonal,front,0.5676843133709497,6,not judged,0.8442860984802246,
+Bicep curl,subject_024_bicep_curl_good_diagonal,good,diagonal,diagonal,0.4186776161551206,8,bad,0.7310066435072157,Not curling all the way up.; You are swinging your body.
+Bicep curl,subject_004_bicep_curl_bad_diagonal,bad,diagonal,diagonal,0.5469980096694809,4,bad,0.8434088680479261,You are swinging your body.; Your elbows drift forward.

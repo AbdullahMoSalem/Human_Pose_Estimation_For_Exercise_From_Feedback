@@ -1,0 +1,372 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_013_push_up_good_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.16294769221075522,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 2,
+   "bottom": 15,
+   "end": 23,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 90.3283040383915,
+    "elbow_top": 164.71688549280879,
+    "body_line_min": 174.34158882882278,
+    "knee_min": 163.03521843561683
+   }
+  },
+  {
+   "n": 2,
+   "start": 28,
+   "bottom": 39,
+   "end": 47,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 93.47903572220939,
+    "elbow_top": 163.43829442593855,
+    "body_line_min": 171.19273963106323,
+    "knee_min": 161.4542963349043
+   }
+  },
+  {
+   "n": 3,
+   "start": 52,
+   "bottom": 62,
+   "end": 70,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 98.42404742194256,
+    "elbow_top": 166.69875796558836,
+    "body_line_min": 173.6593190144962,
+    "knee_min": 161.79290761873355
+   }
+  },
+  {
+   "n": 4,
+   "start": 74,
+   "bottom": 84,
+   "end": 92,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 95.92122305662019,
+    "elbow_top": 165.28088366796533,
+    "body_line_min": 173.23050600443636,
+    "knee_min": 161.77886734142973
+   }
+  },
+  {
+   "n": 5,
+   "start": 97,
+   "bottom": 107,
+   "end": 114,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 99.9721924776424,
+    "elbow_top": 167.14595830090914,
+    "body_line_min": 172.31504015201338,
+    "knee_min": 161.05979725694107
+   }
+  },
+  {
+   "n": 6,
+   "start": 118,
+   "bottom": 129,
+   "end": 136,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 95.80509909947504,
+    "elbow_top": 165.60841644340616,
+    "body_line_min": 171.9146065374894,
+    "knee_min": 162.68523765459548
+   }
+  },
+  {
+   "n": 7,
+   "start": 140,
+   "bottom": 150,
+   "end": 157,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 101.6\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 101.55352369353382,
+    "elbow_top": 164.5024477413544,
+    "body_line_min": 172.72932571235694,
+    "knee_min": 163.57368801024316
+   }
+  },
+  {
+   "n": 8,
+   "start": 161,
+   "bottom": 171,
+   "end": 178,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 101.3\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 101.2545744204758,
+    "elbow_top": 164.4040207779299,
+    "body_line_min": 171.85700143999733,
+    "knee_min": 162.7174461885622
+   }
+  },
+  {
+   "n": 9,
+   "start": 183,
+   "bottom": 193,
+   "end": 201,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 96.85600466595504,
+    "elbow_top": 167.67173008913377,
+    "body_line_min": 170.62626695053035,
+    "knee_min": 163.4456104099632
+   }
+  },
+  {
+   "n": 10,
+   "start": 206,
+   "bottom": 215,
+   "end": 223,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 99.00656979631636,
+    "elbow_top": 164.74767897310963,
+    "body_line_min": 171.5202123380807,
+    "knee_min": 163.1344857866928
+   }
+  },
+  {
+   "n": 11,
+   "start": 228,
+   "bottom": 237,
+   "end": 245,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 100.3\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 100.25168116951059,
+    "elbow_top": 173.03695442015047,
+    "body_line_min": 171.1621616047861,
+    "knee_min": 164.29292862724904
+   }
+  },
+  {
+   "n": 12,
+   "start": 249,
+   "bottom": 260,
+   "end": 268,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 93.99659031559214,
+    "elbow_top": 170.48267740420872,
+    "body_line_min": 171.27189560882965,
+    "knee_min": 162.65099281865142
+   }
+  },
+  {
+   "n": 13,
+   "start": 273,
+   "bottom": 282,
+   "end": 291,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 92.25594129728721,
+    "elbow_top": 162.8048403375148,
+    "body_line_min": 171.64885943018004,
+    "knee_min": 162.49609046307856
+   }
+  },
+  {
+   "n": 14,
+   "start": 296,
+   "bottom": 305,
+   "end": 313,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 93.26170304760682,
+    "elbow_top": 161.28901007753075,
+    "body_line_min": 171.7714264249723,
+    "knee_min": 163.3221730810387
+   }
+  },
+  {
+   "n": 15,
+   "start": 318,
+   "bottom": 328,
+   "end": 337,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 88.82003812760718,
+    "elbow_top": 168.32093871751712,
+    "body_line_min": 170.53830976653782,
+    "knee_min": 163.4214748476549
+   }
+  },
+  {
+   "n": 16,
+   "start": 341,
+   "bottom": 352,
+   "end": 361,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 92.49554288453946,
+    "elbow_top": 167.47949485896962,
+    "body_line_min": 171.80507103628332,
+    "knee_min": 161.51851105561582
+   }
+  },
+  {
+   "n": 17,
+   "start": 369,
+   "bottom": 378,
+   "end": 386,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 93.95275845875335,
+    "elbow_top": 166.86960340300496,
+    "body_line_min": 171.54068968552676,
+    "knee_min": 163.49627245409874
+   }
+  },
+  {
+   "n": 18,
+   "start": 391,
+   "bottom": 401,
+   "end": 409,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 95.98366325863157,
+    "elbow_top": 158.47922980825177,
+    "body_line_min": 172.58096538148106,
+    "knee_min": 163.07999293914224
+   }
+  },
+  {
+   "n": 19,
+   "start": 414,
+   "bottom": 423,
+   "end": 433,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 95.5467147602724,
+    "elbow_top": 165.81939930014113,
+    "body_line_min": 170.0038989848733,
+    "knee_min": 163.30471250458606
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 16,
+  "total_reps": 19,
+  "issue_counts": {
+   "pushup_depth": 3
+  }
+ },
+ "mean_conf": 0.8130805672539605,
+ "label": "good",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/good/side/subject_013_push_up_good_side.mp4"
+}

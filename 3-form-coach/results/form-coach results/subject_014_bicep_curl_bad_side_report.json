@@ -1,0 +1,309 @@
+{
+ "exercise": "curl",
+ "clip": "subject_014_bicep_curl_bad_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.15840932835208138,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 2,
+   "bottom": 6,
+   "end": 18,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "body_swing",
+     "measured": "torso swings 18.6\u00b0 during the rep (max 15\u00b0)",
+     "wrong": "You are swinging your body.",
+     "fix": "Stand still with a braced core; use a lighter weight if you need momentum.",
+     "why": "Using momentum strains the lower back and takes work off the biceps.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 57.794557647761536,
+    "elbow_max": 156.813044674874,
+    "upper_arm_max": 7.034449499836567,
+    "torso_swing": 18.562940154273065
+   }
+  },
+  {
+   "n": 2,
+   "start": 44,
+   "bottom": 52,
+   "end": 62,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 76.4\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 76.39322085365878,
+    "elbow_max": 157.03371191086254,
+    "upper_arm_max": 13.082073288610509,
+    "torso_swing": 3.864147698687669
+   }
+  },
+  {
+   "n": 3,
+   "start": 87,
+   "bottom": 96,
+   "end": 106,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 79.2\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 79.17869112960547,
+    "elbow_max": 160.23289599861147,
+    "upper_arm_max": 21.029247268952734,
+    "torso_swing": 4.730230101852525
+   }
+  },
+  {
+   "n": 4,
+   "start": 131,
+   "bottom": 138,
+   "end": 149,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 87.9\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 87.93661351671744,
+    "elbow_max": 160.08156526291424,
+    "upper_arm_max": 13.750153009706802,
+    "torso_swing": 13.156487288218356
+   }
+  },
+  {
+   "n": 5,
+   "start": 170,
+   "bottom": 184,
+   "end": 193,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 94.6\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 94.57976071129937,
+    "elbow_max": 161.53726932310434,
+    "upper_arm_max": 14.009230939537336,
+    "torso_swing": 3.574455221750598
+   }
+  },
+  {
+   "n": 6,
+   "start": 216,
+   "bottom": 224,
+   "end": 235,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 78.9\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 78.92093665097906,
+    "elbow_max": 158.8052941357705,
+    "upper_arm_max": 13.797155507068007,
+    "torso_swing": 8.242416502437507
+   }
+  },
+  {
+   "n": 7,
+   "start": 258,
+   "bottom": 268,
+   "end": 278,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 77.5\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 77.52025953058336,
+    "elbow_max": 160.16427204160266,
+    "upper_arm_max": 10.34906174739682,
+    "torso_swing": 7.348483821090018
+   }
+  },
+  {
+   "n": 8,
+   "start": 302,
+   "bottom": 309,
+   "end": 321,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 80.1\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 80.0867954692133,
+    "elbow_max": 160.3442968751771,
+    "upper_arm_max": 13.19892200739766,
+    "torso_swing": 4.089611057788901
+   }
+  },
+  {
+   "n": 9,
+   "start": 346,
+   "bottom": 353,
+   "end": 364,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 78.6\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 78.6015261146019,
+    "elbow_max": 161.28372617819772,
+    "upper_arm_max": 9.575514782971535,
+    "torso_swing": 7.709730498413431
+   }
+  },
+  {
+   "n": 10,
+   "start": 389,
+   "bottom": 396,
+   "end": 408,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "body_swing",
+     "measured": "torso swings 27.5\u00b0 during the rep (max 15\u00b0)",
+     "wrong": "You are swinging your body.",
+     "fix": "Stand still with a braced core; use a lighter weight if you need momentum.",
+     "why": "Using momentum strains the lower back and takes work off the biceps.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 5.2118219046600744,
+    "elbow_max": 160.88586246634586,
+    "upper_arm_max": 29.475254711081348,
+    "torso_swing": 27.511981289045366
+   }
+  },
+  {
+   "n": 11,
+   "start": 430,
+   "bottom": 438,
+   "end": 447,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 80.6\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 80.56539008013067,
+    "elbow_max": 160.77773158988364,
+    "upper_arm_max": 10.621118556235698,
+    "torso_swing": 5.360618072027595
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 0,
+  "total_reps": 11,
+  "issue_counts": {
+   "body_swing": 2,
+   "curl_top": 9
+  }
+ },
+ "mean_conf": 0.7959174121957686,
+ "label": "bad",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/bicep_curl/bad/side/subject_014_bicep_curl_bad_side.mp4"
+}

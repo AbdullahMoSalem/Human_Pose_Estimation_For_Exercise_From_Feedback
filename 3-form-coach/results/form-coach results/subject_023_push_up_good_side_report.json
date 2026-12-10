@@ -1,0 +1,299 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_023_push_up_good_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.11277862749938333,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 0,
+   "bottom": 1,
+   "end": 11,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 76.58021615046844,
+    "elbow_top": 171.1388042034532,
+    "body_line_min": 169.67906479229126,
+    "knee_min": 159.92145764077785
+   }
+  },
+  {
+   "n": 2,
+   "start": 18,
+   "bottom": 29,
+   "end": 35,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 138.0\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 137.96647579544268,
+    "elbow_top": 171.44703024621796,
+    "body_line_min": 169.5894740224721,
+    "knee_min": 157.81620811755707
+   }
+  },
+  {
+   "n": 3,
+   "start": 42,
+   "bottom": 53,
+   "end": 58,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 142.6\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 142.60401856279213,
+    "elbow_top": 169.4629864185105,
+    "body_line_min": 168.12032470126672,
+    "knee_min": 161.80241003459835
+   }
+  },
+  {
+   "n": 4,
+   "start": 66,
+   "bottom": 75,
+   "end": 81,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 147.0\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 147.01962229102264,
+    "elbow_top": 170.408096053718,
+    "body_line_min": 167.6502466535821,
+    "knee_min": 162.50395679339832
+   }
+  },
+  {
+   "n": 5,
+   "start": 89,
+   "bottom": 98,
+   "end": 103,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 140.4\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 140.3514318633836,
+    "elbow_top": 168.5666797172311,
+    "body_line_min": 166.61055708961567,
+    "knee_min": 162.79893800760703
+   }
+  },
+  {
+   "n": 6,
+   "start": 113,
+   "bottom": 118,
+   "end": 127,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 132.5\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 132.54031588257405,
+    "elbow_top": 170.18053303816401,
+    "body_line_min": 165.32610088231203,
+    "knee_min": 160.6711526048988
+   }
+  },
+  {
+   "n": 7,
+   "start": 138,
+   "bottom": 146,
+   "end": 152,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 134.7\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 134.74885484187752,
+    "elbow_top": 170.41148689979786,
+    "body_line_min": 167.29691693752366,
+    "knee_min": 163.06686274278601
+   }
+  },
+  {
+   "n": 8,
+   "start": 162,
+   "bottom": 169,
+   "end": 176,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 139.9\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 139.9078018072709,
+    "elbow_top": 167.12139078033994,
+    "body_line_min": 167.84864434141187,
+    "knee_min": 162.13608125267314
+   }
+  },
+  {
+   "n": 9,
+   "start": 185,
+   "bottom": 195,
+   "end": 201,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 128.5\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 128.46628531294002,
+    "elbow_top": 170.72840187215132,
+    "body_line_min": 166.87200178119315,
+    "knee_min": 162.696977785896
+   }
+  },
+  {
+   "n": 10,
+   "start": 216,
+   "bottom": 219,
+   "end": 223,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 143.3\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 143.32940985012792,
+    "elbow_top": 169.21116052135898,
+    "body_line_min": 165.05031103937077,
+    "knee_min": 165.7730268673727
+   }
+  },
+  {
+   "n": 11,
+   "start": 236,
+   "bottom": 241,
+   "end": 251,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 145.1\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 145.09554255203813,
+    "elbow_top": 171.95796974041565,
+    "body_line_min": 164.41493139866807,
+    "knee_min": 164.42314197935286
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 1,
+  "total_reps": 11,
+  "issue_counts": {
+   "pushup_depth": 10
+  }
+ },
+ "mean_conf": 0.79830783317829,
+ "label": "good",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/good/side/subject_023_push_up_good_side.mp4"
+}

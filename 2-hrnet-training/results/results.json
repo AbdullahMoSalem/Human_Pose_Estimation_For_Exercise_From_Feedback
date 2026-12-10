@@ -1,0 +1,487 @@
+{
+ "config": {
+  "QUICK_RUN": false,
+  "EPOCHS": 20,
+  "FREEZE_EPOCHS": 3,
+  "LR_HEAD": 0.001,
+  "LR_FULL": 0.0005,
+  "LR_DROP_AT": [
+   0.75,
+   0.9
+  ],
+  "BATCH_PER_GPU": 32,
+  "NUM_WORKERS": 4,
+  "INPUT_SIZE": 256,
+  "HEATMAP_SIZE": 64,
+  "SIGMA": 2.0,
+  "SCALE_FACTOR": 0.25,
+  "ROT_FACTOR": 30,
+  "ROT_PROB": 0.6,
+  "FLIP_PROB": 0.5,
+  "VAL_FRACTION": 0.1,
+  "SEED": 42,
+  "PRETRAINED": "coco",
+  "RUN_OFFICIAL_SANITY_CHECK": true,
+  "RUN_BLAZEPOSE": true,
+  "BLAZEPOSE_MAX_SAMPLES": 1000,
+  "IMAGES_DIR": "/kaggle/input/datasets/harshpatel66/mpii-human-pose/mpii_human_pose_v1/images",
+  "ANNOT_MAT": "/kaggle/working/mpii_human_pose_v1_u12_2/mpii_human_pose_v1_u12_1.mat",
+  "RESUME_FROM": null,
+  "ON_KAGGLE": true,
+  "OUT": "/kaggle/working",
+  "N_GPU": 2,
+  "BATCH_SIZE": 64,
+  "MPII_ANNOT_URL": "https://datasets.d2.mpi-inf.mpg.de/andriluka14cvpr/mpii_human_pose_v1_u12_2.zip",
+  "NJ": 16,
+  "STRIDE": 4.0,
+  "PRETRAIN_COVERAGE": 1.0
+ },
+ "data": {
+  "persons_total": 28883,
+  "images_total": 17408,
+  "videos_total": 2801,
+  "train_persons": 25994,
+  "val_persons": 2889,
+  "train_images": 15665,
+  "val_images": 1743,
+  "val_exercise_persons": 256,
+  "val_sports_persons": 744,
+  "train_exercise_persons": 2253
+ },
+ "pretrained_backbone_coverage": 1.0,
+ "gpus": [
+  "Tesla T4",
+  "Tesla T4"
+ ],
+ "sanity_official_mpii_ckpt": {
+  "note": "inflated: trained on images overlapping our val split",
+  "coverage": 1.0,
+  "Head": 98.83315917798676,
+  "Shoulder": 98.52404931411704,
+  "Elbow": 96.42421070992499,
+  "Wrist": 93.45581802274715,
+  "Hip": 95.96284387281172,
+  "Knee": 94.66999791796793,
+  "Ankle": 92.47311827956989,
+  "Mean": 95.94634394495168
+ },
+ "training": {
+  "history": [
+   {
+    "epoch": 0,
+    "phase": "frozen",
+    "lr": 0.001,
+    "train_loss": 0.0013607626624882515,
+    "val_pckh@0.5_noflip": 78.90706578489385,
+    "epoch_min": 10.48793922662735
+   },
+   {
+    "epoch": 1,
+    "phase": "frozen",
+    "lr": 0.001,
+    "train_loss": 0.0012712785248699704,
+    "val_pckh@0.5_noflip": 79.03826072987229,
+    "epoch_min": 4.496952807903289
+   },
+   {
+    "epoch": 2,
+    "phase": "frozen",
+    "lr": 0.001,
+    "train_loss": 0.0012749706603141658,
+    "val_pckh@0.5_noflip": 78.99274411630833,
+    "epoch_min": 4.513953117529551
+   },
+   {
+    "epoch": 3,
+    "phase": "full",
+    "lr": 0.0005,
+    "train_loss": 0.0007905593148221634,
+    "val_pckh@0.5_noflip": 88.05322766339125,
+    "epoch_min": 5.885363805294037
+   },
+   {
+    "epoch": 4,
+    "phase": "full",
+    "lr": 0.0005,
+    "train_loss": 0.0007288310002407123,
+    "val_pckh@0.5_noflip": 89.19382045034673,
+    "epoch_min": 5.81536697546641
+   },
+   {
+    "epoch": 5,
+    "phase": "full",
+    "lr": 0.0005,
+    "train_loss": 0.0007173445116180302,
+    "val_pckh@0.5_noflip": 89.23665961605398,
+    "epoch_min": 5.902834721406301
+   },
+   {
+    "epoch": 6,
+    "phase": "full",
+    "lr": 0.0005,
+    "train_loss": 0.0007062035869678546,
+    "val_pckh@0.5_noflip": 89.33572518675199,
+    "epoch_min": 6.051356148719788
+   },
+   {
+    "epoch": 7,
+    "phase": "full",
+    "lr": 0.0005,
+    "train_loss": 0.000700266519245999,
+    "val_pckh@0.5_noflip": 88.78417092827117,
+    "epoch_min": 5.920281211535136
+   },
+   {
+    "epoch": 8,
+    "phase": "full",
+    "lr": 0.0005,
+    "train_loss": 0.0006844865716190945,
+    "val_pckh@0.5_noflip": 89.29020857318804,
+    "epoch_min": 5.828046190738678
+   },
+   {
+    "epoch": 9,
+    "phase": "full",
+    "lr": 0.0005,
+    "train_loss": 0.00067692764477318,
+    "val_pckh@0.5_noflip": 89.48566226672736,
+    "epoch_min": 5.854818586508433
+   },
+   {
+    "epoch": 10,
+    "phase": "full",
+    "lr": 0.0005,
+    "train_loss": 0.000668563768055446,
+    "val_pckh@0.5_noflip": 89.46692013173043,
+    "epoch_min": 5.892570436000824
+   },
+   {
+    "epoch": 11,
+    "phase": "full",
+    "lr": 0.0005,
+    "train_loss": 0.0006701134308986825,
+    "val_pckh@0.5_noflip": 89.29824091675815,
+    "epoch_min": 5.79410902261734
+   },
+   {
+    "epoch": 12,
+    "phase": "full",
+    "lr": 0.0005,
+    "train_loss": 0.0006601268299706188,
+    "val_pckh@0.5_noflip": 89.64363169027283,
+    "epoch_min": 5.823071269194285
+   },
+   {
+    "epoch": 13,
+    "phase": "full",
+    "lr": 0.0005,
+    "train_loss": 0.0006567153612580701,
+    "val_pckh@0.5_noflip": 89.1670459717797,
+    "epoch_min": 5.892389023303986
+   },
+   {
+    "epoch": 14,
+    "phase": "full",
+    "lr": 0.0005,
+    "train_loss": 0.0006499586495274925,
+    "val_pckh@0.5_noflip": 89.46424268387374,
+    "epoch_min": 5.81739589770635
+   },
+   {
+    "epoch": 15,
+    "phase": "full",
+    "lr": 5e-05,
+    "train_loss": 0.0005980089164609686,
+    "val_pckh@0.5_noflip": 90.51915713941472,
+    "epoch_min": 5.876917417844137
+   },
+   {
+    "epoch": 16,
+    "phase": "full",
+    "lr": 5e-05,
+    "train_loss": 0.0005773655366149084,
+    "val_pckh@0.5_noflip": 90.70657848938392,
+    "epoch_min": 5.8675311009089155
+   },
+   {
+    "epoch": 17,
+    "phase": "full",
+    "lr": 5e-05,
+    "train_loss": 0.0005698593488488383,
+    "val_pckh@0.5_noflip": 90.80564406008193,
+    "epoch_min": 5.805905636151632
+   },
+   {
+    "epoch": 18,
+    "phase": "full",
+    "lr": 5.000000000000001e-06,
+    "train_loss": 0.0005644507826738325,
+    "val_pckh@0.5_noflip": 90.81099895579534,
+    "epoch_min": 5.867073492209117
+   },
+   {
+    "epoch": 19,
+    "phase": "full",
+    "lr": 5.000000000000001e-06,
+    "train_loss": 0.0005619326442092418,
+    "val_pckh@0.5_noflip": 90.8672253607861,
+    "epoch_min": 5.7884044965108234
+   }
+  ],
+  "best_epoch": 19,
+  "best_val_pckh_noflip": 90.8672253607861,
+  "train_minutes": 119.45753773848216
+ },
+ "final": {
+  "pckh": {
+   "HRNet-W32 (ours) PCKh@0.5": {
+    "Head": 98.04946011842564,
+    "Shoulder": 96.5619031081785,
+    "Elbow": 91.90650619222048,
+    "Wrist": 87.43657042869641,
+    "Hip": 90.51446945337621,
+    "Knee": 89.11097230897356,
+    "Ankle": 83.52088022005502,
+    "Mean": 91.41877961926691
+   },
+   "HRNet-W32 (ours) PCKh@0.1": {
+    "Head": 52.69940787182166,
+    "Shoulder": 41.882271227643685,
+    "Elbow": 40.572126286412,
+    "Wrist": 40.69991251093613,
+    "Hip": 17.577706323687032,
+    "Knee": 31.62606704143244,
+    "Ankle": 31.607901975493874,
+    "Mean": 37.101394950333344
+   },
+   "Exercise subset PCKh@0.5": {
+    "Head": 97.02380952380952,
+    "Shoulder": 97.0414201183432,
+    "Elbow": 92.04771371769384,
+    "Wrist": 89.3069306930693,
+    "Hip": 90.35433070866142,
+    "Knee": 90.96509240246407,
+    "Ankle": 88.9423076923077,
+    "Mean": 92.33236151603498
+   },
+   "Sports subset PCKh@0.5": {
+    "Head": 98.37618403247632,
+    "Shoulder": 96.56102494942684,
+    "Elbow": 93.01694915254237,
+    "Wrist": 88.07089297886844,
+    "Hip": 93.4201507882111,
+    "Knee": 92.8941524796447,
+    "Ankle": 90.25389025389025,
+    "Mean": 93.31588483994362
+   }
+  },
+  "per_joint_pckh@0.5": {
+   "r_ankle": 83.48,
+   "r_knee": 89.18,
+   "r_hip": 90.39,
+   "l_hip": 90.64,
+   "l_knee": 89.04,
+   "l_ankle": 83.56,
+   "pelvis": 93.9,
+   "thorax": 99.02,
+   "upper_neck": 98.57,
+   "head_top": 97.53,
+   "r_wrist": 87.38,
+   "r_elbow": 92.22,
+   "r_shoulder": 96.32,
+   "l_shoulder": 96.81,
+   "l_elbow": 91.59,
+   "l_wrist": 87.49
+  },
+  "ablation": {
+   "no flip + argmax": {
+    "Head": 97.91013584117033,
+    "Shoulder": 96.23198471956937,
+    "Elbow": 91.47043432757718,
+    "Wrist": 86.21172353455817,
+    "Hip": 90.44301536262951,
+    "Knee": 88.15323755985843,
+    "Ankle": 82.67066766691673,
+    "Mean": 90.8672253607861
+   },
+   "flip test + argmax (main)": {
+    "Head": 98.04946011842564,
+    "Shoulder": 96.5619031081785,
+    "Elbow": 91.90650619222048,
+    "Wrist": 87.43657042869641,
+    "Hip": 90.51446945337621,
+    "Knee": 89.11097230897356,
+    "Ankle": 83.52088022005502,
+    "Mean": 91.41877961926691
+   },
+   "no flip + DARK": {
+    "Head": 97.96238244514106,
+    "Shoulder": 96.5619031081785,
+    "Elbow": 91.73207744636316,
+    "Wrist": 86.63167104111986,
+    "Hip": 90.87173990710968,
+    "Knee": 88.65292525504893,
+    "Ankle": 83.22080520130032,
+    "Mean": 91.21797103001418
+   },
+   "flip test + DARK": {
+    "Head": 98.04946011842564,
+    "Shoulder": 96.90918562250391,
+    "Elbow": 92.34257805686377,
+    "Wrist": 87.66404199475066,
+    "Hip": 91.0682386566631,
+    "Knee": 89.31917551530293,
+    "Ankle": 84.04601150287571,
+    "Mean": 91.74007336207127
+   },
+   "flip test + argmax (main) @0.1": {
+    "Head": 52.69940787182166,
+    "Shoulder": 41.882271227643685,
+    "Elbow": 40.572126286412,
+    "Wrist": 40.69991251093613,
+    "Hip": 17.577706323687032,
+    "Knee": 31.62606704143244,
+    "Ankle": 31.607901975493874,
+    "Mean": 37.101394950333344
+   },
+   "flip test + DARK @0.1": {
+    "Head": 55.067920585161964,
+    "Shoulder": 44.27852057648897,
+    "Elbow": 44.11302982731554,
+    "Wrist": 43.342082239720035,
+    "Hip": 19.39978563772776,
+    "Knee": 32.62544243181345,
+    "Ankle": 32.8832208052013,
+    "Mean": 39.32099922354012
+   }
+  },
+  "angle_error_all": {
+   "Knee": {
+    "n": 3992,
+    "mean_deg": 11.311779984651038,
+    "median_deg": 4.506486998231168,
+    "within_10deg_%": 75.40080160320642,
+    "within_15deg_%": 83.96793587174348
+   },
+   "Elbow": {
+    "n": 5694,
+    "mean_deg": 13.629386887235686,
+    "median_deg": 6.048818090708018,
+    "within_10deg_%": 66.22760800842993,
+    "within_15deg_%": 76.71232876712328
+   },
+   "Hip": {
+    "n": 4778,
+    "mean_deg": 9.425910502426195,
+    "median_deg": 5.328058485712987,
+    "within_10deg_%": 73.85935537881959,
+    "within_15deg_%": 84.76349937212223
+   }
+  },
+  "angle_error_exercise": {
+   "Knee": {
+    "n": 415,
+    "mean_deg": 8.200865178984262,
+    "median_deg": 3.849023988091602,
+    "within_10deg_%": 79.27710843373494,
+    "within_15deg_%": 89.1566265060241
+   },
+   "Elbow": {
+    "n": 500,
+    "mean_deg": 11.986174695241457,
+    "median_deg": 5.078940931776657,
+    "within_10deg_%": 73.6,
+    "within_15deg_%": 81.2
+   },
+   "Hip": {
+    "n": 481,
+    "mean_deg": 7.81262600091328,
+    "median_deg": 4.395866259833284,
+    "within_10deg_%": 81.91268191268192,
+    "within_15deg_%": 88.98128898128898
+   }
+  },
+  "val_visibility_rate_%": {
+   "Head": 0.0,
+   "Shoulder": 78.65948949470395,
+   "Elbow": 77.34170591313449,
+   "Wrist": 75.11811023622047,
+   "Hip": 72.88317256162915,
+   "Knee": 78.53424942744118,
+   "Ankle": 74.34358589647412
+  },
+  "latency_ms_batch1_gpu": 43.50966453552246,
+  "eval_sec_per_sample_flip": 0.016097173925170686
+ },
+ "blazepose": {
+  "n": 1000,
+  "detection_rate_%": 91.8,
+  "cpu_ms_per_img": 77.27722358703613,
+  "blazepose": {
+   "Head": NaN,
+   "Shoulder": 71.91574724172517,
+   "Elbow": 67.50756811301716,
+   "Wrist": 63.88044579533941,
+   "Hip": 58.32476875642343,
+   "Knee": 57.891602144133415,
+   "Ankle": 57.205559619604976,
+   "Mean": 63.260829830012796
+  },
+  "hrnet_same_joints": {
+   "Head": NaN,
+   "Shoulder": 96.18856569709128,
+   "Elbow": 91.62462159434914,
+   "Wrist": 88.14589665653496,
+   "Hip": 91.00719424460432,
+   "Knee": 88.5646217986897,
+   "Ankle": 83.46744696415509,
+   "Mean": 90.2303052458417
+  },
+  "angle_error_blazepose_detected_only": {
+   "Knee": {
+    "n": 1243,
+    "mean_deg": 16.44916752560031,
+    "median_deg": 6.513608156596533,
+    "within_10deg_%": 63.07320997586484,
+    "within_15deg_%": 73.04907481898633
+   },
+   "Elbow": {
+    "n": 1808,
+    "mean_deg": 19.141257415675415,
+    "median_deg": 7.823227943605758,
+    "within_10deg_%": 56.692477876106196,
+    "within_15deg_%": 67.09070796460178
+   },
+   "Hip": {
+    "n": 1525,
+    "mean_deg": 14.414864459056268,
+    "median_deg": 7.071404654472502,
+    "within_10deg_%": 61.83606557377049,
+    "within_15deg_%": 74.1639344262295
+   }
+  },
+  "angle_error_hrnet_same_persons": {
+   "Knee": {
+    "n": 1243,
+    "mean_deg": 12.221965696418863,
+    "median_deg": 4.462464450547969,
+    "within_10deg_%": 75.22123893805309,
+    "within_15deg_%": 84.23169750603378
+   },
+   "Elbow": {
+    "n": 1808,
+    "mean_deg": 12.047234698206797,
+    "median_deg": 5.385642609354235,
+    "within_10deg_%": 70.02212389380531,
+    "within_15deg_%": 79.59070796460178
+   },
+   "Hip": {
+    "n": 1525,
+    "mean_deg": 9.464109802228977,
+    "median_deg": 5.436320376727338,
+    "within_10deg_%": 75.14754098360655,
+    "within_15deg_%": 85.57377049180329
+   }
+  }
+ }
+}

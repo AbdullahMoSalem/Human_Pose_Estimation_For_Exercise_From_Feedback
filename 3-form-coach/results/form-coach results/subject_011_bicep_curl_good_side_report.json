@@ -1,0 +1,186 @@
+{
+ "exercise": "curl",
+ "clip": "subject_011_bicep_curl_good_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.14507967420276707,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 22,
+   "bottom": 33,
+   "end": 47,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 147.2\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 50.61307501798168,
+    "elbow_max": 147.1576480629744,
+    "upper_arm_max": 8.894376046970795,
+    "torso_swing": 7.668560809672444
+   }
+  },
+  {
+   "n": 2,
+   "start": 74,
+   "bottom": 86,
+   "end": 100,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 52.25038816818459,
+    "elbow_max": 151.91166059553498,
+    "upper_arm_max": 5.428876339060121,
+    "torso_swing": 7.315567863356786
+   }
+  },
+  {
+   "n": 3,
+   "start": 128,
+   "bottom": 139,
+   "end": 193,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "elbow_drift",
+     "measured": "upper arm swings 41.6\u00b0 from your side (max 40\u00b0)",
+     "wrong": "Your elbows drift forward.",
+     "fix": "Pin your elbows to your sides; only your forearms should move.",
+     "why": "It turns the curl into a front-shoulder raise and strains the shoulder.",
+     "severity": "fix"
+    },
+    {
+     "key": "body_swing",
+     "measured": "torso swings 15.6\u00b0 during the rep (max 15\u00b0)",
+     "wrong": "You are swinging your body.",
+     "fix": "Stand still with a braced core; use a lighter weight if you need momentum.",
+     "why": "Using momentum strains the lower back and takes work off the biceps.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 23.904688167154795,
+    "elbow_max": 167.3782227711745,
+    "upper_arm_max": 41.57239967024955,
+    "torso_swing": 15.607602565738482
+   }
+  },
+  {
+   "n": 4,
+   "start": 193,
+   "bottom": 196,
+   "end": 211,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 44.61100824140346,
+    "elbow_max": 167.3782227711745,
+    "upper_arm_max": 10.075174993300042,
+    "torso_swing": 9.494132114378768
+   }
+  },
+  {
+   "n": 5,
+   "start": 236,
+   "bottom": 248,
+   "end": 251,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 44.48061294414774,
+    "elbow_max": 173.55733056259007,
+    "upper_arm_max": 7.7991454027472065,
+    "torso_swing": 7.529444717964432
+   }
+  },
+  {
+   "n": 6,
+   "start": 286,
+   "bottom": 301,
+   "end": 319,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 54.56352605034185,
+    "elbow_max": 164.3965327303218,
+    "upper_arm_max": 5.995203091579246,
+    "torso_swing": 10.017269273414104
+   }
+  },
+  {
+   "n": 7,
+   "start": 343,
+   "bottom": 355,
+   "end": 371,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 53.24837155542824,
+    "elbow_max": 161.08087355955024,
+    "upper_arm_max": 6.864246504537964,
+    "torso_swing": 11.396968569523978
+   }
+  },
+  {
+   "n": 8,
+   "start": 398,
+   "bottom": 412,
+   "end": 426,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 44.900040569765025,
+    "elbow_max": 156.7806709948754,
+    "upper_arm_max": 17.137877254998944,
+    "torso_swing": 8.431853042743056
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 7,
+  "total_reps": 8,
+  "issue_counts": {
+   "curl_bottom": 1,
+   "elbow_drift": 1,
+   "body_swing": 1
+  }
+ },
+ "mean_conf": 0.7854261758592394,
+ "label": "good",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/bicep_curl/good/side/subject_011_bicep_curl_good_side.mp4"
+}

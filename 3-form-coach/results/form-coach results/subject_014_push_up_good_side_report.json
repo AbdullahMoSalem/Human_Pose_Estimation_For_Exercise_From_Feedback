@@ -1,0 +1,262 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_014_push_up_good_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.16210677243184216,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 10,
+   "bottom": 19,
+   "end": 25,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 2,
+   "start": 28,
+   "bottom": 37,
+   "end": 45,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 3,
+   "start": 47,
+   "bottom": 54,
+   "end": 62,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 75.80934668978585,
+    "elbow_top": 168.15218856796787,
+    "body_line_min": 167.93679666955933,
+    "knee_min": 164.3657132383138
+   }
+  },
+  {
+   "n": 4,
+   "start": 64,
+   "bottom": 70,
+   "end": 79,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 79.35722786212611,
+    "elbow_top": 173.2591653631663,
+    "body_line_min": 168.97373863686883,
+    "knee_min": 166.39775140289476
+   }
+  },
+  {
+   "n": 5,
+   "start": 83,
+   "bottom": 92,
+   "end": 100,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 78.0404185582927,
+    "elbow_top": 177.75618149994625,
+    "body_line_min": 164.59726842086658,
+    "knee_min": 165.57587585822074
+   }
+  },
+  {
+   "n": 6,
+   "start": 103,
+   "bottom": 112,
+   "end": 120,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 89.75501564732063,
+    "elbow_top": 169.4086020773343,
+    "body_line_min": 171.50288688010068,
+    "knee_min": 164.78158790466742
+   }
+  },
+  {
+   "n": 7,
+   "start": 123,
+   "bottom": 132,
+   "end": 140,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 83.19125666730247,
+    "elbow_top": 169.01651130959502,
+    "body_line_min": 175.11497070417417,
+    "knee_min": 165.04529290048893
+   }
+  },
+  {
+   "n": 8,
+   "start": 142,
+   "bottom": 150,
+   "end": 157,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 71.16622969435008,
+    "elbow_top": 163.56951175897095,
+    "body_line_min": 171.71292903583927,
+    "knee_min": 166.43392296359096
+   }
+  },
+  {
+   "n": 9,
+   "start": 159,
+   "bottom": 167,
+   "end": 175,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 78.51182275435457,
+    "elbow_top": 169.30859824402526,
+    "body_line_min": 170.1767428546502,
+    "knee_min": 166.53030698520286
+   }
+  },
+  {
+   "n": 10,
+   "start": 177,
+   "bottom": 185,
+   "end": 191,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 85.94991093875433,
+    "elbow_top": 164.69025823101404,
+    "body_line_min": 169.170587277045,
+    "knee_min": 165.66128273712425
+   }
+  },
+  {
+   "n": 11,
+   "start": 195,
+   "bottom": 198,
+   "end": 209,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 99.91558405109643,
+    "elbow_top": 171.8620658687153,
+    "body_line_min": 164.57511661274543,
+    "knee_min": 166.1001595062995
+   }
+  },
+  {
+   "n": 12,
+   "start": 211,
+   "bottom": 218,
+   "end": 227,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 13,
+   "start": 228,
+   "bottom": 236,
+   "end": 242,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 14,
+   "start": 246,
+   "bottom": 255,
+   "end": 261,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 15,
+   "start": 266,
+   "bottom": 274,
+   "end": 283,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 77.70239097623462,
+    "elbow_top": 169.28922941821403,
+    "body_line_min": 168.08101610496243,
+    "knee_min": 165.70171311541958
+   }
+  },
+  {
+   "n": 16,
+   "start": 288,
+   "bottom": 298,
+   "end": 305,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  }
+ ],
+ "summary": {
+  "good_reps": 10,
+  "total_reps": 16,
+  "issue_counts": {}
+ },
+ "mean_conf": 0.6673431223879258,
+ "label": "good",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/good/side/subject_014_push_up_good_side.mp4"
+}

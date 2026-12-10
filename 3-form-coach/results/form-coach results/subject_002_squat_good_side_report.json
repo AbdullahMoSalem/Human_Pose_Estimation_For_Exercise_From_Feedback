@@ -1,0 +1,404 @@
+{
+ "exercise": "squat",
+ "clip": "subject_002_squat_good_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.12034893808263257,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 5,
+   "bottom": 18,
+   "end": 34,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 62.5\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    },
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 155.6\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 66.14049714333301,
+    "lean_bottom": 62.48393997337517,
+    "knee_top": 155.63632341746126
+   }
+  },
+  {
+   "n": 2,
+   "start": 39,
+   "bottom": 52,
+   "end": 64,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 60.0\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    },
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 155.8\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 66.17277778920844,
+    "lean_bottom": 59.9818071228431,
+    "knee_top": 155.79029763225014
+   }
+  },
+  {
+   "n": 3,
+   "start": 70,
+   "bottom": 85,
+   "end": 98,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 60.6\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    },
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 153.8\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 67.73468069270085,
+    "lean_bottom": 60.604406341287714,
+    "knee_top": 153.7943473407477
+   }
+  },
+  {
+   "n": 4,
+   "start": 104,
+   "bottom": 117,
+   "end": 131,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 65.7\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    },
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 157.0\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 76.22216652159636,
+    "lean_bottom": 65.66476046842779,
+    "knee_top": 156.98778664325275
+   }
+  },
+  {
+   "n": 5,
+   "start": 137,
+   "bottom": 151,
+   "end": 165,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 57.8\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    },
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 158.8\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 68.5244024146614,
+    "lean_bottom": 57.825451601073446,
+    "knee_top": 158.82209574830196
+   }
+  },
+  {
+   "n": 6,
+   "start": 170,
+   "bottom": 180,
+   "end": 182,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 74.66559668092324,
+    "lean_bottom": 44.333380849038555,
+    "knee_top": 161.74754501018313
+   }
+  },
+  {
+   "n": 7,
+   "start": 202,
+   "bottom": 213,
+   "end": 221,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 8,
+   "start": 222,
+   "bottom": 225,
+   "end": 230,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 9,
+   "start": 235,
+   "bottom": 251,
+   "end": 263,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 58.9\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 77.3390191420316,
+    "lean_bottom": 58.87178748596567,
+    "knee_top": 162.8241043458603
+   }
+  },
+  {
+   "n": 10,
+   "start": 268,
+   "bottom": 282,
+   "end": 295,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 60.3\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    },
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 159.9\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 71.34559479279206,
+    "lean_bottom": 60.26791689732271,
+    "knee_top": 159.87912425788446
+   }
+  },
+  {
+   "n": 11,
+   "start": 301,
+   "bottom": 315,
+   "end": 327,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 56.7\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    },
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 155.4\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 72.54781408519919,
+    "lean_bottom": 56.71718476686142,
+    "knee_top": 155.35688099101458
+   }
+  },
+  {
+   "n": 12,
+   "start": 333,
+   "bottom": 346,
+   "end": 360,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 159.4\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "forward lean"
+   ],
+   "features": {
+    "knee_min": 70.21780891187687,
+    "lean_bottom": NaN,
+    "knee_top": 159.36682440039314
+   }
+  },
+  {
+   "n": 13,
+   "start": 370,
+   "bottom": 385,
+   "end": 400,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 62.1\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 68.91484476939317,
+    "lean_bottom": 62.06959874902047,
+    "knee_top": 160.98936737585944
+   }
+  },
+  {
+   "n": 14,
+   "start": 407,
+   "bottom": 420,
+   "end": 433,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 61.2\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    },
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 157.0\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 72.41354381833455,
+    "lean_bottom": 61.17219905094789,
+    "knee_top": 157.04254588892326
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 2,
+  "total_reps": 14,
+  "issue_counts": {
+   "squat_lean": 10,
+   "squat_lockout": 9
+  }
+ },
+ "mean_conf": 0.6751875902919305,
+ "label": "good",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/squat/good/side/subject_002_squat_good_side.mp4"
+}

@@ -1,0 +1,32 @@
+{
+ "exercise": "squat",
+ "clip": "subject_005_squat_bad_front",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "r",
+ "view": "front",
+ "view_ratio": 0.9153235566498927,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 4,
+   "bottom": 12,
+   "end": 311,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "front/back view",
+   "unchecked": [],
+   "features": {}
+  }
+ ],
+ "summary": {
+  "good_reps": 0,
+  "total_reps": 1,
+  "issue_counts": {}
+ },
+ "mean_conf": 0.06807404259840648,
+ "label": "bad",
+ "view_label": "front",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/squat/bad/front/subject_005_squat_bad_front.mp4"
+}

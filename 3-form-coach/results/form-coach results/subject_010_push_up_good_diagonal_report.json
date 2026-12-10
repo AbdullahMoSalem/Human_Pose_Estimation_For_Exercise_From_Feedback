@@ -1,0 +1,670 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_010_push_up_good_diagonal",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "diagonal",
+ "view_ratio": 0.49151576853939044,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 1,
+   "bottom": 16,
+   "end": 25,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 146.4\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 154.4\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 63.87055921905482,
+    "elbow_top": 146.41829635990277,
+    "body_line_min": 166.92346857000518,
+    "knee_min": 154.43732098090837
+   }
+  },
+  {
+   "n": 2,
+   "start": 28,
+   "bottom": 39,
+   "end": 49,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 142.0\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 147.2\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 70.5605503167725,
+    "elbow_top": 142.02646816815192,
+    "body_line_min": 162.6560163372467,
+    "knee_min": 147.18063540403762
+   }
+  },
+  {
+   "n": 3,
+   "start": 52,
+   "bottom": 64,
+   "end": 72,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 145.6\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 145.5\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 65.98344930453942,
+    "elbow_top": 145.55510227266902,
+    "body_line_min": 165.58861736325795,
+    "knee_min": 145.50494793416428
+   }
+  },
+  {
+   "n": 4,
+   "start": 74,
+   "bottom": 85,
+   "end": 94,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 142.8\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 151.5\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 65.60006195893294,
+    "elbow_top": 142.83691984336008,
+    "body_line_min": 166.7574990408985,
+    "knee_min": 151.45176151422174
+   }
+  },
+  {
+   "n": 5,
+   "start": 97,
+   "bottom": 108,
+   "end": 116,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 140.2\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 154.1\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 68.49041364462944,
+    "elbow_top": 140.23489109765322,
+    "body_line_min": 166.059234762138,
+    "knee_min": 154.0745337612189
+   }
+  },
+  {
+   "n": 6,
+   "start": 119,
+   "bottom": 130,
+   "end": 138,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 138.9\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 64.60822547714015,
+    "elbow_top": 138.88554526057658,
+    "body_line_min": 166.94559397746366,
+    "knee_min": 155.8901072238131
+   }
+  },
+  {
+   "n": 7,
+   "start": 141,
+   "bottom": 151,
+   "end": 159,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 137.1\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 153.5\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 63.42779041088725,
+    "elbow_top": 137.08524405669505,
+    "body_line_min": 168.59878594546385,
+    "knee_min": 153.53644301797357
+   }
+  },
+  {
+   "n": 8,
+   "start": 162,
+   "bottom": 172,
+   "end": 181,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 145.8\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    },
+    {
+     "key": "hips_pike",
+     "measured": "shoulder-hip-ankle angle 103.4\u00b0 (keep \u2265 160\u00b0), hips above the line",
+     "wrong": "Your hips are piked up.",
+     "fix": "Lower your hips into a straight line from shoulders to ankles.",
+     "why": "Piking takes the work off your chest and core.",
+     "severity": "fix"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 127.9\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 62.09585010408041,
+    "elbow_top": 145.77098882734984,
+    "body_line_min": 103.38341127107138,
+    "knee_min": 127.8550709733023
+   }
+  },
+  {
+   "n": 9,
+   "start": 183,
+   "bottom": 194,
+   "end": 203,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 144.5\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight body line",
+    "straight legs"
+   ],
+   "features": {
+    "elbow_min": 63.02170779909391,
+    "elbow_top": 144.49167302478648,
+    "body_line_min": NaN,
+    "knee_min": NaN
+   }
+  },
+  {
+   "n": 10,
+   "start": 206,
+   "bottom": 216,
+   "end": 225,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 144.1\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight body line",
+    "straight legs"
+   ],
+   "features": {
+    "elbow_min": 63.925056901093235,
+    "elbow_top": 144.05946289212912,
+    "body_line_min": NaN,
+    "knee_min": NaN
+   }
+  },
+  {
+   "n": 11,
+   "start": 228,
+   "bottom": 238,
+   "end": 247,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 146.9\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    },
+    {
+     "key": "hips_pike",
+     "measured": "shoulder-hip-ankle angle 111.9\u00b0 (keep \u2265 160\u00b0), hips above the line",
+     "wrong": "Your hips are piked up.",
+     "fix": "Lower your hips into a straight line from shoulders to ankles.",
+     "why": "Piking takes the work off your chest and core.",
+     "severity": "fix"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 67.0\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 63.005610202890125,
+    "elbow_top": 146.888092440094,
+    "body_line_min": 111.92488432837519,
+    "knee_min": 67.0376383193179
+   }
+  },
+  {
+   "n": 12,
+   "start": 250,
+   "bottom": 261,
+   "end": 270,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 143.9\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    },
+    {
+     "key": "hips_pike",
+     "measured": "shoulder-hip-ankle angle 109.5\u00b0 (keep \u2265 160\u00b0), hips above the line",
+     "wrong": "Your hips are piked up.",
+     "fix": "Lower your hips into a straight line from shoulders to ankles.",
+     "why": "Piking takes the work off your chest and core.",
+     "severity": "fix"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 63.8\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 63.94172749193685,
+    "elbow_top": 143.8742318972146,
+    "body_line_min": 109.51668940072385,
+    "knee_min": 63.7676979044206
+   }
+  },
+  {
+   "n": 13,
+   "start": 273,
+   "bottom": 283,
+   "end": 293,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 140.4\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 152.5\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 66.72699245968843,
+    "elbow_top": 140.37491099582735,
+    "body_line_min": 165.52056389798057,
+    "knee_min": 152.47273882501497
+   }
+  },
+  {
+   "n": 14,
+   "start": 296,
+   "bottom": 307,
+   "end": 315,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 136.7\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 64.75736014698197,
+    "elbow_top": 136.66885115625752,
+    "body_line_min": 164.5570349976404,
+    "knee_min": 156.5547776023818
+   }
+  },
+  {
+   "n": 15,
+   "start": 318,
+   "bottom": 329,
+   "end": 338,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 136.3\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 151.1\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 61.460184881284206,
+    "elbow_top": 136.28424198251543,
+    "body_line_min": 167.25727359342568,
+    "knee_min": 151.07575957764868
+   }
+  },
+  {
+   "n": 16,
+   "start": 342,
+   "bottom": 353,
+   "end": 363,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 146.9\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 152.8\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 65.72714175274793,
+    "elbow_top": 146.91760711158128,
+    "body_line_min": 163.8425015246339,
+    "knee_min": 152.8007476996971
+   }
+  },
+  {
+   "n": 17,
+   "start": 369,
+   "bottom": 379,
+   "end": 388,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 146.2\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 151.6\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 68.63541451894953,
+    "elbow_top": 146.23854558143006,
+    "body_line_min": 162.72720368125087,
+    "knee_min": 151.62206978791593
+   }
+  },
+  {
+   "n": 18,
+   "start": 391,
+   "bottom": 402,
+   "end": 411,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 139.6\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 153.5\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 69.85168580366701,
+    "elbow_top": 139.64510601079286,
+    "body_line_min": 161.14310126703865,
+    "knee_min": 153.4509584419823
+   }
+  },
+  {
+   "n": 19,
+   "start": 414,
+   "bottom": 424,
+   "end": 434,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 139.7\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    },
+    {
+     "key": "hips_pike",
+     "measured": "shoulder-hip-ankle angle 112.4\u00b0 (keep \u2265 160\u00b0), hips above the line",
+     "wrong": "Your hips are piked up.",
+     "fix": "Lower your hips into a straight line from shoulders to ankles.",
+     "why": "Piking takes the work off your chest and core.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight legs"
+   ],
+   "features": {
+    "elbow_min": 66.90662367023921,
+    "elbow_top": 139.71652825176952,
+    "body_line_min": 112.38338703324918,
+    "knee_min": NaN
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 4,
+  "total_reps": 19,
+  "issue_counts": {
+   "pushup_top": 19,
+   "pushup_knees": 14,
+   "hips_pike": 4
+  }
+ },
+ "mean_conf": 0.6725250134782659,
+ "label": "good",
+ "view_label": "diagonal",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/good/diagonal/subject_010_push_up_good_diagonal.mp4"
+}

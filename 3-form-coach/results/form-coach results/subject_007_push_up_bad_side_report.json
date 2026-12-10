@@ -1,0 +1,132 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_007_push_up_bad_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.12235589219859182,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 24,
+   "bottom": 26,
+   "end": 27,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 2,
+   "start": 51,
+   "bottom": 53,
+   "end": 66,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 128.9\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 128.91142146496077,
+    "elbow_top": 173.68173577193934,
+    "body_line_min": 161.47164256520713,
+    "knee_min": 156.02842784021271
+   }
+  },
+  {
+   "n": 3,
+   "start": 82,
+   "bottom": 83,
+   "end": 95,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 4,
+   "start": 102,
+   "bottom": 110,
+   "end": 113,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 5,
+   "start": 157,
+   "bottom": 183,
+   "end": 190,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 6,
+   "start": 202,
+   "bottom": 203,
+   "end": 204,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 7,
+   "start": 237,
+   "bottom": 238,
+   "end": 241,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 8,
+   "start": 244,
+   "bottom": 246,
+   "end": 258,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  }
+ ],
+ "summary": {
+  "good_reps": 0,
+  "total_reps": 8,
+  "issue_counts": {
+   "pushup_depth": 1
+  }
+ },
+ "mean_conf": 0.3706919493823183,
+ "label": "bad",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/bad/side/subject_007_push_up_bad_side.mp4"
+}

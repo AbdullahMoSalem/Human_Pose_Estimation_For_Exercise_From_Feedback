@@ -1,0 +1,149 @@
+{
+ "exercise": "squat",
+ "clip": "subject_022_squat_bad_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.14549152402353466,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 9,
+   "bottom": 20,
+   "end": 30,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 74.06049064293109,
+    "lean_bottom": 29.178391288503175,
+    "knee_top": 168.7102552694197
+   }
+  },
+  {
+   "n": 2,
+   "start": 35,
+   "bottom": 47,
+   "end": 57,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 68.78407887901538,
+    "lean_bottom": 27.666993029739007,
+    "knee_top": 167.58734313680077
+   }
+  },
+  {
+   "n": 3,
+   "start": 62,
+   "bottom": 73,
+   "end": 83,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 73.48558465064096,
+    "lean_bottom": 32.5105149385409,
+    "knee_top": 166.9421139848366
+   }
+  },
+  {
+   "n": 4,
+   "start": 90,
+   "bottom": 100,
+   "end": 109,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 73.61895405658913,
+    "lean_bottom": 30.8278750119516,
+    "knee_top": 167.26110419151914
+   }
+  },
+  {
+   "n": 5,
+   "start": 115,
+   "bottom": 124,
+   "end": 129,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 6,
+   "start": 155,
+   "bottom": 161,
+   "end": 165,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 7,
+   "start": 278,
+   "bottom": 288,
+   "end": 291,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 8,
+   "start": 364,
+   "bottom": 373,
+   "end": 381,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_depth",
+     "measured": "knee bent to 144.3\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Squat is too shallow.",
+     "fix": "Sit lower until your thighs are at least parallel to the floor.",
+     "why": "Partial reps train less of your legs and glutes.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "forward lean"
+   ],
+   "features": {
+    "knee_min": 144.26809059879804,
+    "lean_bottom": NaN,
+    "knee_top": 170.26625072707063
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 4,
+  "total_reps": 8,
+  "issue_counts": {
+   "squat_depth": 1
+  }
+ },
+ "mean_conf": 0.5860674124430207,
+ "label": "bad",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/squat/bad/side/subject_022_squat_bad_side.mp4"
+}

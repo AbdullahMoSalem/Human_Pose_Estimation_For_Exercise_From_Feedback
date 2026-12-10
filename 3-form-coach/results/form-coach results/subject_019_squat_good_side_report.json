@@ -1,0 +1,246 @@
+{
+ "exercise": "squat",
+ "clip": "subject_019_squat_good_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.13876796653087195,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 12,
+   "bottom": 21,
+   "end": 29,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 153.1\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 83.81527565360459,
+    "lean_bottom": 40.27212569293919,
+    "knee_top": 153.12995276717567
+   }
+  },
+  {
+   "n": 2,
+   "start": 33,
+   "bottom": 43,
+   "end": 50,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 156.3\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 80.63660536499347,
+    "lean_bottom": 42.05716222161076,
+    "knee_top": 156.31463285589362
+   }
+  },
+  {
+   "n": 3,
+   "start": 55,
+   "bottom": 64,
+   "end": 73,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 155.7\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 77.25125508893882,
+    "lean_bottom": 43.30432706892643,
+    "knee_top": 155.73682737892312
+   }
+  },
+  {
+   "n": 4,
+   "start": 78,
+   "bottom": 87,
+   "end": 94,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 156.8\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 82.44704240509515,
+    "lean_bottom": 44.58469416708618,
+    "knee_top": 156.82970273989005
+   }
+  },
+  {
+   "n": 5,
+   "start": 100,
+   "bottom": 109,
+   "end": 118,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 159.4\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 77.5380032387901,
+    "lean_bottom": 44.66519769872804,
+    "knee_top": 159.37793740528704
+   }
+  },
+  {
+   "n": 6,
+   "start": 123,
+   "bottom": 133,
+   "end": 140,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 82.03706527412936,
+    "lean_bottom": 46.01573602561128,
+    "knee_top": 160.6438169922881
+   }
+  },
+  {
+   "n": 7,
+   "start": 146,
+   "bottom": 155,
+   "end": 163,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 158.9\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 78.55434562711194,
+    "lean_bottom": 47.4793276028076,
+    "knee_top": 158.8807409502799
+   }
+  },
+  {
+   "n": 8,
+   "start": 169,
+   "bottom": 178,
+   "end": 187,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 80.48232141155884,
+    "lean_bottom": 42.50667067485715,
+    "knee_top": 164.21297607180043
+   }
+  },
+  {
+   "n": 9,
+   "start": 192,
+   "bottom": 202,
+   "end": 212,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 53.6\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 81.01767411957077,
+    "lean_bottom": 53.59193289702064,
+    "knee_top": 167.242421709305
+   }
+  },
+  {
+   "n": 10,
+   "start": 219,
+   "bottom": 228,
+   "end": 244,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 79.0912801870962,
+    "lean_bottom": 46.611712077432664,
+    "knee_top": 173.31757153338657
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 9,
+  "total_reps": 10,
+  "issue_counts": {
+   "squat_lockout": 6,
+   "squat_lean": 1
+  }
+ },
+ "mean_conf": 0.7736905431764434,
+ "label": "good",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/squat/good/side/subject_019_squat_good_side.mp4"
+}

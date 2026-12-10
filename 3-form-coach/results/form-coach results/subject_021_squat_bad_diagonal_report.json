@@ -1,0 +1,347 @@
+{
+ "exercise": "squat",
+ "clip": "subject_021_squat_bad_diagonal",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "diagonal",
+ "view_ratio": 0.4650942460478509,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 13,
+   "bottom": 22,
+   "end": 31,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_depth",
+     "measured": "knee bent to 124.3\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Squat is too shallow.",
+     "fix": "Sit lower until your thighs are at least parallel to the floor.",
+     "why": "Partial reps train less of your legs and glutes.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 124.32537826261178,
+    "lean_bottom": 10.068759489656024,
+    "knee_top": 170.91567680289026
+   }
+  },
+  {
+   "n": 2,
+   "start": 42,
+   "bottom": 51,
+   "end": 62,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_depth",
+     "measured": "knee bent to 110.4\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Squat is too shallow.",
+     "fix": "Sit lower until your thighs are at least parallel to the floor.",
+     "why": "Partial reps train less of your legs and glutes.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 110.35177364251408,
+    "lean_bottom": 2.375373982581661,
+    "knee_top": 173.53343663511478
+   }
+  },
+  {
+   "n": 3,
+   "start": 74,
+   "bottom": 84,
+   "end": 92,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_depth",
+     "measured": "knee bent to 116.1\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Squat is too shallow.",
+     "fix": "Sit lower until your thighs are at least parallel to the floor.",
+     "why": "Partial reps train less of your legs and glutes.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 116.05001515390762,
+    "lean_bottom": 1.6565476031881805,
+    "knee_top": 173.3340744000669
+   }
+  },
+  {
+   "n": 4,
+   "start": 103,
+   "bottom": 112,
+   "end": 122,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_depth",
+     "measured": "knee bent to 123.7\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Squat is too shallow.",
+     "fix": "Sit lower until your thighs are at least parallel to the floor.",
+     "why": "Partial reps train less of your legs and glutes.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 123.65474610188129,
+    "lean_bottom": 0.07210498152770395,
+    "knee_top": 172.36344912751827
+   }
+  },
+  {
+   "n": 5,
+   "start": 131,
+   "bottom": 142,
+   "end": 152,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_depth",
+     "measured": "knee bent to 120.0\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Squat is too shallow.",
+     "fix": "Sit lower until your thighs are at least parallel to the floor.",
+     "why": "Partial reps train less of your legs and glutes.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 120.0282134491187,
+    "lean_bottom": 2.63384946363625,
+    "knee_top": 170.18295498530682
+   }
+  },
+  {
+   "n": 6,
+   "start": 164,
+   "bottom": 173,
+   "end": 182,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_depth",
+     "measured": "knee bent to 121.9\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Squat is too shallow.",
+     "fix": "Sit lower until your thighs are at least parallel to the floor.",
+     "why": "Partial reps train less of your legs and glutes.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 121.86919045379186,
+    "lean_bottom": 0.7413192656406177,
+    "knee_top": 169.22949687682026
+   }
+  },
+  {
+   "n": 7,
+   "start": 194,
+   "bottom": 202,
+   "end": 212,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_depth",
+     "measured": "knee bent to 107.3\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Squat is too shallow.",
+     "fix": "Sit lower until your thighs are at least parallel to the floor.",
+     "why": "Partial reps train less of your legs and glutes.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 107.28566921135172,
+    "lean_bottom": 2.1285862882839033,
+    "knee_top": 167.8898866905911
+   }
+  },
+  {
+   "n": 8,
+   "start": 226,
+   "bottom": 235,
+   "end": 245,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_depth",
+     "measured": "knee bent to 133.6\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Squat is too shallow.",
+     "fix": "Sit lower until your thighs are at least parallel to the floor.",
+     "why": "Partial reps train less of your legs and glutes.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 133.61574418184534,
+    "lean_bottom": 0.6447248519340159,
+    "knee_top": 171.7747870780749
+   }
+  },
+  {
+   "n": 9,
+   "start": 257,
+   "bottom": 266,
+   "end": 274,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_depth",
+     "measured": "knee bent to 113.6\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Squat is too shallow.",
+     "fix": "Sit lower until your thighs are at least parallel to the floor.",
+     "why": "Partial reps train less of your legs and glutes.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 113.57850638901769,
+    "lean_bottom": 4.6721136248481825,
+    "knee_top": 171.7773824029402
+   }
+  },
+  {
+   "n": 10,
+   "start": 287,
+   "bottom": 296,
+   "end": 305,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_depth",
+     "measured": "knee bent to 130.8\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Squat is too shallow.",
+     "fix": "Sit lower until your thighs are at least parallel to the floor.",
+     "why": "Partial reps train less of your legs and glutes.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 130.80738805076328,
+    "lean_bottom": 4.786322308036763,
+    "knee_top": 171.989466894228
+   }
+  },
+  {
+   "n": 11,
+   "start": 318,
+   "bottom": 326,
+   "end": 336,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_depth",
+     "measured": "knee bent to 108.5\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Squat is too shallow.",
+     "fix": "Sit lower until your thighs are at least parallel to the floor.",
+     "why": "Partial reps train less of your legs and glutes.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 108.53754940889986,
+    "lean_bottom": 2.4729479643124437,
+    "knee_top": 169.75585130578898
+   }
+  },
+  {
+   "n": 12,
+   "start": 349,
+   "bottom": 358,
+   "end": 367,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_depth",
+     "measured": "knee bent to 126.4\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Squat is too shallow.",
+     "fix": "Sit lower until your thighs are at least parallel to the floor.",
+     "why": "Partial reps train less of your legs and glutes.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 126.37376129252456,
+    "lean_bottom": 4.6652858911648565,
+    "knee_top": 170.13513905424034
+   }
+  },
+  {
+   "n": 13,
+   "start": 379,
+   "bottom": 387,
+   "end": 398,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_depth",
+     "measured": "knee bent to 114.6\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Squat is too shallow.",
+     "fix": "Sit lower until your thighs are at least parallel to the floor.",
+     "why": "Partial reps train less of your legs and glutes.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 114.64034019634917,
+    "lean_bottom": 3.275255553197197,
+    "knee_top": 171.45389499575617
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 0,
+  "total_reps": 13,
+  "issue_counts": {
+   "squat_depth": 13
+  }
+ },
+ "mean_conf": 0.824876864124441,
+ "label": "bad",
+ "view_label": "diagonal",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/squat/bad/diagonal/subject_021_squat_bad_diagonal.mp4"
+}

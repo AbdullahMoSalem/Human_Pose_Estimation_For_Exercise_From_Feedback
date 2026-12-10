@@ -1,0 +1,13 @@
+,n,median_deg,mean_deg,within_5deg_%,within_10deg_%
+All val · Knee · before,3992.0,4.506,11.312,53.858,75.401
+All val · Knee · after,3992.0,4.335,10.843,54.885,76.904
+All val · Elbow · before,5694.0,6.049,13.629,43.08,66.228
+All val · Elbow · after,5694.0,5.451,12.934,46.979,67.773
+All val · Hip · before,4778.0,5.328,9.426,47.74,73.859
+All val · Hip · after,4778.0,4.941,9.124,50.419,74.948
+Gym · Knee · before,415.0,3.849,8.201,59.277,79.277
+Gym · Knee · after,415.0,3.78,8.17,60.241,80.0
+Gym · Elbow · before,500.0,5.079,11.986,49.2,73.6
+Gym · Elbow · after,500.0,4.623,10.801,54.2,76.2
+Gym · Hip · before,481.0,4.396,7.813,54.886,81.913
+Gym · Hip · after,481.0,4.083,7.689,56.549,82.744

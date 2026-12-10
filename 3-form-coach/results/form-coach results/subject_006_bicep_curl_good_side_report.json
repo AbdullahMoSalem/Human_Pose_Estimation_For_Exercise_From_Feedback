@@ -1,0 +1,193 @@
+{
+ "exercise": "curl",
+ "clip": "subject_006_bicep_curl_good_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.1567793426894864,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 9,
+   "bottom": 21,
+   "end": 37,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 52.32176192597431,
+    "elbow_max": 161.7606585860189,
+    "upper_arm_max": 19.4082596151801,
+    "torso_swing": 9.097828814548233
+   }
+  },
+  {
+   "n": 2,
+   "start": 59,
+   "bottom": 70,
+   "end": 97,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 55.635061244045524,
+    "elbow_max": 164.03339109203074,
+    "upper_arm_max": 16.46053299974273,
+    "torso_swing": 12.798248793801786
+   }
+  },
+  {
+   "n": 3,
+   "start": 106,
+   "bottom": 118,
+   "end": 144,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 54.447447188501734,
+    "elbow_max": 166.32149837753082,
+    "upper_arm_max": 17.90499416271012,
+    "torso_swing": 7.993399966650753
+   }
+  },
+  {
+   "n": 4,
+   "start": 154,
+   "bottom": 166,
+   "end": 183,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 58.308334345678624,
+    "elbow_max": 167.20076871713655,
+    "upper_arm_max": 16.02433004587496,
+    "torso_swing": 11.506288189033134
+   }
+  },
+  {
+   "n": 5,
+   "start": 203,
+   "bottom": 215,
+   "end": 231,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 54.90344151391963,
+    "elbow_max": 164.33835001448622,
+    "upper_arm_max": 14.84011558086047,
+    "torso_swing": 9.358146078151465
+   }
+  },
+  {
+   "n": 6,
+   "start": 253,
+   "bottom": 265,
+   "end": 287,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 63.7\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 63.694067478661964,
+    "elbow_max": 163.65572421519448,
+    "upper_arm_max": 14.671989045724702,
+    "torso_swing": 7.460678881585266
+   }
+  },
+  {
+   "n": 7,
+   "start": 303,
+   "bottom": 314,
+   "end": 343,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 65.1\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 65.08663445930438,
+    "elbow_max": 165.73736083040822,
+    "upper_arm_max": 14.7461977965314,
+    "torso_swing": 9.803164403533986
+   }
+  },
+  {
+   "n": 8,
+   "start": 352,
+   "bottom": 364,
+   "end": 378,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 58.83547385149354,
+    "elbow_max": 166.7031758948879,
+    "upper_arm_max": 16.317164399930416,
+    "torso_swing": 11.182740960239279
+   }
+  },
+  {
+   "n": 9,
+   "start": 402,
+   "bottom": 414,
+   "end": 425,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 59.55831442881406,
+    "elbow_max": 161.3911920296866,
+    "upper_arm_max": 18.049484750160776,
+    "torso_swing": 7.790892714207131
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 7,
+  "total_reps": 9,
+  "issue_counts": {
+   "curl_top": 2
+  }
+ },
+ "mean_conf": 0.8079612488216824,
+ "label": "good",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/bicep_curl/good/side/subject_006_bicep_curl_good_side.mp4"
+}

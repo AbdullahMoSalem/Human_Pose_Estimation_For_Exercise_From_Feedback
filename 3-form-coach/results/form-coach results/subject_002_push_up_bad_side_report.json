@@ -1,0 +1,510 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_002_push_up_bad_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.2496562792386665,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 6,
+   "bottom": 9,
+   "end": 12,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 147.1\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight body line",
+    "straight legs"
+   ],
+   "features": {
+    "elbow_min": 147.12468683339054,
+    "elbow_top": 179.17495200275735,
+    "body_line_min": NaN,
+    "knee_min": NaN
+   }
+  },
+  {
+   "n": 2,
+   "start": 13,
+   "bottom": 21,
+   "end": 44,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_sag",
+     "measured": "shoulder-hip-ankle angle 115.2\u00b0 (keep \u2265 160\u00b0), hips below the line",
+     "wrong": "Your hips are sagging.",
+     "fix": "Squeeze your glutes and brace your abs so your body forms one straight line.",
+     "why": "A sagging lower back arches the spine and strains the lower back.",
+     "severity": "fix"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 127.1\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 74.33556429233231,
+    "elbow_top": 178.8301899328402,
+    "body_line_min": 115.17700239749189,
+    "knee_min": 127.08835158270736
+   }
+  },
+  {
+   "n": 3,
+   "start": 50,
+   "bottom": 65,
+   "end": 80,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_sag",
+     "measured": "shoulder-hip-ankle angle 99.2\u00b0 (keep \u2265 160\u00b0), hips below the line",
+     "wrong": "Your hips are sagging.",
+     "fix": "Squeeze your glutes and brace your abs so your body forms one straight line.",
+     "why": "A sagging lower back arches the spine and strains the lower back.",
+     "severity": "fix"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 151.5\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 78.62768785666425,
+    "elbow_top": 169.54184696891622,
+    "body_line_min": 99.23237337764965,
+    "knee_min": 151.5408209478066
+   }
+  },
+  {
+   "n": 4,
+   "start": 93,
+   "bottom": 98,
+   "end": 100,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 5,
+   "start": 105,
+   "bottom": 113,
+   "end": 119,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 114.2\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight body line",
+    "straight legs"
+   ],
+   "features": {
+    "elbow_min": 114.18321792715749,
+    "elbow_top": 171.54017428850582,
+    "body_line_min": NaN,
+    "knee_min": NaN
+   }
+  },
+  {
+   "n": 6,
+   "start": 121,
+   "bottom": 125,
+   "end": 137,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 134.7\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight body line",
+    "straight legs"
+   ],
+   "features": {
+    "elbow_min": 134.7458239229114,
+    "elbow_top": 170.6232283662962,
+    "body_line_min": NaN,
+    "knee_min": NaN
+   }
+  },
+  {
+   "n": 7,
+   "start": 137,
+   "bottom": 140,
+   "end": 145,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 8,
+   "start": 145,
+   "bottom": 148,
+   "end": 151,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight body line",
+    "straight legs"
+   ],
+   "features": {
+    "elbow_min": 29.706812230592682,
+    "elbow_top": 168.39060735084777,
+    "body_line_min": NaN,
+    "knee_min": NaN
+   }
+  },
+  {
+   "n": 9,
+   "start": 157,
+   "bottom": 161,
+   "end": 169,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 10,
+   "start": 173,
+   "bottom": 177,
+   "end": 183,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 11,
+   "start": 187,
+   "bottom": 190,
+   "end": 192,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 12,
+   "start": 199,
+   "bottom": 208,
+   "end": 210,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 13,
+   "start": 218,
+   "bottom": 222,
+   "end": 229,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 14,
+   "start": 231,
+   "bottom": 234,
+   "end": 240,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 15,
+   "start": 240,
+   "bottom": 242,
+   "end": 244,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 16,
+   "start": 247,
+   "bottom": 249,
+   "end": 250,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 17,
+   "start": 253,
+   "bottom": 258,
+   "end": 261,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 18,
+   "start": 273,
+   "bottom": 274,
+   "end": 276,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 19,
+   "start": 289,
+   "bottom": 297,
+   "end": 302,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 20,
+   "start": 320,
+   "bottom": 327,
+   "end": 346,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 21,
+   "start": 348,
+   "bottom": 351,
+   "end": 356,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 22,
+   "start": 363,
+   "bottom": 366,
+   "end": 372,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 105.3\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight body line",
+    "straight legs"
+   ],
+   "features": {
+    "elbow_min": 105.27444032507547,
+    "elbow_top": 178.8802723304198,
+    "body_line_min": NaN,
+    "knee_min": NaN
+   }
+  },
+  {
+   "n": 23,
+   "start": 372,
+   "bottom": 374,
+   "end": 377,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 24,
+   "start": 396,
+   "bottom": 398,
+   "end": 401,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 147.4\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    },
+    {
+     "key": "hips_sag",
+     "measured": "shoulder-hip-ankle angle 127.9\u00b0 (keep \u2265 160\u00b0), hips below the line",
+     "wrong": "Your hips are sagging.",
+     "fix": "Squeeze your glutes and brace your abs so your body forms one straight line.",
+     "why": "A sagging lower back arches the spine and strains the lower back.",
+     "severity": "fix"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 135.4\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 147.40387529169007,
+    "elbow_top": 175.0145465398091,
+    "body_line_min": 127.91482167702405,
+    "knee_min": 135.40234773750709
+   }
+  },
+  {
+   "n": 25,
+   "start": 403,
+   "bottom": 406,
+   "end": 409,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 26,
+   "start": 411,
+   "bottom": 413,
+   "end": 415,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 27,
+   "start": 420,
+   "bottom": 421,
+   "end": 423,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 28,
+   "start": 434,
+   "bottom": 438,
+   "end": 442,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  }
+ ],
+ "summary": {
+  "good_reps": 1,
+  "total_reps": 28,
+  "issue_counts": {
+   "pushup_depth": 5,
+   "hips_sag": 3,
+   "pushup_knees": 3
+  }
+ },
+ "mean_conf": 0.5317349673559268,
+ "label": "bad",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/bad/side/subject_002_push_up_bad_side.mp4"
+}

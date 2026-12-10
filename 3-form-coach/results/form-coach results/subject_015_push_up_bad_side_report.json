@@ -1,0 +1,135 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_015_push_up_bad_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.24297810507497403,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 20,
+   "bottom": 35,
+   "end": 47,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 154.0\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 83.44797123588917,
+    "elbow_top": 173.28749853524405,
+    "body_line_min": 160.87097470643735,
+    "knee_min": 154.00918016231964
+   }
+  },
+  {
+   "n": 2,
+   "start": 60,
+   "bottom": 70,
+   "end": 84,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 105.9\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 105.87297982207458,
+    "elbow_top": 171.94395854319856,
+    "body_line_min": 164.3462976951096,
+    "knee_min": 155.0710826066827
+   }
+  },
+  {
+   "n": 3,
+   "start": 106,
+   "bottom": 119,
+   "end": 125,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 118.2\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 154.0\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 118.15591665323872,
+    "elbow_top": 171.10110147002263,
+    "body_line_min": 169.0463772346692,
+    "knee_min": 154.04045760663618
+   }
+  },
+  {
+   "n": 4,
+   "start": 146,
+   "bottom": 157,
+   "end": 164,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 154.5\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 74.94179581519269,
+    "elbow_top": 171.44793005524227,
+    "body_line_min": 168.1003044882892,
+    "knee_min": 154.4868882922078
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 0,
+  "total_reps": 4,
+  "issue_counts": {
+   "pushup_knees": 3,
+   "pushup_depth": 2
+  }
+ },
+ "mean_conf": 0.794603273345203,
+ "label": "bad",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/bad/side/subject_015_push_up_bad_side.mp4"
+}

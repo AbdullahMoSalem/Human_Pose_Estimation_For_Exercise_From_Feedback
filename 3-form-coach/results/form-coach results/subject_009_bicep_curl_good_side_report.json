@@ -1,0 +1,308 @@
+{
+ "exercise": "curl",
+ "clip": "subject_009_bicep_curl_good_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.0625605912435111,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 20,
+   "bottom": 32,
+   "end": 43,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 143.2\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 48.700541614520205,
+    "elbow_max": 143.2273096047578,
+    "upper_arm_max": 12.991927616577193,
+    "torso_swing": 5.226850275735883
+   }
+  },
+  {
+   "n": 2,
+   "start": 54,
+   "bottom": 65,
+   "end": 77,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 141.6\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 47.22968864727274,
+    "elbow_max": 141.55478195862065,
+    "upper_arm_max": 13.189365230706363,
+    "torso_swing": 5.8956734436355385
+   }
+  },
+  {
+   "n": 3,
+   "start": 90,
+   "bottom": 100,
+   "end": 113,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 144.2\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 52.059502128350566,
+    "elbow_max": 144.22412153755062,
+    "upper_arm_max": 11.97126828291156,
+    "torso_swing": 6.769781989093417
+   }
+  },
+  {
+   "n": 4,
+   "start": 129,
+   "bottom": 139,
+   "end": 152,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 143.4\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 53.3470895973936,
+    "elbow_max": 143.40566212325928,
+    "upper_arm_max": 11.879178143489034,
+    "torso_swing": 7.090262844005494
+   }
+  },
+  {
+   "n": 5,
+   "start": 168,
+   "bottom": 178,
+   "end": 197,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 146.0\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 48.76551206752068,
+    "elbow_max": 145.9812187468307,
+    "upper_arm_max": 11.59483508183405,
+    "torso_swing": 6.3220335114070245
+   }
+  },
+  {
+   "n": 6,
+   "start": 208,
+   "bottom": 218,
+   "end": 234,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 147.4\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 55.21400984852283,
+    "elbow_max": 147.3572859836947,
+    "upper_arm_max": 13.186340273678631,
+    "torso_swing": 8.090987520141645
+   }
+  },
+  {
+   "n": 7,
+   "start": 246,
+   "bottom": 257,
+   "end": 268,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 139.2\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 52.518149853764,
+    "elbow_max": 139.1573480498338,
+    "upper_arm_max": 11.272492135601077,
+    "torso_swing": 6.639215634173982
+   }
+  },
+  {
+   "n": 8,
+   "start": 287,
+   "bottom": 297,
+   "end": 309,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 132.5\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 54.56651227128178,
+    "elbow_max": 132.45284051443704,
+    "upper_arm_max": 13.704446935795085,
+    "torso_swing": 6.368433811543403
+   }
+  },
+  {
+   "n": 9,
+   "start": 329,
+   "bottom": 339,
+   "end": 355,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 131.2\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 51.927834498396884,
+    "elbow_max": 131.20147651646764,
+    "upper_arm_max": 12.14789718098422,
+    "torso_swing": 7.568597895351942
+   }
+  },
+  {
+   "n": 10,
+   "start": 373,
+   "bottom": 382,
+   "end": 394,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 134.8\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 51.90046440693575,
+    "elbow_max": 134.75490472912173,
+    "upper_arm_max": 13.086426758870713,
+    "torso_swing": 5.148531903893154
+   }
+  },
+  {
+   "n": 11,
+   "start": 416,
+   "bottom": 425,
+   "end": 436,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "curl_bottom",
+     "measured": "elbow only opens to 133.6\u00b0 (target \u2265 150\u00b0)",
+     "wrong": "Not lowering the weight fully.",
+     "fix": "Lower under control until your arms are almost straight.",
+     "why": "Skipping the bottom half leaves out the stretched, hardest part of the lift.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 53.64569862632378,
+    "elbow_max": 133.55853687004938,
+    "upper_arm_max": 13.003135207676905,
+    "torso_swing": 4.304638801984243
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 11,
+  "total_reps": 11,
+  "issue_counts": {
+   "curl_bottom": 11
+  }
+ },
+ "mean_conf": 0.7805998749203152,
+ "label": "good",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/bicep_curl/good/side/subject_009_bicep_curl_good_side.mp4"
+}

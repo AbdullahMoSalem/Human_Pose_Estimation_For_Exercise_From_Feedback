@@ -1,0 +1,57 @@
+{
+ "squat": {
+  "share": 0.2,
+  "limits": {
+   "depth": {
+    "published": 100,
+    "learned": 91.2,
+    "direction": "fail if above"
+   },
+   "lean": {
+    "published": 50,
+    "learned": 50.0,
+    "direction": "fail if above"
+   }
+  }
+ },
+ "pushup": {
+  "share": 0.67,
+  "limits": {
+   "depth": {
+    "published": 100,
+    "learned": 109.2,
+    "direction": "fail if above"
+   },
+   "body line": {
+    "published": 160,
+    "learned": 160.0,
+    "direction": "fail if below"
+   },
+   "straight legs": {
+    "published": 155,
+    "learned": 157.5,
+    "direction": "fail if below"
+   }
+  }
+ },
+ "curl": {
+  "share": 0.25,
+  "limits": {
+   "full curl": {
+    "published": 60,
+    "learned": 60.0,
+    "direction": "fail if above"
+   },
+   "elbows at sides": {
+    "published": 40,
+    "learned": 40.0,
+    "direction": "fail if above"
+   },
+   "no swing": {
+    "published": 15,
+    "learned": 12.8,
+    "direction": "fail if above"
+   }
+  }
+ }
+}

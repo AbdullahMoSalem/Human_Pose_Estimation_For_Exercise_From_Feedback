@@ -1,0 +1,65 @@
+{
+ "exercise": "curl",
+ "clip": "subject_004_bicep_curl_bad_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.0765139364838101,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 221,
+   "bottom": 243,
+   "end": 262,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 42.38718561029589,
+    "elbow_max": 157.3524933194425,
+    "upper_arm_max": 28.401764807037992,
+    "torso_swing": 12.360201838419881
+   }
+  },
+  {
+   "n": 2,
+   "start": 323,
+   "bottom": 351,
+   "end": 378,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "body_swing",
+     "measured": "torso swings 15.4\u00b0 during the rep (max 15\u00b0)",
+     "wrong": "You are swinging your body.",
+     "fix": "Stand still with a braced core; use a lighter weight if you need momentum.",
+     "why": "Using momentum strains the lower back and takes work off the biceps.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 29.85742919267951,
+    "elbow_max": 155.35295959114094,
+    "upper_arm_max": 28.235871990834326,
+    "torso_swing": 15.403355151424282
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 1,
+  "total_reps": 2,
+  "issue_counts": {
+   "body_swing": 1
+  }
+ },
+ "mean_conf": 0.7995053657392661,
+ "label": "bad",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/bicep_curl/bad/side/subject_004_bicep_curl_bad_side.mp4"
+}

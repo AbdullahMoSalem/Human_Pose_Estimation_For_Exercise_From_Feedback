@@ -1,0 +1,133 @@
+{
+ "exercise": "curl",
+ "clip": "subject_018_bicep_curl_bad_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.10837174493907521,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 29,
+   "bottom": 42,
+   "end": 56,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 29.845270250477924,
+    "elbow_max": 171.19299863220758,
+    "upper_arm_max": 8.916285163482524,
+    "torso_swing": 9.358376045858
+   }
+  },
+  {
+   "n": 2,
+   "start": 83,
+   "bottom": 94,
+   "end": 108,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 38.22899958072344,
+    "elbow_max": 167.50403776269837,
+    "upper_arm_max": 9.449842062632994,
+    "torso_swing": 11.183638757997295
+   }
+  },
+  {
+   "n": 3,
+   "start": 135,
+   "bottom": 146,
+   "end": 160,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "body_swing",
+     "measured": "torso swings 15.8\u00b0 during the rep (max 15\u00b0)",
+     "wrong": "You are swinging your body.",
+     "fix": "Stand still with a braced core; use a lighter weight if you need momentum.",
+     "why": "Using momentum strains the lower back and takes work off the biceps.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 38.27662362841236,
+    "elbow_max": 163.43512083969458,
+    "upper_arm_max": 13.19342443881668,
+    "torso_swing": 15.827790492163194
+   }
+  },
+  {
+   "n": 4,
+   "start": 186,
+   "bottom": 195,
+   "end": 209,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 42.53840511108664,
+    "elbow_max": 165.82127275779752,
+    "upper_arm_max": 10.335726783840379,
+    "torso_swing": 12.935291279423303
+   }
+  },
+  {
+   "n": 5,
+   "start": 238,
+   "bottom": 250,
+   "end": 261,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 38.62350996750279,
+    "elbow_max": 167.65551652461843,
+    "upper_arm_max": 7.208539304356257,
+    "torso_swing": 6.733701740043916
+   }
+  },
+  {
+   "n": 6,
+   "start": 290,
+   "bottom": 303,
+   "end": 314,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 43.87839017805445,
+    "elbow_max": 162.8953224532864,
+    "upper_arm_max": 9.347955704416973,
+    "torso_swing": 12.675831997542183
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 5,
+  "total_reps": 6,
+  "issue_counts": {
+   "body_swing": 1
+  }
+ },
+ "mean_conf": 0.7385632571139011,
+ "label": "bad",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/bicep_curl/bad/side/subject_018_bicep_curl_bad_side.mp4"
+}

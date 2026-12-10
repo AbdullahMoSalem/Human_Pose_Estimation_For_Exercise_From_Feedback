@@ -1,0 +1,273 @@
+{
+ "exercise": "squat",
+ "clip": "subject_007_squat_bad_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.11181403258732905,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 49,
+   "bottom": 61,
+   "end": 70,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "forward lean"
+   ],
+   "features": {
+    "knee_min": 70.07854285368332,
+    "lean_bottom": NaN,
+    "knee_top": 174.17957964087793
+   }
+  },
+  {
+   "n": 2,
+   "start": 75,
+   "bottom": 86,
+   "end": 95,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "forward lean"
+   ],
+   "features": {
+    "knee_min": 62.34001926395098,
+    "lean_bottom": NaN,
+    "knee_top": 172.75582341668107
+   }
+  },
+  {
+   "n": 3,
+   "start": 101,
+   "bottom": 112,
+   "end": 144,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 4,
+   "start": 148,
+   "bottom": 158,
+   "end": 169,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "forward lean"
+   ],
+   "features": {
+    "knee_min": 67.22500948303014,
+    "lean_bottom": NaN,
+    "knee_top": 179.89797574144086
+   }
+  },
+  {
+   "n": 5,
+   "start": 176,
+   "bottom": 188,
+   "end": 198,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "forward lean"
+   ],
+   "features": {
+    "knee_min": 56.03010576623497,
+    "lean_bottom": NaN,
+    "knee_top": 171.2769784612595
+   }
+  },
+  {
+   "n": 6,
+   "start": 204,
+   "bottom": 214,
+   "end": 225,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "forward lean"
+   ],
+   "features": {
+    "knee_min": 92.072369762625,
+    "lean_bottom": NaN,
+    "knee_top": 176.80585349667228
+   }
+  },
+  {
+   "n": 7,
+   "start": 231,
+   "bottom": 241,
+   "end": 252,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 52.6\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 73.53430080108272,
+    "lean_bottom": 52.61410641744395,
+    "knee_top": 174.83260289819364
+   }
+  },
+  {
+   "n": 8,
+   "start": 258,
+   "bottom": 270,
+   "end": 280,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 9,
+   "start": 286,
+   "bottom": 297,
+   "end": 307,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "forward lean"
+   ],
+   "features": {
+    "knee_min": 68.876699626243,
+    "lean_bottom": NaN,
+    "knee_top": 178.4812939280529
+   }
+  },
+  {
+   "n": 10,
+   "start": 311,
+   "bottom": 323,
+   "end": 332,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 11,
+   "start": 339,
+   "bottom": 348,
+   "end": 359,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 12,
+   "start": 366,
+   "bottom": 377,
+   "end": 388,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "forward lean"
+   ],
+   "features": {
+    "knee_min": 62.908591193613184,
+    "lean_bottom": NaN,
+    "knee_top": 172.55375518026466
+   }
+  },
+  {
+   "n": 13,
+   "start": 395,
+   "bottom": 406,
+   "end": 412,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 14,
+   "start": 412,
+   "bottom": 414,
+   "end": 416,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_depth",
+     "measured": "knee bent to 134.1\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Squat is too shallow.",
+     "fix": "Sit lower until your thighs are at least parallel to the floor.",
+     "why": "Partial reps train less of your legs and glutes.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "forward lean"
+   ],
+   "features": {
+    "knee_min": 134.06504486220155,
+    "lean_bottom": NaN,
+    "knee_top": 169.64288901563407
+   }
+  },
+  {
+   "n": 15,
+   "start": 422,
+   "bottom": 431,
+   "end": 444,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  }
+ ],
+ "summary": {
+  "good_reps": 7,
+  "total_reps": 15,
+  "issue_counts": {
+   "squat_lean": 1,
+   "squat_depth": 1
+  }
+ },
+ "mean_conf": 0.4833602527404825,
+ "label": "bad",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/squat/bad/side/subject_007_squat_bad_side.mp4"
+}

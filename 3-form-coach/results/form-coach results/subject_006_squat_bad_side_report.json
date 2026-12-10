@@ -1,0 +1,339 @@
+{
+ "exercise": "squat",
+ "clip": "subject_006_squat_bad_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.11167375416391317,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 13,
+   "bottom": 25,
+   "end": 35,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 71.25387228891238,
+    "lean_bottom": 44.8766773735115,
+    "knee_top": 160.33522491291933
+   }
+  },
+  {
+   "n": 2,
+   "start": 40,
+   "bottom": 51,
+   "end": 61,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 159.0\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 74.65880469179432,
+    "lean_bottom": 35.404981021051874,
+    "knee_top": 158.98393075558837
+   }
+  },
+  {
+   "n": 3,
+   "start": 65,
+   "bottom": 76,
+   "end": 87,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 158.3\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 68.14659057649521,
+    "lean_bottom": 44.104170319602794,
+    "knee_top": 158.34803736043176
+   }
+  },
+  {
+   "n": 4,
+   "start": 90,
+   "bottom": 101,
+   "end": 111,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 157.8\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 69.83089538662563,
+    "lean_bottom": 46.67068306533374,
+    "knee_top": 157.8394117883566
+   }
+  },
+  {
+   "n": 5,
+   "start": 115,
+   "bottom": 126,
+   "end": 136,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 154.3\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 70.40986858045598,
+    "lean_bottom": 35.10859642692383,
+    "knee_top": 154.31626591874834
+   }
+  },
+  {
+   "n": 6,
+   "start": 141,
+   "bottom": 152,
+   "end": 163,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 158.6\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 68.35625158190021,
+    "lean_bottom": 44.36397559307833,
+    "knee_top": 158.6260707231036
+   }
+  },
+  {
+   "n": 7,
+   "start": 166,
+   "bottom": 177,
+   "end": 187,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 77.46206285028474,
+    "lean_bottom": 42.77504407718083,
+    "knee_top": 160.4769612585813
+   }
+  },
+  {
+   "n": 8,
+   "start": 191,
+   "bottom": 203,
+   "end": 213,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 52.57904896711675,
+    "lean_bottom": 28.037891721817967,
+    "knee_top": 164.53429227813956
+   }
+  },
+  {
+   "n": 9,
+   "start": 217,
+   "bottom": 227,
+   "end": 238,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 57.71767042344037,
+    "lean_bottom": 30.7611339712353,
+    "knee_top": 161.8252273231055
+   }
+  },
+  {
+   "n": 10,
+   "start": 242,
+   "bottom": 254,
+   "end": 264,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 59.09996179835261,
+    "lean_bottom": 31.70055593837296,
+    "knee_top": 165.7159722518791
+   }
+  },
+  {
+   "n": 11,
+   "start": 269,
+   "bottom": 280,
+   "end": 290,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 56.51939362860354,
+    "lean_bottom": 26.642654773743352,
+    "knee_top": 160.9492517451027
+   }
+  },
+  {
+   "n": 12,
+   "start": 295,
+   "bottom": 306,
+   "end": 316,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 60.57993186797745,
+    "lean_bottom": 29.08681311293159,
+    "knee_top": 162.57606589260752
+   }
+  },
+  {
+   "n": 13,
+   "start": 321,
+   "bottom": 332,
+   "end": 342,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 56.150504483808476,
+    "lean_bottom": 26.578250020601676,
+    "knee_top": 164.94278425502708
+   }
+  },
+  {
+   "n": 14,
+   "start": 347,
+   "bottom": 359,
+   "end": 370,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 56.17263600174577,
+    "lean_bottom": 31.065842705951855,
+    "knee_top": 166.6394750976304
+   }
+  },
+  {
+   "n": 15,
+   "start": 375,
+   "bottom": 387,
+   "end": 398,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 58.50407253042765,
+    "lean_bottom": 30.39367785507631,
+    "knee_top": 166.87975223290945
+   }
+  },
+  {
+   "n": 16,
+   "start": 404,
+   "bottom": 414,
+   "end": 425,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 56.03385068264008,
+    "lean_bottom": 30.570046387419275,
+    "knee_top": 164.97514710212883
+   }
+  },
+  {
+   "n": 17,
+   "start": 431,
+   "bottom": 442,
+   "end": 448,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 56.76579477289631,
+    "lean_bottom": 29.083687817038122,
+    "knee_top": 166.0591470978359
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 17,
+  "total_reps": 17,
+  "issue_counts": {
+   "squat_lockout": 5
+  }
+ },
+ "mean_conf": 0.7244437099993228,
+ "label": "bad",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/squat/bad/side/subject_006_squat_bad_side.mp4"
+}

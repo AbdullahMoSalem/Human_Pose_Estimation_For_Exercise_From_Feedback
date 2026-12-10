@@ -1,0 +1,230 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_006_push_up_bad_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.17163821560603787,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 21,
+   "bottom": 32,
+   "end": 44,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_pike",
+     "measured": "shoulder-hip-ankle angle 123.9\u00b0 (keep \u2265 160\u00b0), hips above the line",
+     "wrong": "Your hips are piked up.",
+     "fix": "Lower your hips into a straight line from shoulders to ankles.",
+     "why": "Piking takes the work off your chest and core.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 97.6493931685594,
+    "elbow_top": 165.89700574272638,
+    "body_line_min": 123.89922752039536,
+    "knee_min": 166.49184379573921
+   }
+  },
+  {
+   "n": 2,
+   "start": 49,
+   "bottom": 65,
+   "end": 76,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_pike",
+     "measured": "shoulder-hip-ankle angle 133.6\u00b0 (keep \u2265 160\u00b0), hips above the line",
+     "wrong": "Your hips are piked up.",
+     "fix": "Lower your hips into a straight line from shoulders to ankles.",
+     "why": "Piking takes the work off your chest and core.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 93.8919155397754,
+    "elbow_top": 165.12873300429536,
+    "body_line_min": 133.6228272013092,
+    "knee_min": 161.89629263004448
+   }
+  },
+  {
+   "n": 3,
+   "start": 80,
+   "bottom": 94,
+   "end": 103,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_pike",
+     "measured": "shoulder-hip-ankle angle 142.4\u00b0 (keep \u2265 160\u00b0), hips above the line",
+     "wrong": "Your hips are piked up.",
+     "fix": "Lower your hips into a straight line from shoulders to ankles.",
+     "why": "Piking takes the work off your chest and core.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 86.63175199249244,
+    "elbow_top": 167.75545345838398,
+    "body_line_min": 142.37947946493446,
+    "knee_min": 161.1512686830247
+   }
+  },
+  {
+   "n": 4,
+   "start": 107,
+   "bottom": 118,
+   "end": 133,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_pike",
+     "measured": "shoulder-hip-ankle angle 141.1\u00b0 (keep \u2265 160\u00b0), hips above the line",
+     "wrong": "Your hips are piked up.",
+     "fix": "Lower your hips into a straight line from shoulders to ankles.",
+     "why": "Piking takes the work off your chest and core.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 83.20753572438947,
+    "elbow_top": 161.40772492847444,
+    "body_line_min": 141.1375849798695,
+    "knee_min": 161.61323820045072
+   }
+  },
+  {
+   "n": 5,
+   "start": 137,
+   "bottom": 148,
+   "end": 165,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_pike",
+     "measured": "shoulder-hip-ankle angle 137.3\u00b0 (keep \u2265 160\u00b0), hips above the line",
+     "wrong": "Your hips are piked up.",
+     "fix": "Lower your hips into a straight line from shoulders to ankles.",
+     "why": "Piking takes the work off your chest and core.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 89.01112772905628,
+    "elbow_top": 157.15150864275063,
+    "body_line_min": 137.30383248660073,
+    "knee_min": 164.03941277335716
+   }
+  },
+  {
+   "n": 6,
+   "start": 169,
+   "bottom": 181,
+   "end": 194,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_pike",
+     "measured": "shoulder-hip-ankle angle 142.5\u00b0 (keep \u2265 160\u00b0), hips above the line",
+     "wrong": "Your hips are piked up.",
+     "fix": "Lower your hips into a straight line from shoulders to ankles.",
+     "why": "Piking takes the work off your chest and core.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 89.99152093544285,
+    "elbow_top": 159.27868876525562,
+    "body_line_min": 142.5452988910574,
+    "knee_min": 162.89121582857882
+   }
+  },
+  {
+   "n": 7,
+   "start": 198,
+   "bottom": 211,
+   "end": 222,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_pike",
+     "measured": "shoulder-hip-ankle angle 145.8\u00b0 (keep \u2265 160\u00b0), hips above the line",
+     "wrong": "Your hips are piked up.",
+     "fix": "Lower your hips into a straight line from shoulders to ankles.",
+     "why": "Piking takes the work off your chest and core.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 86.37375273715521,
+    "elbow_top": 161.43871456725867,
+    "body_line_min": 145.75770403034085,
+    "knee_min": 160.258264493447
+   }
+  },
+  {
+   "n": 8,
+   "start": 226,
+   "bottom": 236,
+   "end": 255,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_pike",
+     "measured": "shoulder-hip-ankle angle 145.5\u00b0 (keep \u2265 160\u00b0), hips above the line",
+     "wrong": "Your hips are piked up.",
+     "fix": "Lower your hips into a straight line from shoulders to ankles.",
+     "why": "Piking takes the work off your chest and core.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 90.243152271439,
+    "elbow_top": 158.7826102836261,
+    "body_line_min": 145.4515862928909,
+    "knee_min": 160.62691261011466
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 0,
+  "total_reps": 8,
+  "issue_counts": {
+   "hips_pike": 8
+  }
+ },
+ "mean_conf": 0.7817046747488134,
+ "label": "bad",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/bad/side/subject_006_push_up_bad_side.mp4"
+}

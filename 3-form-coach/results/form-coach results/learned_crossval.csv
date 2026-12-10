@@ -1,0 +1,17 @@
+exercise,version,clips,accuracy_pct,balanced_acc_pct,bad_caught_pct,good_passed_pct
+Squat,"1 published, any rep",50,56.0,56.0,48.0,64.0
+Squat,"2 published, learned share",50,60.0,60.0,40.0,80.0
+Squat,3 learned limits + share,50,50.0,50.0,48.0,52.0
+Squat,4 logistic regression,50,62.0,62.0,44.0,80.0
+Push-up,"1 published, any rep",43,55.8,58.7,100.0,17.4
+Push-up,"2 published, learned share",43,74.4,75.1,85.0,65.2
+Push-up,3 learned limits + share,43,83.7,83.8,85.0,82.6
+Push-up,4 logistic regression,43,72.1,71.6,65.0,78.3
+Bicep curl,"1 published, any rep",49,63.3,62.7,88.0,37.5
+Bicep curl,"2 published, learned share",49,67.3,67.4,64.0,70.8
+Bicep curl,3 learned limits + share,49,65.3,65.3,64.0,66.7
+Bicep curl,4 logistic regression,49,65.3,65.3,68.0,62.5
+All,"1 published, any rep",142,58.5,58.7,77.1,40.3
+All,"2 published, learned share",142,66.9,66.8,61.4,72.2
+All,3 learned limits + share,142,65.5,65.5,64.3,66.7
+All,4 logistic regression,142,66.2,66.1,58.6,73.6

@@ -1,0 +1,57 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_021_push_up_bad_diagonal",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "diagonal",
+ "view_ratio": 0.5262925895668511,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 0,
+   "bottom": 176,
+   "end": 202,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 149.5\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 147.4\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": true,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 86.18220348792504,
+    "elbow_top": 149.54085914921797,
+    "body_line_min": 162.01268565231888,
+    "knee_min": 147.41864971466302
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 0,
+  "total_reps": 1,
+  "issue_counts": {
+   "pushup_top": 1,
+   "pushup_knees": 1
+  }
+ },
+ "mean_conf": 0.5796229539833633,
+ "label": "bad",
+ "view_label": "diagonal",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/bad/diagonal/subject_021_push_up_bad_diagonal.mp4"
+}

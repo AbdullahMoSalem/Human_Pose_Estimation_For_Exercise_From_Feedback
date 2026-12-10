@@ -1,0 +1,438 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_021_push_up_good_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.07176452845569252,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 5,
+   "bottom": 11,
+   "end": 18,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 152.5\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 82.79049171572338,
+    "elbow_top": 152.45849179843083,
+    "body_line_min": 168.0853150370482,
+    "knee_min": 163.43923805943516
+   }
+  },
+  {
+   "n": 2,
+   "start": 20,
+   "bottom": 26,
+   "end": 32,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 149.2\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 82.73648621314543,
+    "elbow_top": 149.1567388976449,
+    "body_line_min": 169.40396117299505,
+    "knee_min": 163.46935536105943
+   }
+  },
+  {
+   "n": 3,
+   "start": 34,
+   "bottom": 40,
+   "end": 45,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 146.1\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 99.28019508609509,
+    "elbow_top": 146.13934237231337,
+    "body_line_min": 169.27672172674392,
+    "knee_min": 164.2740291291827
+   }
+  },
+  {
+   "n": 4,
+   "start": 47,
+   "bottom": 53,
+   "end": 58,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 149.0\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 90.38685342929917,
+    "elbow_top": 148.9841909225089,
+    "body_line_min": 168.05900540162995,
+    "knee_min": 164.1955109176854
+   }
+  },
+  {
+   "n": 5,
+   "start": 62,
+   "bottom": 66,
+   "end": 72,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 146.6\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 75.32953366814728,
+    "elbow_top": 146.62387505403345,
+    "body_line_min": 170.5553159518026,
+    "knee_min": 161.42719982333801
+   }
+  },
+  {
+   "n": 6,
+   "start": 74,
+   "bottom": 80,
+   "end": 85,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 145.8\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 92.46472934322846,
+    "elbow_top": 145.83037946006482,
+    "body_line_min": 167.78164558785247,
+    "knee_min": 164.0723053436351
+   }
+  },
+  {
+   "n": 7,
+   "start": 87,
+   "bottom": 92,
+   "end": 98,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 146.7\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 91.21652310354958,
+    "elbow_top": 146.6880958727963,
+    "body_line_min": 168.22158080074811,
+    "knee_min": 163.0954382640875
+   }
+  },
+  {
+   "n": 8,
+   "start": 100,
+   "bottom": 105,
+   "end": 110,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 148.1\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 86.85446062615574,
+    "elbow_top": 148.11466354590655,
+    "body_line_min": 168.0035474086958,
+    "knee_min": 164.83401450315856
+   }
+  },
+  {
+   "n": 9,
+   "start": 113,
+   "bottom": 118,
+   "end": 123,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 100.6\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    },
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 145.0\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 100.55330298223197,
+    "elbow_top": 144.97608042048395,
+    "body_line_min": 166.99797771364635,
+    "knee_min": 163.03617208028888
+   }
+  },
+  {
+   "n": 10,
+   "start": 126,
+   "bottom": 130,
+   "end": 136,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 149.7\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 90.98612717436136,
+    "elbow_top": 149.71899798315553,
+    "body_line_min": 164.22363707789853,
+    "knee_min": 162.77502322937744
+   }
+  },
+  {
+   "n": 11,
+   "start": 138,
+   "bottom": 143,
+   "end": 148,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 148.4\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 94.23138829436559,
+    "elbow_top": 148.36372584622157,
+    "body_line_min": 164.98014843186297,
+    "knee_min": 164.00250331681536
+   }
+  },
+  {
+   "n": 12,
+   "start": 151,
+   "bottom": 156,
+   "end": 161,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 145.0\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 91.04613832124406,
+    "elbow_top": 145.00586006708852,
+    "body_line_min": 168.98563039749084,
+    "knee_min": 164.03634405603202
+   }
+  },
+  {
+   "n": 13,
+   "start": 164,
+   "bottom": 168,
+   "end": 174,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 145.8\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 92.85744810576274,
+    "elbow_top": 145.7530472724823,
+    "body_line_min": 167.31194364234207,
+    "knee_min": 163.81744089567528
+   }
+  },
+  {
+   "n": 14,
+   "start": 177,
+   "bottom": 181,
+   "end": 186,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 142.1\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 82.57614916814393,
+    "elbow_top": 142.13192892817503,
+    "body_line_min": 166.46126485504698,
+    "knee_min": 163.53183958694328
+   }
+  },
+  {
+   "n": 15,
+   "start": 189,
+   "bottom": 194,
+   "end": 200,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "pushup_top",
+     "measured": "elbow only reaches 151.3\u00b0 at the top (target \u2265 155\u00b0)",
+     "wrong": "Not pushing all the way up.",
+     "fix": "Press until your arms are straight at the top of every rep.",
+     "why": "Partial range of motion.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 87.12971826696386,
+    "elbow_top": 151.2608995709763,
+    "body_line_min": 165.96983825816716,
+    "knee_min": 163.7491622929892
+   }
+  },
+  {
+   "n": 16,
+   "start": 202,
+   "bottom": 207,
+   "end": 214,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 82.72953814590502,
+    "elbow_top": 159.1405280228521,
+    "body_line_min": 165.77794967772172,
+    "knee_min": 165.5495201309813
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 15,
+  "total_reps": 16,
+  "issue_counts": {
+   "pushup_top": 15,
+   "pushup_depth": 1
+  }
+ },
+ "mean_conf": 0.7724539021683203,
+ "label": "good",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/good/side/subject_021_push_up_good_side.mp4"
+}

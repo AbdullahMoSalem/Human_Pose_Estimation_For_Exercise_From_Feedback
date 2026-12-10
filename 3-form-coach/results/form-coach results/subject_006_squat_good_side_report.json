@@ -1,0 +1,344 @@
+{
+ "exercise": "squat",
+ "clip": "subject_006_squat_good_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.11440147605495013,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 8,
+   "bottom": 24,
+   "end": 33,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 158.0\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 79.67372772337409,
+    "lean_bottom": 41.827284712328,
+    "knee_top": 158.00415430734225
+   }
+  },
+  {
+   "n": 2,
+   "start": 37,
+   "bottom": 48,
+   "end": 57,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 147.0\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 77.01752860754858,
+    "lean_bottom": 32.7006246404268,
+    "knee_top": 147.02621507394372
+   }
+  },
+  {
+   "n": 3,
+   "start": 61,
+   "bottom": 72,
+   "end": 82,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 152.3\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 79.09953303866776,
+    "lean_bottom": 33.72212779384033,
+    "knee_top": 152.29919632753163
+   }
+  },
+  {
+   "n": 4,
+   "start": 86,
+   "bottom": 96,
+   "end": 106,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 152.6\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 84.88731878970266,
+    "lean_bottom": 36.049510758226,
+    "knee_top": 152.56809729901445
+   }
+  },
+  {
+   "n": 5,
+   "start": 110,
+   "bottom": 121,
+   "end": 131,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 153.9\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 81.4794276409583,
+    "lean_bottom": 36.305059753626125,
+    "knee_top": 153.87515152516048
+   }
+  },
+  {
+   "n": 6,
+   "start": 135,
+   "bottom": 147,
+   "end": 156,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 153.6\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 90.25269725980961,
+    "lean_bottom": 43.39128803102619,
+    "knee_top": 153.62189244660152
+   }
+  },
+  {
+   "n": 7,
+   "start": 160,
+   "bottom": 169,
+   "end": 180,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 85.10269592963489,
+    "lean_bottom": 48.91343458584984,
+    "knee_top": 169.6483407215093
+   }
+  },
+  {
+   "n": 8,
+   "start": 185,
+   "bottom": 196,
+   "end": 206,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 80.96756141298083,
+    "lean_bottom": 41.45788334813887,
+    "knee_top": 169.62649901812665
+   }
+  },
+  {
+   "n": 9,
+   "start": 210,
+   "bottom": 220,
+   "end": 231,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 87.49610904733551,
+    "lean_bottom": 39.0507866383838,
+    "knee_top": 165.44339147298973
+   }
+  },
+  {
+   "n": 10,
+   "start": 235,
+   "bottom": 245,
+   "end": 254,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 83.63991288742126,
+    "lean_bottom": 41.78044247404282,
+    "knee_top": 163.7048400294738
+   }
+  },
+  {
+   "n": 11,
+   "start": 259,
+   "bottom": 269,
+   "end": 279,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 80.32593270164966,
+    "lean_bottom": 35.19622856696194,
+    "knee_top": 170.6031515007419
+   }
+  },
+  {
+   "n": 12,
+   "start": 284,
+   "bottom": 295,
+   "end": 304,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 81.34844504564849,
+    "lean_bottom": 36.67528295408125,
+    "knee_top": 173.87647169536262
+   }
+  },
+  {
+   "n": 13,
+   "start": 309,
+   "bottom": 320,
+   "end": 329,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 85.72394858982491,
+    "lean_bottom": 36.5487446677403,
+    "knee_top": 168.1851727208598
+   }
+  },
+  {
+   "n": 14,
+   "start": 333,
+   "bottom": 344,
+   "end": 354,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 89.0798947552142,
+    "lean_bottom": 43.25984069368552,
+    "knee_top": 170.57782291349614
+   }
+  },
+  {
+   "n": 15,
+   "start": 358,
+   "bottom": 367,
+   "end": 379,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 16,
+   "start": 384,
+   "bottom": 397,
+   "end": 405,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 93.95085690794534,
+    "lean_bottom": 43.24236280374916,
+    "knee_top": 173.9733193616437
+   }
+  },
+  {
+   "n": 17,
+   "start": 410,
+   "bottom": 421,
+   "end": 432,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 80.05055080997639,
+    "lean_bottom": 42.51781587092605,
+    "knee_top": 176.21303641974225
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 16,
+  "total_reps": 17,
+  "issue_counts": {
+   "squat_lockout": 6
+  }
+ },
+ "mean_conf": 0.6693588631351789,
+ "label": "good",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/squat/good/side/subject_006_squat_good_side.mp4"
+}

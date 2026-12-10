@@ -1,0 +1,14 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_016_push_up_bad_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "view": "side",
+ "view_ratio": 0.27687202995090715,
+ "fps": 15.0,
+ "reps": [],
+ "summary": "no reps detected",
+ "mean_conf": 0.7111202510786645,
+ "label": "bad",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/bad/side/subject_016_push_up_bad_side.mp4"
+}

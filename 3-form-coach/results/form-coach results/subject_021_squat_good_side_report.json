@@ -1,0 +1,36 @@
+{
+ "exercise": "squat",
+ "clip": "subject_021_squat_good_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.07901650034910067,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 0,
+   "bottom": 0,
+   "end": 180,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": true,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 59.53091602130259,
+    "lean_bottom": 16.706838182490543,
+    "knee_top": 179.69073817521902
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 1,
+  "total_reps": 1,
+  "issue_counts": {}
+ },
+ "mean_conf": 0.8070432863182785,
+ "label": "good",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/squat/good/side/subject_021_squat_good_side.mp4"
+}

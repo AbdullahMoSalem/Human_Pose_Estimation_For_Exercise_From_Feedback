@@ -1,0 +1,57 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_021_push_up_bad_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.12834852743520594,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 0,
+   "bottom": 126,
+   "end": 230,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 102.4\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    },
+    {
+     "key": "hips_pike",
+     "measured": "shoulder-hip-ankle angle 130.9\u00b0 (keep \u2265 160\u00b0), hips above the line",
+     "wrong": "Your hips are piked up.",
+     "fix": "Lower your hips into a straight line from shoulders to ankles.",
+     "why": "Piking takes the work off your chest and core.",
+     "severity": "fix"
+    }
+   ],
+   "partial": true,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 102.44669092821226,
+    "elbow_top": 162.79587233711445,
+    "body_line_min": 130.91461035194828,
+    "knee_min": 158.22927503934187
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 0,
+  "total_reps": 1,
+  "issue_counts": {
+   "pushup_depth": 1,
+   "hips_pike": 1
+  }
+ },
+ "mean_conf": 0.7597882775710775,
+ "label": "bad",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/bad/side/subject_021_push_up_bad_side.mp4"
+}

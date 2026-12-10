@@ -1,0 +1,219 @@
+{
+ "exercise": "squat",
+ "clip": "subject_001_squat_bad_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.1664035063403137,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 17,
+   "bottom": 28,
+   "end": 40,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 2,
+   "start": 45,
+   "bottom": 59,
+   "end": 69,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 3,
+   "start": 76,
+   "bottom": 84,
+   "end": 100,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 4,
+   "start": 137,
+   "bottom": 149,
+   "end": 161,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 5,
+   "start": 170,
+   "bottom": 182,
+   "end": 193,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 6,
+   "start": 200,
+   "bottom": 212,
+   "end": 224,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 7,
+   "start": 232,
+   "bottom": 237,
+   "end": 238,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 8,
+   "start": 238,
+   "bottom": 246,
+   "end": 257,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 53.96407205574031,
+    "lean_bottom": 35.45321090328861,
+    "knee_top": 165.303806415631
+   }
+  },
+  {
+   "n": 9,
+   "start": 263,
+   "bottom": 276,
+   "end": 288,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 56.87461930945687,
+    "lean_bottom": 38.67770845299543,
+    "knee_top": 166.00063710565624
+   }
+  },
+  {
+   "n": 10,
+   "start": 295,
+   "bottom": 307,
+   "end": 318,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 159.0\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 60.616965601160665,
+    "lean_bottom": 36.71392109554466,
+    "knee_top": 158.98891569953057
+   }
+  },
+  {
+   "n": 11,
+   "start": 326,
+   "bottom": 339,
+   "end": 351,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 12,
+   "start": 357,
+   "bottom": 371,
+   "end": 382,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 61.516913966040164,
+    "lean_bottom": 34.62658682965305,
+    "knee_top": 164.29432625431218
+   }
+  },
+  {
+   "n": 13,
+   "start": 390,
+   "bottom": 402,
+   "end": 413,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 14,
+   "start": 421,
+   "bottom": 435,
+   "end": 448,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 61.73824204474874,
+    "lean_bottom": 36.186097416810256,
+    "knee_top": 164.91373581219986
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 5,
+  "total_reps": 14,
+  "issue_counts": {
+   "squat_lockout": 1
+  }
+ },
+ "mean_conf": 0.5533539023291734,
+ "label": "bad",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/squat/bad/side/subject_001_squat_bad_side.mp4"
+}

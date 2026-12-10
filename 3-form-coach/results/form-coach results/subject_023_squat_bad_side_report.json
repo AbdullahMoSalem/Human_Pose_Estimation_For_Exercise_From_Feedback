@@ -1,0 +1,359 @@
+{
+ "exercise": "squat",
+ "clip": "subject_023_squat_bad_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "r",
+ "view": "side",
+ "view_ratio": 0.10112236043963797,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 20,
+   "bottom": 31,
+   "end": 41,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 50.5\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 69.81144463282479,
+    "lean_bottom": 50.48801622202215,
+    "knee_top": 163.12233807030506
+   }
+  },
+  {
+   "n": 2,
+   "start": 47,
+   "bottom": 57,
+   "end": 67,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 51.2\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 70.11894836873883,
+    "lean_bottom": 51.20535723583175,
+    "knee_top": 164.65360411299395
+   }
+  },
+  {
+   "n": 3,
+   "start": 73,
+   "bottom": 84,
+   "end": 93,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 51.4\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 67.79258871222892,
+    "lean_bottom": 51.4215394329435,
+    "knee_top": 163.87588152272784
+   }
+  },
+  {
+   "n": 4,
+   "start": 100,
+   "bottom": 110,
+   "end": 119,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 53.2\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 70.3958111788404,
+    "lean_bottom": 53.23515893231731,
+    "knee_top": 160.49254344140527
+   }
+  },
+  {
+   "n": 5,
+   "start": 125,
+   "bottom": 136,
+   "end": 145,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 51.0\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 67.54854813327212,
+    "lean_bottom": 50.95059635276082,
+    "knee_top": 160.88810217467864
+   }
+  },
+  {
+   "n": 6,
+   "start": 151,
+   "bottom": 161,
+   "end": 172,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 71.98203067050363,
+    "lean_bottom": 48.67628336782551,
+    "knee_top": 172.83484921062828
+   }
+  },
+  {
+   "n": 7,
+   "start": 177,
+   "bottom": 187,
+   "end": 197,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 51.1\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 69.36105226144296,
+    "lean_bottom": 51.05719241964333,
+    "knee_top": 170.62249184212644
+   }
+  },
+  {
+   "n": 8,
+   "start": 204,
+   "bottom": 214,
+   "end": 224,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 72.22463500344564,
+    "lean_bottom": 49.34796296639201,
+    "knee_top": 165.80815535791007
+   }
+  },
+  {
+   "n": 9,
+   "start": 229,
+   "bottom": 240,
+   "end": 250,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 69.69561543094629,
+    "lean_bottom": 43.04461913927486,
+    "knee_top": 166.03333969402343
+   }
+  },
+  {
+   "n": 10,
+   "start": 256,
+   "bottom": 267,
+   "end": 278,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 70.36788855332682,
+    "lean_bottom": 41.71961524885269,
+    "knee_top": 164.80642478801127
+   }
+  },
+  {
+   "n": 11,
+   "start": 284,
+   "bottom": 295,
+   "end": 305,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 65.84040532210531,
+    "lean_bottom": 38.54041523973883,
+    "knee_top": 162.96592779856627
+   }
+  },
+  {
+   "n": 12,
+   "start": 311,
+   "bottom": 322,
+   "end": 332,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 72.35724760839376,
+    "lean_bottom": 49.25219807690706,
+    "knee_top": 160.30389853207805
+   }
+  },
+  {
+   "n": 13,
+   "start": 340,
+   "bottom": 350,
+   "end": 360,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 71.36630566614708,
+    "lean_bottom": 46.54979797504095,
+    "knee_top": 161.18261345810106
+   }
+  },
+  {
+   "n": 14,
+   "start": 368,
+   "bottom": 378,
+   "end": 388,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "squat_lean",
+     "measured": "torso 53.2\u00b0 from vertical at the bottom (max 50\u00b0)",
+     "wrong": "Leaning too far forward.",
+     "fix": "Keep your chest up, brace your core and sit your hips down between your heels.",
+     "why": "Extra forward lean shifts the load onto your lower back.",
+     "severity": "fix"
+    },
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 159.9\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 73.30215576802446,
+    "lean_bottom": 53.238227539483475,
+    "knee_top": 159.8910517865403
+   }
+  },
+  {
+   "n": 15,
+   "start": 395,
+   "bottom": 405,
+   "end": 414,
+   "verdict": "PERFECT FORM",
+   "issues": [
+    {
+     "key": "squat_lockout",
+     "measured": "knee only reaches 158.6\u00b0 at the top (target \u2265 160\u00b0)",
+     "wrong": "Not standing all the way up between reps.",
+     "fix": "Finish each rep standing tall with hips and knees extended.",
+     "why": "Partial reps; the top position is also where you reset your brace.",
+     "severity": "tip"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 71.78461083722317,
+    "lean_bottom": 48.668880393470815,
+    "knee_top": 158.623096335512
+   }
+  },
+  {
+   "n": 16,
+   "start": 420,
+   "bottom": 430,
+   "end": 441,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 70.51784270391977,
+    "lean_bottom": 47.25469881156513,
+    "knee_top": 164.12563970411068
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 9,
+  "total_reps": 16,
+  "issue_counts": {
+   "squat_lean": 7,
+   "squat_lockout": 2
+  }
+ },
+ "mean_conf": 0.7559922105736203,
+ "label": "bad",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/squat/bad/side/subject_023_squat_bad_side.mp4"
+}

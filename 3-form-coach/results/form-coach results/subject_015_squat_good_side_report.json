@@ -1,0 +1,196 @@
+{
+ "exercise": "squat",
+ "clip": "subject_015_squat_good_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.09527232586573134,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 1,
+   "bottom": 11,
+   "end": 22,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 77.86405678497687,
+    "lean_bottom": 38.6327834254515,
+    "knee_top": 167.38993212468932
+   }
+  },
+  {
+   "n": 2,
+   "start": 31,
+   "bottom": 46,
+   "end": 59,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 77.79065875711848,
+    "lean_bottom": 46.19234483392552,
+    "knee_top": 168.6577974196442
+   }
+  },
+  {
+   "n": 3,
+   "start": 67,
+   "bottom": 83,
+   "end": 96,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 72.3408924543951,
+    "lean_bottom": 39.060486503936815,
+    "knee_top": 169.7065169291387
+   }
+  },
+  {
+   "n": 4,
+   "start": 105,
+   "bottom": 123,
+   "end": 134,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 76.22832675719685,
+    "lean_bottom": 40.700917854565894,
+    "knee_top": 168.54577829393918
+   }
+  },
+  {
+   "n": 5,
+   "start": 146,
+   "bottom": 162,
+   "end": 175,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 73.57191289464048,
+    "lean_bottom": 38.00724138001034,
+    "knee_top": 170.53253785255632
+   }
+  },
+  {
+   "n": 6,
+   "start": 185,
+   "bottom": 201,
+   "end": 213,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 68.36133628502255,
+    "lean_bottom": 41.22036506008001,
+    "knee_top": 171.01631784099519
+   }
+  },
+  {
+   "n": 7,
+   "start": 226,
+   "bottom": 241,
+   "end": 254,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 71.92268818732303,
+    "lean_bottom": 43.50420392917952,
+    "knee_top": 170.59455522853065
+   }
+  },
+  {
+   "n": 8,
+   "start": 264,
+   "bottom": 281,
+   "end": 295,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 71.76997148542111,
+    "lean_bottom": 37.5720764313426,
+    "knee_top": 173.54201081225534
+   }
+  },
+  {
+   "n": 9,
+   "start": 310,
+   "bottom": 330,
+   "end": 344,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 73.76490587679908,
+    "lean_bottom": 41.12266403232343,
+    "knee_top": 172.69987378056408
+   }
+  },
+  {
+   "n": 10,
+   "start": 352,
+   "bottom": 368,
+   "end": 380,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 72.94200399331375,
+    "lean_bottom": 41.5057084262485,
+    "knee_top": 173.86943426417585
+   }
+  },
+  {
+   "n": 11,
+   "start": 389,
+   "bottom": 406,
+   "end": 420,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "knee_min": 73.2167599529299,
+    "lean_bottom": 39.23997535002881,
+    "knee_top": 170.41543164741623
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 11,
+  "total_reps": 11,
+  "issue_counts": {}
+ },
+ "mean_conf": 0.7563425746063391,
+ "label": "good",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/squat/good/side/subject_015_squat_good_side.mp4"
+}

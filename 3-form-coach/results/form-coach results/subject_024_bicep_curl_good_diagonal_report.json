@@ -1,0 +1,176 @@
+{
+ "exercise": "curl",
+ "clip": "subject_024_bicep_curl_good_diagonal",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "r",
+ "view": "diagonal",
+ "view_ratio": 0.4186776161551206,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 6,
+   "bottom": 21,
+   "end": 33,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 34.036488286671265,
+    "elbow_max": 166.98309008208554,
+    "upper_arm_max": 14.714171953713903,
+    "torso_swing": 4.408876549016073
+   }
+  },
+  {
+   "n": 2,
+   "start": 35,
+   "bottom": 37,
+   "end": 40,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "curl_top",
+     "measured": "elbow bent to 134.7\u00b0 (target \u2264 60\u00b0)",
+     "wrong": "Not curling all the way up.",
+     "fix": "Curl until your forearm is close to your upper arm, then squeeze.",
+     "why": "Partial reps; less biceps work.",
+     "severity": "fix"
+    },
+    {
+     "key": "body_swing",
+     "measured": "torso swings 23.7\u00b0 during the rep (max 15\u00b0)",
+     "wrong": "You are swinging your body.",
+     "fix": "Stand still with a braced core; use a lighter weight if you need momentum.",
+     "why": "Using momentum strains the lower back and takes work off the biceps.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 134.68676787274788,
+    "elbow_max": 177.89347292503916,
+    "upper_arm_max": 27.567735582135015,
+    "torso_swing": 23.694946545514792
+   }
+  },
+  {
+   "n": 3,
+   "start": 70,
+   "bottom": 85,
+   "end": 103,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 33.54288537108081,
+    "elbow_max": 172.41750843050272,
+    "upper_arm_max": 15.563708042463007,
+    "torso_swing": 5.08516127560531
+   }
+  },
+  {
+   "n": 4,
+   "start": 136,
+   "bottom": 152,
+   "end": 167,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 32.65121507101458,
+    "elbow_max": 171.652768187514,
+    "upper_arm_max": 14.75553365184783,
+    "torso_swing": 5.064827046130782
+   }
+  },
+  {
+   "n": 5,
+   "start": 200,
+   "bottom": 217,
+   "end": 233,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 32.78338066708091,
+    "elbow_max": 177.81590172107082,
+    "upper_arm_max": 22.443565640203165,
+    "torso_swing": 13.32773399522414
+   }
+  },
+  {
+   "n": 6,
+   "start": 267,
+   "bottom": 282,
+   "end": 297,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 33.553703832381004,
+    "elbow_max": 172.74000139444263,
+    "upper_arm_max": 14.050105043595321,
+    "torso_swing": 4.892361539610503
+   }
+  },
+  {
+   "n": 7,
+   "start": 333,
+   "bottom": 347,
+   "end": 366,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 32.45159209374206,
+    "elbow_max": 170.00317932085846,
+    "upper_arm_max": 17.945176055486847,
+    "torso_swing": 3.5010170705555286
+   }
+  },
+  {
+   "n": 8,
+   "start": 400,
+   "bottom": 413,
+   "end": 428,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 32.60435597489087,
+    "elbow_max": 168.66061923823486,
+    "upper_arm_max": 13.885248524811287,
+    "torso_swing": 4.302357521441424
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 7,
+  "total_reps": 8,
+  "issue_counts": {
+   "curl_top": 1,
+   "body_swing": 1
+  }
+ },
+ "mean_conf": 0.7310066435072157,
+ "label": "good",
+ "view_label": "diagonal",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/bicep_curl/good/diagonal/subject_024_bicep_curl_good_diagonal.mp4"
+}

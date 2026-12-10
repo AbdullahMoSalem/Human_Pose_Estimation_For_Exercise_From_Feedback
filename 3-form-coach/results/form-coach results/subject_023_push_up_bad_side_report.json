@@ -1,0 +1,240 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_023_push_up_bad_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.15708853624212354,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 2,
+   "bottom": 10,
+   "end": 19,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_pike",
+     "measured": "shoulder-hip-ankle angle 152.0\u00b0 (keep \u2265 160\u00b0), hips above the line",
+     "wrong": "Your hips are piked up.",
+     "fix": "Lower your hips into a straight line from shoulders to ankles.",
+     "why": "Piking takes the work off your chest and core.",
+     "severity": "fix"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 146.8\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 79.81099011840769,
+    "elbow_top": 177.03304382226997,
+    "body_line_min": 152.0170194923727,
+    "knee_min": 146.78318637230282
+   }
+  },
+  {
+   "n": 2,
+   "start": 25,
+   "bottom": 33,
+   "end": 41,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_pike",
+     "measured": "shoulder-hip-ankle angle 156.2\u00b0 (keep \u2265 160\u00b0), hips above the line",
+     "wrong": "Your hips are piked up.",
+     "fix": "Lower your hips into a straight line from shoulders to ankles.",
+     "why": "Piking takes the work off your chest and core.",
+     "severity": "fix"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 154.5\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 88.69438289890256,
+    "elbow_top": 170.77335194672912,
+    "body_line_min": 156.20106378473153,
+    "knee_min": 154.53369035344795
+   }
+  },
+  {
+   "n": 3,
+   "start": 48,
+   "bottom": 55,
+   "end": 65,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_pike",
+     "measured": "shoulder-hip-ankle angle 157.5\u00b0 (keep \u2265 160\u00b0), hips above the line",
+     "wrong": "Your hips are piked up.",
+     "fix": "Lower your hips into a straight line from shoulders to ankles.",
+     "why": "Piking takes the work off your chest and core.",
+     "severity": "fix"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 154.3\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 81.13458383557501,
+    "elbow_top": 174.24457408307026,
+    "body_line_min": 157.46794215245671,
+    "knee_min": 154.26576735854485
+   }
+  },
+  {
+   "n": 4,
+   "start": 72,
+   "bottom": 79,
+   "end": 87,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 153.2\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 92.52123353273367,
+    "elbow_top": 170.27318263316718,
+    "body_line_min": 161.77207848305542,
+    "knee_min": 153.22520286059193
+   }
+  },
+  {
+   "n": 5,
+   "start": 120,
+   "bottom": 130,
+   "end": 139,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_pike",
+     "measured": "shoulder-hip-ankle angle 158.7\u00b0 (keep \u2265 160\u00b0), hips above the line",
+     "wrong": "Your hips are piked up.",
+     "fix": "Lower your hips into a straight line from shoulders to ankles.",
+     "why": "Piking takes the work off your chest and core.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 87.70944316144055,
+    "elbow_top": 177.7938260498845,
+    "body_line_min": 158.740833149781,
+    "knee_min": 155.56769761803773
+   }
+  },
+  {
+   "n": 6,
+   "start": 145,
+   "bottom": 155,
+   "end": 165,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_pike",
+     "measured": "shoulder-hip-ankle angle 156.2\u00b0 (keep \u2265 160\u00b0), hips above the line",
+     "wrong": "Your hips are piked up.",
+     "fix": "Lower your hips into a straight line from shoulders to ankles.",
+     "why": "Piking takes the work off your chest and core.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 77.95515394306533,
+    "elbow_top": 172.27742125025415,
+    "body_line_min": 156.23022052119725,
+    "knee_min": 155.88847032443064
+   }
+  },
+  {
+   "n": 7,
+   "start": 177,
+   "bottom": 185,
+   "end": 198,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_depth",
+     "measured": "elbow bent to 120.0\u00b0 (target \u2264 100\u00b0)",
+     "wrong": "Not going low enough.",
+     "fix": "Lower until your chest is a fist\u2019s height from the floor (elbows about 90\u00b0).",
+     "why": "Half reps build less chest and triceps strength.",
+     "severity": "fix"
+    },
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 51.8\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [
+    "straight body line"
+   ],
+   "features": {
+    "elbow_min": 119.963511762248,
+    "elbow_top": 169.24732697264264,
+    "body_line_min": NaN,
+    "knee_min": 51.82376916178611
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 0,
+  "total_reps": 7,
+  "issue_counts": {
+   "hips_pike": 5,
+   "pushup_knees": 5,
+   "pushup_depth": 1
+  }
+ },
+ "mean_conf": 0.6911698688577482,
+ "label": "bad",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/bad/side/subject_023_push_up_bad_side.mp4"
+}

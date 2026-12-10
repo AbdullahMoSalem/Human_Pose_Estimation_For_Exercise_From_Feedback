@@ -1,0 +1,486 @@
+{
+ "checkpoint": "/kaggle/input/notebooks/abdullahmohamedsalem/cv-milestone-2/hrnet_w32_mpii_best.pth",
+ "split_checked_against": "/kaggle/input/notebooks/abdullahmohamedsalem/cv-milestone-2/split.json",
+ "val_persons": 2889,
+ "gym_persons": 256,
+ "sports_persons": 744,
+ "reproduction": {
+  "PCKh@0.5 flip argmax": {
+   "milestone2_reported": 91.42,
+   "now": 91.42,
+   "match": true
+  },
+  "PCKh@0.5 flip DARK": {
+   "milestone2_reported": 91.74,
+   "now": 91.74,
+   "match": true
+  },
+  "PCKh@0.5 no-flip argmax": {
+   "milestone2_reported": 90.87,
+   "now": 90.87,
+   "match": true
+  },
+  "PCKh@0.5 no-flip DARK": {
+   "milestone2_reported": 91.22,
+   "now": 91.22,
+   "match": true
+  },
+  "PCKh@0.1 flip argmax": {
+   "milestone2_reported": 37.1,
+   "now": 37.1,
+   "match": true
+  },
+  "PCKh@0.1 flip DARK": {
+   "milestone2_reported": 39.32,
+   "now": 39.32,
+   "match": true
+  }
+ },
+ "headline": [
+  {
+   "metric": "PCKh@0.5",
+   "flip test": true,
+   "Milestone 2 (before)": 91.42,
+   "Milestone 3 (after)": 91.74,
+   "gain": 0.32,
+   "95% CI": "[+0.22, +0.42]",
+   "joints fixed": 260,
+   "joints broken": 140
+  },
+  {
+   "metric": "PCKh@0.5",
+   "flip test": false,
+   "Milestone 2 (before)": 90.87,
+   "Milestone 3 (after)": 91.22,
+   "gain": 0.35,
+   "95% CI": "[+0.24, +0.46]",
+   "joints fixed": 291,
+   "joints broken": 160
+  },
+  {
+   "metric": "PCKh@0.1",
+   "flip test": true,
+   "Milestone 2 (before)": 37.1,
+   "Milestone 3 (after)": 39.32,
+   "gain": 2.22,
+   "95% CI": "[+1.90, +2.56]",
+   "joints fixed": 2484,
+   "joints broken": 1655
+  },
+  {
+   "metric": "PCKh@0.1",
+   "flip test": false,
+   "Milestone 2 (before)": 35.88,
+   "Milestone 3 (after)": 38.34,
+   "gain": 2.46,
+   "95% CI": "[+2.13, +2.82]",
+   "joints fixed": 2636,
+   "joints broken": 1717
+  }
+ ],
+ "groups": {
+  "All val @0.5 \u2014 before": {
+   "Head": 98.04946011842564,
+   "Shoulder": 96.5619031081785,
+   "Elbow": 91.90650619222048,
+   "Wrist": 87.43657042869641,
+   "Hip": 90.51446945337621,
+   "Knee": 89.11097230897356,
+   "Ankle": 83.52088022005502,
+   "Mean": 91.41877961926691
+  },
+  "All val @0.5 \u2014 after": {
+   "Head": 98.04946011842564,
+   "Shoulder": 96.90918562250391,
+   "Elbow": 92.34257805686377,
+   "Wrist": 87.66404199475066,
+   "Hip": 91.0682386566631,
+   "Knee": 89.31917551530293,
+   "Ankle": 84.04601150287571,
+   "Mean": 91.74007336207127
+  },
+  "All val @0.1 \u2014 before": {
+   "Head": 52.69940787182166,
+   "Shoulder": 41.882271227643685,
+   "Elbow": 40.572126286412,
+   "Wrist": 40.69991251093613,
+   "Hip": 17.577706323687032,
+   "Knee": 31.62606704143244,
+   "Ankle": 31.607901975493874,
+   "Mean": 37.101394950333344
+  },
+  "All val @0.1 \u2014 after": {
+   "Head": 55.067920585161964,
+   "Shoulder": 44.27852057648897,
+   "Elbow": 44.11302982731554,
+   "Wrist": 43.342082239720035,
+   "Hip": 19.39978563772776,
+   "Knee": 32.62544243181345,
+   "Ankle": 32.8832208052013,
+   "Mean": 39.32099922354012
+  },
+  "Gym (256) @0.5 \u2014 before": {
+   "Head": 97.02380952380952,
+   "Shoulder": 97.0414201183432,
+   "Elbow": 92.04771371769384,
+   "Wrist": 89.3069306930693,
+   "Hip": 90.35433070866142,
+   "Knee": 90.96509240246407,
+   "Ankle": 88.9423076923077,
+   "Mean": 92.33236151603498
+  },
+  "Gym (256) @0.5 \u2014 after": {
+   "Head": 97.22222222222223,
+   "Shoulder": 97.43589743589743,
+   "Elbow": 92.6441351888668,
+   "Wrist": 89.3069306930693,
+   "Hip": 90.94488188976378,
+   "Knee": 91.37577002053388,
+   "Ankle": 88.70192307692308,
+   "Mean": 92.62390670553935
+  },
+  "Gym (256) @0.1 \u2014 before": {
+   "Head": 50.595238095238095,
+   "Shoulder": 37.47534516765286,
+   "Elbow": 42.14711729622267,
+   "Wrist": 39.00990099009901,
+   "Hip": 18.30708661417323,
+   "Knee": 38.39835728952772,
+   "Ankle": 33.41346153846154,
+   "Mean": 37.113702623906704
+  },
+  "Gym (256) @0.1 \u2014 after": {
+   "Head": 55.75396825396825,
+   "Shoulder": 40.23668639053255,
+   "Elbow": 46.71968190854871,
+   "Wrist": 41.78217821782178,
+   "Hip": 20.669291338582678,
+   "Knee": 39.630390143737166,
+   "Ankle": 34.85576923076923,
+   "Mean": 40.05830903790088
+  },
+  "Sports (744) @0.5 \u2014 before": {
+   "Head": 98.37618403247632,
+   "Shoulder": 96.56102494942684,
+   "Elbow": 93.01694915254237,
+   "Wrist": 88.07089297886844,
+   "Hip": 93.4201507882111,
+   "Knee": 92.8941524796447,
+   "Ankle": 90.25389025389025,
+   "Mean": 93.31588483994362
+  },
+  "Sports (744) @0.5 \u2014 after": {
+   "Head": 98.37618403247632,
+   "Shoulder": 96.89817936614969,
+   "Elbow": 93.89830508474576,
+   "Wrist": 88.61622358554874,
+   "Hip": 94.03701165181631,
+   "Knee": 92.74611398963731,
+   "Ankle": 90.4995904995905,
+   "Mean": 93.67827662572982
+  },
+  "Sports (744) @0.1 \u2014 before": {
+   "Head": 55.27740189445196,
+   "Shoulder": 44.23465947403911,
+   "Elbow": 43.11864406779661,
+   "Wrist": 41.64962508520791,
+   "Hip": 22.206991089787525,
+   "Knee": 37.083641746854184,
+   "Ankle": 41.68714168714169,
+   "Mean": 40.80934165492249
+  },
+  "Sports (744) @0.1 \u2014 after": {
+   "Head": 57.71312584573748,
+   "Shoulder": 46.05529332434255,
+   "Elbow": 45.6271186440678,
+   "Wrist": 44.989775051124745,
+   "Hip": 24.057573680603152,
+   "Knee": 37.897853441894895,
+   "Ankle": 43.16134316134316,
+   "Mean": 42.872961546204955
+  }
+ },
+ "per_joint_pckh@0.5": {
+  "before": {
+   "r_ankle": 83.48,
+   "r_knee": 89.18,
+   "r_hip": 90.39,
+   "l_hip": 90.64,
+   "l_knee": 89.04,
+   "l_ankle": 83.56,
+   "pelvis": 93.9,
+   "thorax": 99.02,
+   "upper_neck": 98.57,
+   "head_top": 97.53,
+   "r_wrist": 87.38,
+   "r_elbow": 92.22,
+   "r_shoulder": 96.32,
+   "l_shoulder": 96.81,
+   "l_elbow": 91.59,
+   "l_wrist": 87.49
+  },
+  "after": {
+   "r_ankle": 84.38,
+   "r_knee": 89.26,
+   "r_hip": 90.99,
+   "l_hip": 91.14,
+   "l_knee": 89.38,
+   "l_ankle": 83.71,
+   "pelvis": 94.47,
+   "thorax": 99.02,
+   "upper_neck": 98.5,
+   "head_top": 97.6,
+   "r_wrist": 87.77,
+   "r_elbow": 92.75,
+   "r_shoulder": 96.6,
+   "l_shoulder": 97.22,
+   "l_elbow": 91.94,
+   "l_wrist": 87.56
+  }
+ },
+ "median_norm_error": {
+  "Head": {
+   "before": 0.09529,
+   "after": 0.0908,
+   "change_%": -4.71269
+  },
+  "Shoulder": {
+   "before": 0.11585,
+   "after": 0.11126,
+   "change_%": -3.95936
+  },
+  "Elbow": {
+   "before": 0.12028,
+   "after": 0.11378,
+   "change_%": -5.40328
+  },
+  "Wrist": {
+   "before": 0.1219,
+   "after": 0.11656,
+   "change_%": -4.3811
+  },
+  "Hip": {
+   "before": 0.2002,
+   "after": 0.19606,
+   "change_%": -2.06562
+  },
+  "Knee": {
+   "before": 0.15118,
+   "after": 0.14957,
+   "change_%": -1.05932
+  },
+  "Ankle": {
+   "before": 0.15615,
+   "after": 0.151,
+   "change_%": -3.29834
+  }
+ },
+ "angle_error": {
+  "All val \u00b7 Knee \u00b7 before": {
+   "n": 3992,
+   "median_deg": 4.506486998231168,
+   "mean_deg": 11.311779984651038,
+   "within_5deg_%": 53.85771543086172,
+   "within_10deg_%": 75.40080160320642
+  },
+  "All val \u00b7 Knee \u00b7 after": {
+   "n": 3992,
+   "median_deg": 4.335145649043774,
+   "mean_deg": 10.843449779239418,
+   "within_5deg_%": 54.88476953907816,
+   "within_10deg_%": 76.90380761523046
+  },
+  "All val \u00b7 Elbow \u00b7 before": {
+   "n": 5694,
+   "median_deg": 6.048818090708018,
+   "mean_deg": 13.629386887235686,
+   "within_5deg_%": 43.08043554618897,
+   "within_10deg_%": 66.22760800842993
+  },
+  "All val \u00b7 Elbow \u00b7 after": {
+   "n": 5694,
+   "median_deg": 5.450927603498819,
+   "mean_deg": 12.934338145295282,
+   "within_5deg_%": 46.97927643133122,
+   "within_10deg_%": 67.77309448542326
+  },
+  "All val \u00b7 Hip \u00b7 before": {
+   "n": 4778,
+   "median_deg": 5.328058485712987,
+   "mean_deg": 9.425910502426195,
+   "within_5deg_%": 47.73964001674341,
+   "within_10deg_%": 73.85935537881959
+  },
+  "All val \u00b7 Hip \u00b7 after": {
+   "n": 4778,
+   "median_deg": 4.941444142551688,
+   "mean_deg": 9.124229484534851,
+   "within_5deg_%": 50.418585182084556,
+   "within_10deg_%": 74.94767685223943
+  },
+  "Gym \u00b7 Knee \u00b7 before": {
+   "n": 415,
+   "median_deg": 3.849023988091602,
+   "mean_deg": 8.200865178984262,
+   "within_5deg_%": 59.27710843373494,
+   "within_10deg_%": 79.27710843373494
+  },
+  "Gym \u00b7 Knee \u00b7 after": {
+   "n": 415,
+   "median_deg": 3.779643242310925,
+   "mean_deg": 8.170376655299918,
+   "within_5deg_%": 60.24096385542169,
+   "within_10deg_%": 80.0
+  },
+  "Gym \u00b7 Elbow \u00b7 before": {
+   "n": 500,
+   "median_deg": 5.078940931776657,
+   "mean_deg": 11.986174695241457,
+   "within_5deg_%": 49.2,
+   "within_10deg_%": 73.6
+  },
+  "Gym \u00b7 Elbow \u00b7 after": {
+   "n": 500,
+   "median_deg": 4.622925518733439,
+   "mean_deg": 10.801114797395604,
+   "within_5deg_%": 54.2,
+   "within_10deg_%": 76.2
+  },
+  "Gym \u00b7 Hip \u00b7 before": {
+   "n": 481,
+   "median_deg": 4.395866259833284,
+   "mean_deg": 7.81262600091328,
+   "within_5deg_%": 54.88565488565489,
+   "within_10deg_%": 81.91268191268192
+  },
+  "Gym \u00b7 Hip \u00b7 after": {
+   "n": 481,
+   "median_deg": 4.082958281843091,
+   "mean_deg": 7.688678235776608,
+   "within_5deg_%": 56.54885654885655,
+   "within_10deg_%": 82.74428274428274
+  }
+ },
+ "angle_median_change": {
+  "All val \u00b7 Knee": {
+   "median before": 4.51,
+   "median after": 4.34,
+   "change (deg)": -0.17,
+   "95% CI": "[-0.34, -0.03]"
+  },
+  "All val \u00b7 Elbow": {
+   "median before": 6.05,
+   "median after": 5.45,
+   "change (deg)": -0.6,
+   "95% CI": "[-0.77, -0.42]"
+  },
+  "All val \u00b7 Hip": {
+   "median before": 5.33,
+   "median after": 4.94,
+   "change (deg)": -0.39,
+   "95% CI": "[-0.53, -0.23]"
+  },
+  "Gym \u00b7 Knee": {
+   "median before": 3.85,
+   "median after": 3.78,
+   "change (deg)": -0.07,
+   "95% CI": "[-0.48, +0.31]"
+  },
+  "Gym \u00b7 Elbow": {
+   "median before": 5.08,
+   "median after": 4.62,
+   "change (deg)": -0.46,
+   "95% CI": "[-0.94, -0.08]"
+  },
+  "Gym \u00b7 Hip": {
+   "median before": 4.4,
+   "median after": 4.08,
+   "change (deg)": -0.31,
+   "95% CI": "[-0.72, +0.11]"
+  }
+ },
+ "eval_sec_per_person_flip": 0.025994100550872392,
+ "pckh_curve": {
+  "thr": [
+   0.02,
+   0.04,
+   0.06,
+   0.08,
+   0.1,
+   0.12,
+   0.14,
+   0.16,
+   0.18,
+   0.2,
+   0.22,
+   0.24,
+   0.26,
+   0.28,
+   0.3,
+   0.32,
+   0.34,
+   0.36,
+   0.38,
+   0.4,
+   0.42,
+   0.44,
+   0.46,
+   0.48,
+   0.5
+  ],
+  "before": [
+   2.34,
+   8.803,
+   17.869,
+   27.682,
+   37.101,
+   45.819,
+   53.241,
+   59.605,
+   64.572,
+   68.735,
+   72.345,
+   75.244,
+   77.82,
+   80.018,
+   81.903,
+   83.394,
+   84.846,
+   85.967,
+   87.044,
+   88.008,
+   88.881,
+   89.593,
+   90.251,
+   90.894,
+   91.419
+  ],
+  "after": [
+   2.581,
+   9.799,
+   19.497,
+   29.886,
+   39.321,
+   47.758,
+   54.462,
+   60.494,
+   65.456,
+   69.547,
+   72.829,
+   75.874,
+   78.326,
+   80.404,
+   82.289,
+   83.933,
+   85.322,
+   86.457,
+   87.451,
+   88.449,
+   89.186,
+   89.976,
+   90.65,
+   91.175,
+   91.74
+  ]
+ }
+}

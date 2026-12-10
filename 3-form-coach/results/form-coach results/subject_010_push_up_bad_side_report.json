@@ -1,0 +1,198 @@
+{
+ "exercise": "pushup",
+ "clip": "subject_010_push_up_bad_side",
+ "model": "ours (Milestone 2 fine-tune)",
+ "side": "l",
+ "view": "side",
+ "view_ratio": 0.19443483969263958,
+ "fps": 15.0,
+ "reps": [
+  {
+   "n": 1,
+   "start": 21,
+   "bottom": 37,
+   "end": 48,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 73.9651871954198,
+    "elbow_top": 173.86293123983407,
+    "body_line_min": 167.82914747022045,
+    "knee_min": 155.25743848164467
+   }
+  },
+  {
+   "n": 2,
+   "start": 54,
+   "bottom": 66,
+   "end": 70,
+   "verdict": "NOT JUDGED",
+   "issues": [],
+   "partial": false,
+   "reason": "main joints not fully in frame",
+   "unchecked": [],
+   "features": {}
+  },
+  {
+   "n": 3,
+   "start": 71,
+   "bottom": 73,
+   "end": 81,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 75.75255807326928,
+    "elbow_top": 177.28174837450482,
+    "body_line_min": 165.1459046479287,
+    "knee_min": 156.87994689842915
+   }
+  },
+  {
+   "n": 4,
+   "start": 88,
+   "bottom": 103,
+   "end": 116,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 75.88788778224027,
+    "elbow_top": 173.391349918982,
+    "body_line_min": 166.14906071534278,
+    "knee_min": 156.93275960579345
+   }
+  },
+  {
+   "n": 5,
+   "start": 124,
+   "bottom": 136,
+   "end": 151,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 73.40439918024794,
+    "elbow_top": 171.8364340413145,
+    "body_line_min": 166.72845310148568,
+    "knee_min": 156.99696019163883
+   }
+  },
+  {
+   "n": 6,
+   "start": 158,
+   "bottom": 171,
+   "end": 184,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "hips_sag",
+     "measured": "shoulder-hip-ankle angle 159.6\u00b0 (keep \u2265 160\u00b0), hips below the line",
+     "wrong": "Your hips are sagging.",
+     "fix": "Squeeze your glutes and brace your abs so your body forms one straight line.",
+     "why": "A sagging lower back arches the spine and strains the lower back.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 67.51252092405036,
+    "elbow_top": 171.57830374347745,
+    "body_line_min": 159.6272484877873,
+    "knee_min": 156.09897119872647
+   }
+  },
+  {
+   "n": 7,
+   "start": 192,
+   "bottom": 205,
+   "end": 218,
+   "verdict": "PERFECT FORM",
+   "issues": [],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 69.97928544902763,
+    "elbow_top": 170.16395000513447,
+    "body_line_min": 161.29347402241586,
+    "knee_min": 155.3504818285497
+   }
+  },
+  {
+   "n": 8,
+   "start": 229,
+   "bottom": 243,
+   "end": 257,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 145.0\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 76.65500710877713,
+    "elbow_top": 173.3631263348066,
+    "body_line_min": 165.42500950379954,
+    "knee_min": 145.00269167522404
+   }
+  },
+  {
+   "n": 9,
+   "start": 268,
+   "bottom": 279,
+   "end": 292,
+   "verdict": "NEEDS WORK",
+   "issues": [
+    {
+     "key": "pushup_knees",
+     "measured": "knee bent to 153.9\u00b0 (keep \u2265 155\u00b0)",
+     "wrong": "You are bending your legs.",
+     "fix": "Keep your legs straight and locked, squeezing your quads and glutes.",
+     "why": "Bent legs break the plank line and reduce core work.",
+     "severity": "fix"
+    }
+   ],
+   "partial": false,
+   "reason": null,
+   "unchecked": [],
+   "features": {
+    "elbow_min": 76.60224237720466,
+    "elbow_top": 171.58297328686692,
+    "body_line_min": 167.99378814609767,
+    "knee_min": 153.94185449378773
+   }
+  }
+ ],
+ "summary": {
+  "good_reps": 5,
+  "total_reps": 9,
+  "issue_counts": {
+   "hips_sag": 1,
+   "pushup_knees": 2
+  }
+ },
+ "mean_conf": 0.7925595657622314,
+ "label": "bad",
+ "view_label": "side",
+ "path": "/kaggle/input/datasets/abdullahmohamedsalem/fitness-good-bad-form/push_up/bad/side/subject_010_push_up_bad_side.mp4"
+}

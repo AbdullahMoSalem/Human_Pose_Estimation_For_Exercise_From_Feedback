@@ -1,0 +1,25 @@
+# Model weights and checkpoints (too large for GitHub; produced by the Milestone 2 notebook)
+*.pth
+*.pt
+*.task
+
+# Datasets and large outputs
+mpii_human_pose_v1*/
+*.mat
+*.npz
+*.zip
+*_coached.mp4
+
+# Presentation scripts and study notes
+*.docx
+*Script*.pdf
+*Explained*.pdf
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+._*
+__MACOSX/
