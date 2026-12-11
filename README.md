@@ -97,10 +97,22 @@ Detailed results are in [`3-form-coach/results/`](3-form-coach/results/).
 
 Everything was built and run on **Kaggle** (GPU T4 ×2, Internet on). Each notebook's first cell explains its setup.
 
-1. **Milestone 2:** add the MPII images dataset (`harshpatel66/mpii-human-pose`) and run all. It saves `hrnet_w32_mpii_best.pth`.
-2. **Milestone 3:** add the Milestone 2 notebook as an input so the trained weights are found, then run either notebook. The form coach takes your own `.mp4` clips or the labelled Mendeley dataset.
+### Download the trained model (skip training)
 
-The trained model weights (~115 MB) are not in this repo because GitHub limits file size. They're produced by the Milestone 2 notebook.
+The fine-tuned weights are attached to the **[v1.0 release](https://github.com/AbdullahMoSalem/Human_Pose_Estimation_For_Exercise_Form_Feedback/releases/tag/v1.0)**:
+
+**⬇️ [`hrnet_w32_mpii_best.pth`](https://github.com/AbdullahMoSalem/Human_Pose_Estimation_For_Exercise_Form_Feedback/releases/download/v1.0/hrnet_w32_mpii_best.pth)**: HRNet-W32 fine-tuned on MPII (PCKh@0.5 = 91.7%)
+
+To use it with the Milestone 3 notebooks, either:
+- **On Kaggle:** upload the file as a Kaggle dataset and add it as an input. The notebooks search `/kaggle/input` for `hrnet_w32_mpii_best.pth` automatically.
+- **Anywhere else:** set `CKPT_PATH` in the notebook's config cell to where you saved the file.
+
+You don't need the official OpenMMLab checkpoints; the notebooks download those themselves when needed.
+
+### Or train it yourself
+
+1. **Milestone 2:** add the MPII images dataset (`harshpatel66/mpii-human-pose`) and run all. It saves `hrnet_w32_mpii_best.pth`.
+2. **Milestone 3:** add the Milestone 2 notebook (or the downloaded weights) as an input, then run either notebook. The form coach takes your own `.mp4` clips or the labelled Mendeley dataset.
 
 **Full runs with every output on Kaggle:** [Milestone 2](https://www.kaggle.com/code/abdullahmohamedsalem/cv-milestone-2) · [Milestone 3: before/after](https://www.kaggle.com/code/abdullahmohamedsalem/cv-milestone-3-15-mins) · [Milestone 3: form coach](https://www.kaggle.com/code/abdullahmohamedsalem/cv-milestone-3-form-coach-vol-3)
 
